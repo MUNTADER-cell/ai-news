@@ -1,5 +1,25 @@
 [
  {
+  "id": "a9ba33337531e96d554d0635e2e13ae7",
+  "source": "NYT",
+  "title": "A.I. Is His Wingman",
+  "summary": "To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+  "date": "2026-11-29T12:16:32+00:00"
+ },
+ {
+  "id": "f668fa942af80bfb892f70930eb4f51f",
+  "source": "Guardian",
+  "title": "Who will reap the riches of the AI Gilded Age?",
+  "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each. By Bloomberg’s count,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+  "date": "2026-11-29T11:00:07+00:00"
+ },
+ {
   "id": "64e0625c01172b5e87e799a88324c341",
   "source": "Guardian",
   "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
@@ -757,6 +777,16 @@
   "title_ar": "",
   "summary_ar": "",
   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-24T21:00:00+00:00"
+ },
+ {
+  "id": "cdc6708e64f500cc0975cb0ff44a81fa",
+  "source": "BBC",
+  "title": "Tech Life",
+  "summary": "Experts from around the world plot the progress of AI development every five years.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia?at_medium=RSS&at_campaign=rss",
   "date": "2026-11-24T21:00:00+00:00"
  },
  {
