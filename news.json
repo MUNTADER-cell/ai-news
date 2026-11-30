@@ -1,5 +1,55 @@
 [
  {
+  "id": "a43255b3d548e16a207781f837a68f52",
+  "source": "Guardian",
+  "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+  "summary": "Actors sign open letter seeking ‘personality rights’ to protect an individual’s voice and likeness Cate Blanchett, Kate Winslet and Ian McKellen are among actors urging the government to bring in “personality rights” to stop unauthorised AI deepfakes. Equity, the performers’ trade union, is seeking a form of copyright for an individual’s voice, mannerisms, movements and physical appearance.…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+  "date": "2026-11-30T08:00:33+00:00"
+ },
+ {
+  "id": "4e99ff06aed2503cc4e7caaa942c7b9b",
+  "source": "Wired",
+  "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+  "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+  "date": "2026-11-30T08:00:00+00:00"
+ },
+ {
+  "id": "dd1bfc404bd5088c397518679ba93f6d",
+  "source": "Wired",
+  "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+  "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+  "date": "2026-11-30T07:00:00+00:00"
+ },
+ {
+  "id": "46b55ef9cb139e4235a5564910809df7",
+  "source": "BBC",
+  "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+  "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-30T06:02:15+00:00"
+ },
+ {
+  "id": "5c911ebbafd1c53df0c98106623bd07e",
+  "source": "Guardian",
+  "title": "Hear the eerily human AI bots cold calling Australians about their super",
+  "summary": "Alex sounds like a helpful call centre worker – but is in fact AI encouraging people to make ‘significant decisions about their retirement savings’ Get our breaking news email , free app or daily news podcast Alex sounds like a friendly Australian call centre worker who uses word fillers like “uh” and an audible breath as he pitches a free superannuation health check. Surrounded by background…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+  "date": "2026-11-30T06:00:30+00:00"
+ },
+ {
   "id": "944f2102adf25367350da86e8ccd12d2",
   "source": "TechCrunch",
   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
