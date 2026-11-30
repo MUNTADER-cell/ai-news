@@ -1,5 +1,125 @@
 [
  {
+  "id": "0b7d301be1d87fd28df31391872db5d7",
+  "source": "The Verge",
+  "title": "The College Board says SAT test taker data was breached with help from AI",
+  "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+  "date": "2026-11-30T20:32:52+00:00"
+ },
+ {
+  "id": "73ffbd7264b7bfb921950e76a3d5bc3c",
+  "source": "Ars Technica",
+  "title": "Amazon takes another shot at productivity software, this time with AI agents",
+  "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+  "date": "2026-11-30T20:13:36+00:00"
+ },
+ {
+  "id": "acd6906d6a9a6a9f707440c2b8e77d87",
+  "source": "TechCrunch",
+  "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+  "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+  "date": "2026-11-30T20:09:28+00:00"
+ },
+ {
+  "id": "bedca7e18b37ecc0db2130e938bedc41",
+  "source": "Guardian",
+  "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+  "summary": "Writer and broadcaster speaks out against environmental impacts of such developments and risks of AI She may have taught the nation to boil an egg, but now Delia Smith is hoping she can turn down the heat on climate change. The veteran food writer and broadcaster has joined campaigners in a fight against a £1.2bn datacentre in Norfolk. If approved, construction would begin on the Norwich Apex…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+  "date": "2026-11-30T19:48:14+00:00"
+ },
+ {
+  "id": "0927d120ba82b71791a9f94e39650c59",
+  "source": "The Verge",
+  "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+  "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+  "date": "2026-11-30T19:14:07+00:00"
+ },
+ {
+  "id": "b333b11b1b55a33941703ab596e3143d",
+  "source": "Guardian",
+  "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
+  "summary": "Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptography Anthropic to announce it has cracked advanced data protection encryption For days, rumours have circulated that leading AI companies were sitting on a “bombshell” revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. Now, new…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+  "date": "2026-11-30T19:13:30+00:00"
+ },
+ {
+  "id": "fbf81e4f79e80cd618aa4d59e8134515",
+  "source": "Guardian",
+  "title": "Welcome to the liaison committee, home to Andy Burnham’s cosy AI apocalypse | John Crace",
+  "summary": "In a remarkably polite committee hearing, the prime minister insisted he didn’t want to alarm anyone, having done just that Sometimes the liaison committee is as interesting for what doesn’t get asked as for what does. You might have thought this super-committee, made up of the chairs of the various select committees, would have had plenty of questions for their first-ever session with the new…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-liaison-committee-ai-apocalypse",
+  "date": "2026-11-30T19:12:22+00:00"
+ },
+ {
+  "id": "3ce0eabfecd77c3c6bf5b58672a71b20",
+  "source": "Guardian",
+  "title": "Anthropic to announce it has cracked advanced data protection encryption",
+  "summary": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic’s encryption breakthrough and how will it affect data security? Anthropic will announce it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers, the Guardian understands. The revelation came as the $1.3tn (£1tn) company behind the…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+  "date": "2026-11-30T18:30:45+00:00"
+ },
+ {
+  "id": "da7d7209858f2557954defc05d4a4655",
+  "source": "MIT Tech Review",
+  "title": "AI has helped crack the No. 1 problem in math. What now?",
+  "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+  "date": "2026-11-30T18:19:07+00:00"
+ },
+ {
+  "id": "b4816ca86c31fc06c0d0362d7291d30d",
+  "source": "Wired",
+  "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+  "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+  "date": "2026-11-30T18:02:03+00:00"
+ },
+ {
+  "id": "24b907e80d483be9e89ce383b8e090b4",
+  "source": "TechCrunch",
+  "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+  "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+  "date": "2026-11-30T17:00:00+00:00"
+ },
+ {
+  "id": "7304733235c13a0ddfbf345c9f30d389",
+  "source": "Google AI",
+  "title": "How agents are reshaping software engineering",
+  "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "date": "2026-11-30T17:00:00+00:00"
+ },
+ {
   "id": "f3d15cb1efc4a0b5f6b7c7204ac33e7e",
   "source": "TechCrunch",
   "title": "Google backtracks on controversial AI training policy",
@@ -240,6 +360,16 @@
   "date": "2026-11-30T08:00:00+00:00"
  },
  {
+  "id": "918119b97d22407d5faae1306d4e4ee5",
+  "source": "OpenAI",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/netomi-2026",
+  "date": "2026-11-30T08:00:00+00:00"
+ },
+ {
   "id": "dd1bfc404bd5088c397518679ba93f6d",
   "source": "Wired",
   "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
@@ -268,6 +398,26 @@
   "summary_ar": "",
   "link": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
   "date": "2026-11-30T06:00:30+00:00"
+ },
+ {
+  "id": "a7cf6815d7e0683203ff6a63e380c956",
+  "source": "OpenAI",
+  "title": "People must remain in control of the future",
+  "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "date": "2026-11-30T00:00:00+00:00"
+ },
+ {
+  "id": "421841b9f134c1a71cdd8382f9c8404a",
+  "source": "OpenAI",
+  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "date": "2026-11-30T00:00:00+00:00"
  },
  {
   "id": "944f2102adf25367350da86e8ccd12d2",
