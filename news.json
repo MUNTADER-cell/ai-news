@@ -1,5 +1,105 @@
 [
  {
+  "id": "3b564a1fc6b6532b38f23201a2be67df",
+  "source": "MIT Tech Review",
+  "title": "The Download: AI’s impacts on cryptography and medicine",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+  "date": "2026-12-01T13:10:00+00:00"
+ },
+ {
+  "id": "726a78f8c1bdd3da4f3d4872d5df0ecf",
+  "source": "Guardian",
+  "title": "‘Why are people’s bowels in an uproar?’ David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth",
+  "summary": "Director insists that using artificial intelligence to adjust the appearance of Brad Pitt’s wig isn’t ‘hurting cinema’ and film-makers must embrace the new tech David Fincher has defended his use of generative AI in his new film, The Further Mis-Adventures of Cliff Booth, a follow-up to Quentin Tarantino’s Once Upon a Time in Hollywood, saying he “just [doesn’t] understand why people’s bowels are…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
+  "date": "2026-12-01T13:00:00+00:00"
+ },
+ {
+  "id": "a2ed34448d00868919d34fb974c89e15",
+  "source": "MIT Tech Review",
+  "title": "Securing the enterprise with AI detection and response",
+  "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+  "date": "2026-12-01T13:00:00+00:00"
+ },
+ {
+  "id": "02ae2a6fbbafe94211ad8d67cfe727d0",
+  "source": "BBC",
+  "title": "Canada warns some public websites may go offline after AI cyber threats",
+  "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-01T12:44:26+00:00"
+ },
+ {
+  "id": "1dc831bda624a0c355e4bc58e0dd04cf",
+  "source": "MIT Tech Review",
+  "title": "Raising the stakes for enterprise networks with AI modernization",
+  "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+  "date": "2026-12-01T12:00:00+00:00"
+ },
+ {
+  "id": "7966d9e2b8e1abb0adbdf549cf2f65dc",
+  "source": "The Verge",
+  "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+  "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+  "date": "2026-12-01T11:48:41+00:00"
+ },
+ {
+  "id": "3d19879ec3b21fdba85c456cb96f8044",
+  "source": "Guardian",
+  "title": "California’s consumer czar Rohit Chopra is coming for the chatbots",
+  "summary": "Former CFPB chief discusses his new role as the state’s top consumer regulator, oversight of AI and why consumers feel powerless against corporations Rohit Chopra knows a thing or two about fighting for consumers. As the former head of the Consumer Financial Protection Bureau (CFPB), leading the agency before it was gutted by the Trump administration, he gained a reputation as a staunch regulator…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai",
+  "date": "2026-12-01T11:00:51+00:00"
+ },
+ {
+  "id": "55f3925b497075d4e02c0092a17d6fa8",
+  "source": "Wired",
+  "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+  "summary": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+  "date": "2026-12-01T11:00:00+00:00"
+ },
+ {
+  "id": "09ba8871ceae833240b24a5861ac2e37",
+  "source": "Wired",
+  "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+  "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+  "date": "2026-12-01T11:00:00+00:00"
+ },
+ {
+  "id": "3525699842eb4abc8ef8e2a9e7e02b89",
+  "source": "MIT Tech Review",
+  "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+  "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+  "date": "2026-12-01T10:25:16+00:00"
+ },
+ {
   "id": "a4e36d504c5bf49d28a0578cbab66adb",
   "source": "BBC",
   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
