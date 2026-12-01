@@ -1,5 +1,35 @@
 [
  {
+  "id": "a4e36d504c5bf49d28a0578cbab66adb",
+  "source": "BBC",
+  "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+  "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-01T08:40:34+00:00"
+ },
+ {
+  "id": "8db21c52b2f4d197e072596dbaf140f3",
+  "source": "TechCrunch",
+  "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+  "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+  "date": "2026-12-01T08:30:00+00:00"
+ },
+ {
+  "id": "4c7465e3d9e0bc998cb70a8452f8720a",
+  "source": "TechCrunch",
+  "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+  "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+  "date": "2026-12-01T08:00:00+00:00"
+ },
+ {
   "id": "ca078f45973106d48a58348337df4402",
   "source": "Guardian",
   "title": "AI experts to be embedded around England to link up public services",
