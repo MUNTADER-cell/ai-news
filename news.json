@@ -1,5 +1,135 @@
 [
  {
+  "id": "d9c43f37e4f22930825333d4342128a4",
+  "source": "TechCrunch",
+  "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+  "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+  "date": "2026-12-01T21:31:12+00:00"
+ },
+ {
+  "id": "4dc1d6527b987091fb8525bb59442191",
+  "source": "TechCrunch",
+  "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+  "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+  "date": "2026-12-01T21:21:29+00:00"
+ },
+ {
+  "id": "2efc86aff7b26e2ae081f7196f09d46c",
+  "source": "The Verge",
+  "title": "Anthropic seemed poised to end privacy — then its research dropped",
+  "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+  "date": "2026-12-01T21:07:43+00:00"
+ },
+ {
+  "id": "f9e175df42f04019e8767c9a24a79c95",
+  "source": "TechCrunch",
+  "title": "There’s a lot of open-source robotics data all of a sudden",
+  "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+  "date": "2026-12-01T20:50:04+00:00"
+ },
+ {
+  "id": "7c1ba4c115c883e15b6f09a42b1f6799",
+  "source": "The Verge",
+  "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+  "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+  "date": "2026-12-01T20:45:10+00:00"
+ },
+ {
+  "id": "cc3bd3c60b1599de07c0acd4ba648205",
+  "source": "Wired",
+  "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+  "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+  "date": "2026-12-01T20:42:45+00:00"
+ },
+ {
+  "id": "c2487d836848d42cb19057182f4e8bb0",
+  "source": "BBC",
+  "title": "Tech Life",
+  "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-01T20:30:00+00:00"
+ },
+ {
+  "id": "4fe9699e435367451ae7bce2e4c0b74d",
+  "source": "TechCrunch",
+  "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+  "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+  "date": "2026-12-01T20:16:23+00:00"
+ },
+ {
+  "id": "1b420c75be6e664a76fc41c9f92112a5",
+  "source": "TechCrunch",
+  "title": "Meta’s Muse Charm is officially on sale",
+  "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+  "date": "2026-12-01T20:11:18+00:00"
+ },
+ {
+  "id": "acebe20627149f16631553e3c2a1401c",
+  "source": "Ars Technica",
+  "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+  "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+  "date": "2026-12-01T19:17:08+00:00"
+ },
+ {
+  "id": "756cb3c09786c9332b6f19f44262f424",
+  "source": "TechCrunch",
+  "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+  "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+  "date": "2026-12-01T18:59:25+00:00"
+ },
+ {
+  "id": "462d076435f600e3317d577536fdc2bb",
+  "source": "Guardian",
+  "title": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
+  "summary": "Tech firms have a responsibility to protect humanity, yet their financial commitments push them to accelerate the very process that they warn could endanger it When the bosses of the two frontier AI firms, OpenAI and Anthropic, simultaneously warn that humans risk losing control of their technologies as they edge closer to “superintelligence”, it is time to listen. Part of the reason why can be…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
+  "date": "2026-12-01T18:32:33+00:00"
+ },
+ {
+  "id": "860db23422fb1634f03c44abc880880a",
+  "source": "Guardian",
+  "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+  "summary": "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome OpenAI’s frontier model has cracked the most difficult cyber-challenge ever set by the UK’s AI Security Institute (AISI), taking just over five hours to solve a problem that took a team of human experts five months to set. In the latest leap forward in AI’s capacity to mount sophisticated…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+  "date": "2026-12-01T18:07:21+00:00"
+ },
+ {
   "id": "0d34e84f0c9b714d06d7df2ee83b3868",
   "source": "TechCrunch",
   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
