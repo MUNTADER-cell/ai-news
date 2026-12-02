@@ -1,5 +1,25 @@
 [
  {
+  "id": "d819c242291aaba038f54d7e921167fb",
+  "source": "NYT",
+  "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+  "summary": "A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+  "date": "2026-12-02T05:22:51+00:00"
+ },
+ {
+  "id": "d4dadabd33436637315b4d167f5a5e04",
+  "source": "Guardian",
+  "title": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+  "summary": "Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed artificial intelligence tools into schools, including a class-action lawsuit from parents of school-aged children and lawmakers calling for an investigation of the company. Parents from eight states filed a lawsuit Tuesday…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+  "date": "2026-12-02T02:38:36+00:00"
+ },
+ {
   "id": "cf87d6dda14586739f55303abe1e25a2",
   "source": "Guardian",
   "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
