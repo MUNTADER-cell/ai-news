@@ -1,5 +1,45 @@
 [
  {
+  "id": "cf87d6dda14586739f55303abe1e25a2",
+  "source": "Guardian",
+  "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
+  "summary": "Allegations Nvidia’s chips have been continually diverted to China have rocked the AI industry and sent global stock markets reeling On Tuesday Jensen Huang, the CEO of Nvidia, testified before US lawmakers over allegations that his firm’s advanced computing chips were diverted to China in violation of US law. The grilling follows revelations that Huang may have been the target of a Chinese…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+  "date": "2026-12-02T00:50:46+00:00"
+ },
+ {
+  "id": "ae7a00631119e20d982ab34324980007",
+  "source": "TechCrunch",
+  "title": "The unfolding Jensen Huang scandal: a timeline",
+  "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+  "date": "2026-12-01T23:45:58+00:00"
+ },
+ {
+  "id": "76e1742b8cf83909749ff18f78326e1a",
+  "source": "TechCrunch",
+  "title": "You can now use Claude by talking to your Apple Watch",
+  "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+  "date": "2026-12-01T23:25:16+00:00"
+ },
+ {
+  "id": "d938a956305919b26ff80904fb17b0d1",
+  "source": "The Verge",
+  "title": "Google will allow you to opt out of AI training without losing your search history",
+  "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+  "date": "2026-12-01T22:15:33+00:00"
+ },
+ {
   "id": "d9c43f37e4f22930825333d4342128a4",
   "source": "TechCrunch",
   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
@@ -67,6 +107,16 @@
   "title_ar": "",
   "summary_ar": "",
   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-01T20:30:00+00:00"
+ },
+ {
+  "id": "f100a06355d5583e917e758e01dec614",
+  "source": "BBC",
+  "title": "Tech Life",
+  "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-01T20:30:00+00:00"
  },
  {
