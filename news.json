@@ -1,5 +1,45 @@
 [
  {
+  "id": "26298168607d623bc5a097e132512f70",
+  "source": "MIT Tech Review",
+  "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+  "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+  "date": "2026-12-02T10:00:00+00:00"
+ },
+ {
+  "id": "dafc90c7e82588608c6cc6784ba802f3",
+  "source": "BBC",
+  "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+  "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T07:15:18+00:00"
+ },
+ {
+  "id": "3d839fe39dafc68e64e5bd4502865584",
+  "source": "Guardian",
+  "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
+  "summary": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks. The AI-enabled hack that brought down the Department for Work and Pensions’ IT systems over the weekend seemed to have rattled the British prime ministerand he was talking…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+  "date": "2026-12-02T07:00:26+00:00"
+ },
+ {
+  "id": "53674780b5291da1a1186be9d1dd2b47",
+  "source": "Guardian",
+  "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+  "summary": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deaths Thousands of patients in England are to be offered a world-first AI test that can predict the risk of heart attacks a decade in advance. Guidance published on Wednesday by the National Institute for Health and Care Excellence (Nice) recommends the use of the AI tool,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+  "date": "2026-12-02T06:00:25+00:00"
+ },
+ {
   "id": "d819c242291aaba038f54d7e921167fb",
   "source": "NYT",
   "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
