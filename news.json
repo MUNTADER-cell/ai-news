@@ -1,5 +1,115 @@
 [
  {
+  "id": "6bc3d37f5bd58805a4609d5a06373111",
+  "source": "Guardian",
+  "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
+  "summary": "In my view, we should take the warnings of scientists and experts extremely seriously, and we should act now to prevent a catastrophe for humanity Let me be clear: the extraordinarily rapid growth of artificial intelligence poses an unprecedented threat to our economy and the possible loss of many millions of jobs. It poses a threat to privacy rights in America. It poses a threat to the emotional…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
+  "date": "2026-12-02T21:29:49+00:00"
+ },
+ {
+  "id": "c29e1fdd2aa19df0d6b6c473d2d07a65",
+  "source": "Guardian",
+  "title": "'Better safer than sorry': Bernie Sanders declares AI a ‘national emergency’ – video",
+  "summary": "Bernie Sanders, the independent senator from Vermont, declared AI to be a 'national emergency' on the US Senate floor on Wednesday amid mounting fears over the potential effect of the technology’s rapid development Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video",
+  "date": "2026-12-02T21:12:38+00:00"
+ },
+ {
+  "id": "83f7513e7436a0b43b40b0a1bfc1ee7f",
+  "source": "TechCrunch",
+  "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+  "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+  "date": "2026-12-02T20:46:53+00:00"
+ },
+ {
+  "id": "5af2efeed0818b40fd356884479b0d16",
+  "source": "Guardian",
+  "title": "Anthony Albanese’s reading list: which six books should the PM be reading this summer?",
+  "summary": "At the end of each year, the Grattan Institute compiles a list of must-reads for the prime minister. Here are the titles it recommends in 2026 For the summer holidays, many of us – the prime minister included – will be looking for some good reads to help us make sense of the world we are living in, and there is no doubt we are living through turbulent times. This year’s list invites readers to…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb",
+  "date": "2026-12-02T20:16:04+00:00"
+ },
+ {
+  "id": "006f532afb23f72d52ad0c895b9c20cb",
+  "source": "Guardian",
+  "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+  "summary": "Marking its third round of job cuts this year, an internal memo sent to staff said the company is ‘making significant changes’ Business Insider has announced plans to cut approximately 25% of its workforce, marking its third round of job cuts this year amid decreased site traffic and the rise of AI. In an internal memo to staff on Wednesday, CEO Christian Baesler said the publisher, which is…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+  "date": "2026-12-02T20:01:10+00:00"
+ },
+ {
+  "id": "676fa2e45a4f54ce03eab9b159ffad57",
+  "source": "OpenAI",
+  "title": "The demand for frontier intelligence",
+  "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "date": "2026-12-02T20:00:00+00:00"
+ },
+ {
+  "id": "73d3433ff7633b6bbb8d18fe5f21846d",
+  "source": "Guardian",
+  "title": "'Sorry about that': Jensen Huang speaks at Nvidia conference after company scandal – video",
+  "summary": "Nvidia’s embattled CEO made a surprise appearance at his company’s conference in Washington DC on Wednesday, the day after he was on Capitol Hill for interviews with US lawmakers over his relationship with an alleged Chinese intelligence asset Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/video/2026/dec/02/jensen-huang-speaks-at-nvidia-conference-after-company-scandal-video",
+  "date": "2026-12-02T19:57:07+00:00"
+ },
+ {
+  "id": "0261e4a156aba16b8b135c62dc443ee1",
+  "source": "Wired",
+  "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+  "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+  "date": "2026-12-02T19:38:13+00:00"
+ },
+ {
+  "id": "04ead8f0c974315503d414e357755782",
+  "source": "Guardian",
+  "title": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech",
+  "summary": "Independent senator urges pause on advanced AI systems as the industry’s own leaders call for safeguards on development Bernie Sanders declared AI to be a “national emergency” on the floor of the US Senate on Wednesday amid mounting fears over the potential effect of the technology’s rapid development. The independent senator – one of the country’s most prominent progressive leaders – called for…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
+  "date": "2026-12-02T19:37:59+00:00"
+ },
+ {
+  "id": "6f08fea0b832314eb66c33afbdf59813",
+  "source": "TechCrunch",
+  "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+  "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  "date": "2026-12-02T19:29:16+00:00"
+ },
+ {
+  "id": "3ef4e0d80cd94df6c4ee8390c7866ee9",
+  "source": "The Verge",
+  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+  "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+  "date": "2026-12-02T19:01:43+00:00"
+ },
+ {
   "id": "8feca21a5b516f4c353848387f939152",
   "source": "TechCrunch",
   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
@@ -238,6 +348,16 @@
   "summary_ar": "",
   "link": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
   "date": "2026-12-02T02:38:36+00:00"
+ },
+ {
+  "id": "395ef68e91e7b3893e30e8df67b72bff",
+  "source": "OpenAI",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "date": "2026-12-02T01:05:00+00:00"
  },
  {
   "id": "cf87d6dda14586739f55303abe1e25a2",
