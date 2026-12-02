@@ -1,5 +1,125 @@
 [
  {
+  "id": "8feca21a5b516f4c353848387f939152",
+  "source": "TechCrunch",
+  "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+  "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+  "date": "2026-12-02T17:02:00+00:00"
+ },
+ {
+  "id": "95747d090bc62769160b9bb1f6ee970b",
+  "source": "TechCrunch",
+  "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+  "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+  "date": "2026-12-02T16:55:23+00:00"
+ },
+ {
+  "id": "9f8f80e4bfea56bb4069c7af9990d343",
+  "source": "Wired",
+  "title": "Lots of Popular Deepfake Nude Apps Are Still Available in Europe Despite Ban",
+  "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+  "date": "2026-12-02T16:53:30+00:00"
+ },
+ {
+  "id": "ab16d0bd2d168282c93947a3b10937d6",
+  "source": "Guardian",
+  "title": "Did Anthropic just break encryption? - video",
+  "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/science/video/2026/dec/02/did-anthropic-just-break-encryption-video",
+  "date": "2026-12-02T16:31:52+00:00"
+ },
+ {
+  "id": "1e9107a3d2656747d0b59a67eb477d05",
+  "source": "TechCrunch",
+  "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+  "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+  "date": "2026-12-02T16:00:00+00:00"
+ },
+ {
+  "id": "db682fa5a93b33bc07b36c671189b484",
+  "source": "The Verge",
+  "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+  "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+  "date": "2026-12-02T16:00:00+00:00"
+ },
+ {
+  "id": "bc511b45e119779f0bfad2e52c720957",
+  "source": "Guardian",
+  "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+  "summary": "Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselves against the risk of cyber-attacks and AI-related disruption, a minister has said. Hard on the heels of government warnings to stock up on food and water in case of a disaster, officials are now urging the…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+  "date": "2026-12-02T15:27:49+00:00"
+ },
+ {
+  "id": "1f089d7bb22c45d6e7b31aef4672ce47",
+  "source": "Guardian",
+  "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
+  "summary": "One of the company’s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company’s artificial intelligence models had cracked an advanced form of encryption , the process that protects sensitive online data and provides the foundation for a secure internet. The AI firm stated on Monday that it would delay the release…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
+  "date": "2026-12-02T15:00:34+00:00"
+ },
+ {
+  "id": "935076eec52d7dbb9be65baf47b25d5c",
+  "source": "TechCrunch",
+  "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+  "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+  "date": "2026-12-02T14:35:00+00:00"
+ },
+ {
+  "id": "e11a97b2448c8a96f918568492ff2034",
+  "source": "The Verge",
+  "title": "OpenAI just dropped the cost of Dots by $80 a month",
+  "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+  "date": "2026-12-02T14:30:00+00:00"
+ },
+ {
+  "id": "d3d53280ac5b4238c485f8665a369cb5",
+  "source": "Guardian",
+  "title": "Did Anthropic just break encryption? – podcast",
+  "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
+  "date": "2026-12-02T14:18:23+00:00"
+ },
+ {
+  "id": "a649d103012d939a509336134c0cc3c1",
+  "source": "TechCrunch",
+  "title": "AWS is making Anthropic Claude available on-premises for the first time",
+  "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+  "date": "2026-12-02T14:00:00+00:00"
+ },
+ {
   "id": "560b6ad52ba1557c3f2f2762fc490970",
   "source": "TechCrunch",
   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
@@ -128,6 +248,16 @@
   "summary_ar": "",
   "link": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
   "date": "2026-12-02T00:50:46+00:00"
+ },
+ {
+  "id": "a9ce47e4af7f327ff5916c22c19bab56",
+  "source": "OpenAI",
+  "title": "Bringing dots to more people in ChatGPT",
+  "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "date": "2026-12-02T00:00:00+00:00"
  },
  {
   "id": "ae7a00631119e20d982ab34324980007",
