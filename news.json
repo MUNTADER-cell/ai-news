@@ -1,5 +1,25 @@
 [
  {
+  "id": "f9c16bf31afaa5fdf5fcd6f045b1abc6",
+  "source": "Wired",
+  "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+  "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+  "date": "2026-12-03T00:00:00+00:00"
+ },
+ {
+  "id": "2354273f7b83ea701eadce30c303a62e",
+  "source": "Guardian",
+  "title": "Ministers announce CCTV camera trial in nurseries in England",
+  "summary": "Exclusive: Pilot surveillance scheme comes as early years sector has been under scrutiny over child safety Ministers have announced a trial of CCTV cameras in nurseries in England after a series of high-profile abuse scandals. The pilot will see video surveillance in up to 90 early years settings after an expert review found compelling evidence they made nurseries safer. Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/education/2026/dec/02/ministers-announce-cctv-camera-trial-surveillance-nurseries-england",
+  "date": "2026-12-02T22:30:33+00:00"
+ },
+ {
   "id": "6bc3d37f5bd58805a4609d5a06373111",
   "source": "Guardian",
   "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
@@ -57,6 +77,16 @@
   "title_ar": "",
   "summary_ar": "",
   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "date": "2026-12-02T20:00:00+00:00"
+ },
+ {
+  "id": "6238cbd6407ed1ee281d37fdd0a44f2c",
+  "source": "OpenAI",
+  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/leave-a-nest",
   "date": "2026-12-02T20:00:00+00:00"
  },
  {
@@ -377,6 +407,26 @@
   "title_ar": "",
   "summary_ar": "",
   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "date": "2026-12-02T00:00:00+00:00"
+ },
+ {
+  "id": "681a0ed62878c3423a612db01688c87f",
+  "source": "OpenAI",
+  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/godaddy",
+  "date": "2026-12-02T00:00:00+00:00"
+ },
+ {
+  "id": "cda41b69358957812e7467dff9ce6e87",
+  "source": "OpenAI",
+  "title": "Momentic builds software tests that adapt as products change",
+  "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/momentic",
   "date": "2026-12-02T00:00:00+00:00"
  },
  {
