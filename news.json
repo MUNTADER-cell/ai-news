@@ -1,5 +1,55 @@
 [
  {
+  "id": "28ebdd79ddd688c7a333bf6da11945c0",
+  "source": "NYT",
+  "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+  "summary": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
+  "date": "2026-12-03T13:01:02+00:00"
+ },
+ {
+  "id": "fe00b0c4d1c67c9493e9fcfde1e2cbbd",
+  "source": "Guardian",
+  "title": "New York put a moratorium on datacenters. A huge project may get built beside an Indigenous community anyway",
+  "summary": "The state passed one of the most aggressive moratoriums in the US, yet hasn’t ruled on its impact on a major project When Grandell Logan was growing up, his dad would take him into the Big Woods, a 400-hectare (1,000 acre) forest on the Tonawanda reservation near Buffalo, New York , to teach him about plant medicines and the spirituality behind them. “It’s something that I cherish: the fact that…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
+  "date": "2026-12-03T13:00:52+00:00"
+ },
+ {
+  "id": "727d73158c9b89859ec18f2287cdb5d7",
+  "source": "NYT",
+  "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+  "summary": "Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+  "date": "2026-12-03T12:23:38+00:00"
+ },
+ {
+  "id": "087cd4d938c817408db149712bc5d51a",
+  "source": "Guardian",
+  "title": "Art Basel Miami 2026: artists confront onset of AI and advanced technology",
+  "summary": "At this year’s assembly, artists from across the world will showcase work, many of which grapples with and makes the most of our brave new tech-first world “It’s nice to have it be AI without it having to be words,” mixed media artist Sarah Meyohas said while discussing her contribution to this year’s Art Basel Miami Beach. “We’re used to AI just being words, words, words, but that’s only the…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology",
+  "date": "2026-12-03T11:00:49+00:00"
+ },
+ {
+  "id": "946914f562418d631f43d5a496286291",
+  "source": "Guardian",
+  "title": "Arm CEO ‘negotiates hundreds of millions in pay’ after rejecting Nvidia approach",
+  "summary": "Rene Haas affirmed ‘long-term commitment’ to chip designer hours before Jensen Huang’s reinstatement Business live – latest updates Arm’s chief executive has reportedly negotiated a pay package worth hundreds of millions of dollars as the UK-headquartered chip designer fought off an approach from Nvidia. Rene Haaswill become one of the highest-paid executives in the world if the pay deal is…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
+  "date": "2026-12-03T10:54:15+00:00"
+ },
+ {
   "id": "57a9a49cc8d0519d30d5db1e124df97f",
   "source": "The Verge",
   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
