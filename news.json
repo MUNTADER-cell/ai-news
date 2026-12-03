@@ -1,5 +1,75 @@
 [
  {
+  "id": "c0b74b3463740e5260312d8b2211c121",
+  "source": "BBC",
+  "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+  "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-03T21:35:35+00:00"
+ },
+ {
+  "id": "3e3b545a4ab69db60fb373c0d78672bf",
+  "source": "The Verge",
+  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+  "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "date": "2026-12-03T20:22:46+00:00"
+ },
+ {
+  "id": "46fbf590378c70ef3de11433f2cd891e",
+  "source": "TechCrunch",
+  "title": "The most important indicator in AI hasn’t turned red yet",
+  "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+  "date": "2026-12-03T19:59:55+00:00"
+ },
+ {
+  "id": "fb633faa87bc5c09d5b4faffb88e99a3",
+  "source": "TechCrunch",
+  "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+  "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+  "date": "2026-12-03T19:52:11+00:00"
+ },
+ {
+  "id": "092a4b494f0b5ba623030b02ee3d5944",
+  "source": "Guardian",
+  "title": "Has AI cracked encryption? - The Latest",
+  "summary": "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence. OpenAI, Anthropic and Google are among a coalition of major tech companies urging organisations to upgrade to more advanced encryption as soon as possible. It comes after the US…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
+  "date": "2026-12-03T18:33:23+00:00"
+ },
+ {
+  "id": "3a46a259bedc546edebdb47b3e4edf53",
+  "source": "The Verge",
+  "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+  "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+  "date": "2026-12-03T18:00:00+00:00"
+ },
+ {
+  "id": "d93e55103b998f958ac0b8f4141ea6c7",
+  "source": "Google AI",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "summary": "Mid-conversation instruction and tool changes preview",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "date": "2026-12-03T18:00:00+00:00"
+ },
+ {
   "id": "a35befc9dc3bf54a1794da4c69111bf0",
   "source": "Guardian",
   "title": "‘No longer a drill’: has AI cracked encryption? – The Latest",
@@ -240,6 +310,16 @@
   "date": "2026-12-03T14:00:00+00:00"
  },
  {
+  "id": "fb911acb13b779dd094ba29209480c32",
+  "source": "Google AI",
+  "title": "3 Gemini holiday trends — and prompts to try",
+  "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "date": "2026-12-03T14:00:00+00:00"
+ },
+ {
   "id": "28ebdd79ddd688c7a333bf6da11945c0",
   "source": "NYT",
   "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
@@ -268,6 +348,16 @@
   "summary_ar": "",
   "link": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
   "date": "2026-12-03T12:23:38+00:00"
+ },
+ {
+  "id": "76e8e51788c3b3ada1cf7a72839f53a7",
+  "source": "OpenAI",
+  "title": "How we measure alignment",
+  "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/how-we-measure-alignment",
+  "date": "2026-12-03T12:00:00+00:00"
  },
  {
   "id": "087cd4d938c817408db149712bc5d51a",
@@ -358,6 +448,16 @@
   "summary_ar": "",
   "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-03T09:38:03+00:00"
+ },
+ {
+  "id": "34afae1a207510bd3e20c8d55c5fca96",
+  "source": "OpenAI",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/pillsbury",
+  "date": "2026-12-03T08:00:00+00:00"
  },
  {
   "id": "e4a88d6c88601e530bdc08e0d6f4b0fa",
