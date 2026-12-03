@@ -1,5 +1,45 @@
 [
  {
+  "id": "e4a88d6c88601e530bdc08e0d6f4b0fa",
+  "source": "Guardian",
+  "title": "Here’s my problem with the AI apocalypse: how can the end of the world seem so boring? | Emma Brockes",
+  "summary": "I get it: the threat posed by AI could not be more serious. Sadly it’s also significantly less interesting than whether Olivia Colman will be the next M in James Bond I thought I was doing well this week when I enabled Face ID on the banking apps on my phone. I’d been meaning to do it for a while, and although I couldn’t figure out the next step, which was to hide the apps in a secret folder,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/03/ai-apocalypse-boring-serious-cyber-hacking",
+  "date": "2026-12-03T06:00:44+00:00"
+ },
+ {
+  "id": "69c7236b93ebe60b1606b147851cbfc7",
+  "source": "Guardian",
+  "title": "AI boom in Europe could create as much annual pollution as Belgium",
+  "summary": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution by 2035 Europe’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium, an investigation has found. Carbon pollution from datacentres could increase eightfold if developers realise plans to build almost 800 chip-filled facilities, a…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
+  "date": "2026-12-03T05:00:44+00:00"
+ },
+ {
+  "id": "3f6003f059ab80f0ce9c3fa749bcd84c",
+  "source": "Guardian",
+  "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+  "summary": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content.…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+  "date": "2026-12-03T03:00:38+00:00"
+ },
+ {
+  "id": "7dabbf044855c7041f44ab395e208c1b",
+  "source": "TechCrunch",
+  "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+  "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+  "date": "2026-12-03T02:10:36+00:00"
+ },
+ {
   "id": "f9c16bf31afaa5fdf5fcd6f045b1abc6",
   "source": "Wired",
   "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
@@ -328,6 +368,16 @@
   "summary_ar": "",
   "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
   "date": "2026-12-02T10:00:00+00:00"
+ },
+ {
+  "id": "02d82fd4f8c05e48f5844f7b0de9cd4a",
+  "source": "OpenAI",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "date": "2026-12-02T08:00:00+00:00"
  },
  {
   "id": "dafc90c7e82588608c6cc6784ba802f3",
