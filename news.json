@@ -1,5 +1,245 @@
 [
  {
+  "id": "a35befc9dc3bf54a1794da4c69111bf0",
+  "source": "Guardian",
+  "title": "‘No longer a drill’: has AI cracked encryption? – The Latest",
+  "summary": "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence. OpenAI, Anthropic and Google are among a coalition of major tech companies urging organisations to upgrade to more advanced encryption as soon as possible. It comes after the US…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/news/audio/2026/dec/03/no-longer-a-drill-has-ai-cracked-encryption-the-latest",
+  "date": "2026-12-03T17:48:00+00:00"
+ },
+ {
+  "id": "7d07e979ee17580bbb6f594d2a951bc7",
+  "source": "The Verge",
+  "title": "My AI shopping agent failed me on Black Friday",
+  "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+  "date": "2026-12-03T17:42:52+00:00"
+ },
+ {
+  "id": "e3a55b95fa5497e55af06ce530d5b7b1",
+  "source": "NYT",
+  "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+  "summary": "Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+  "date": "2026-12-03T17:41:52+00:00"
+ },
+ {
+  "id": "6f5cba8eceda07f88e8cfe118deb29a0",
+  "source": "Guardian",
+  "title": "Ben Jennings on this year’s Christmas list – cartoon",
+  "summary": "Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/03/ben-jennings-on-this-years-christmas-list-us-tech-companies-ai-el-nino-cartoon",
+  "date": "2026-12-03T17:41:34+00:00"
+ },
+ {
+  "id": "a1ba9a8e179e09523f9276ce3f5516e7",
+  "source": "TechCrunch",
+  "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+  "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+  "date": "2026-12-03T17:36:34+00:00"
+ },
+ {
+  "id": "98c7ec0e3ca28875cf06d20992b5e3fc",
+  "source": "The Verge",
+  "title": "LinkedIn still has a ton of AI posts",
+  "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+  "date": "2026-12-03T17:30:05+00:00"
+ },
+ {
+  "id": "810162d612d77ed3f0f5f76a4a0c909f",
+  "source": "TechCrunch",
+  "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+  "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+  "date": "2026-12-03T16:40:08+00:00"
+ },
+ {
+  "id": "58a5308cf4243b353481a18889b0347d",
+  "source": "TechCrunch",
+  "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+  "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+  "date": "2026-12-03T16:27:49+00:00"
+ },
+ {
+  "id": "41c1ba62a4240ad23e4b055590520789",
+  "source": "The Verge",
+  "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+  "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+  "date": "2026-12-03T16:24:27+00:00"
+ },
+ {
+  "id": "157edc9203d7ff106c2e4d2079fc0ec0",
+  "source": "Guardian",
+  "title": "What are the concerns about encryption and what secrets are at stake?",
+  "summary": "AI advances are said to be weakening protections for sensitive information. Here is what you need to know US tech companies and security agencies on both sides of the Atlantic have urged organisations to adopt stronger standards of encryption amid concerns that AI advances are weakening protections for sensitive information. “Do not ignore this,” said one leading cybersecurity figure. Here we…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
+  "date": "2026-12-03T16:05:57+00:00"
+ },
+ {
+  "id": "01e51e2d67f970e4fd1b2ac3f9f1d92e",
+  "source": "TechCrunch",
+  "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+  "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+  "date": "2026-12-03T15:48:02+00:00"
+ },
+ {
+  "id": "98f3cf3be1ffb2ea64063af1134af02e",
+  "source": "Guardian",
+  "title": "Is the UK government prepared for an AI attack? – podcast",
+  "summary": "Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on the Department for Work and Pensions. Speaking to MPs at the liaison committee, he said AI was reaching a dangerous tipping point. Now, a further warning has emerged from firms including OpenAI and Anthropic that stronger safeguards are needed urgently to protect our data. Is the…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+  "date": "2026-12-03T15:39:50+00:00"
+ },
+ {
+  "id": "f524fc40b56991cb002990559396874a",
+  "source": "Guardian",
+  "title": "China proposes ‘emotions kill switch’ for robot companions",
+  "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+  "date": "2026-12-03T15:37:09+00:00"
+ },
+ {
+  "id": "7dba59d335f7070dae5fef86113763d7",
+  "source": "TechCrunch",
+  "title": "Dew’s new web browser is an Arc alternative with AI agents",
+  "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+  "date": "2026-12-03T15:17:42+00:00"
+ },
+ {
+  "id": "f27d49b2455e24e838a3f88db80a1bb8",
+  "source": "The Verge",
+  "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+  "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+  "date": "2026-12-03T15:16:24+00:00"
+ },
+ {
+  "id": "29af37b3a16180f268b4fa32d66140df",
+  "source": "The Verge",
+  "title": "The head of Zocdoc is preparing for a world without websites",
+  "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+  "date": "2026-12-03T15:00:00+00:00"
+ },
+ {
+  "id": "17f6d4eabe3887ab765b512619dedb13",
+  "source": "NYT",
+  "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
+  "summary": "The debate over how to balance national security, innovation and business opportunity has taken on new urgency as the United States tries to protect its narrow lead over China in artificial intelligence.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+  "date": "2026-12-03T14:53:40+00:00"
+ },
+ {
+  "id": "eb32c0c1c312c9515a57929cb4f58dce",
+  "source": "TechCrunch",
+  "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+  "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+  "date": "2026-12-03T14:20:33+00:00"
+ },
+ {
+  "id": "2637441b861fe67e59b7ba4a1bf96cda",
+  "source": "Guardian",
+  "title": "Sorry, what? The Alanis Morissette who wrote the emotionally electric Jagged Little Pill now chooses emotionless AI? | Rebecca Shaw",
+  "summary": "To a closeted lesbian in grade 9, Alanis was bold, incisive and genuine. Decades later, I’m watching her endorse a technology that parrots human expression It feels like each week we learn about some new societal horror caused by the ever-growing prevalence of AI. We’ve seen the water guzzling, the environmental degradation, the people displaced from all manner of jobs. As a writer, I am also…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/04/alanis-morissette-who-wrote-jagged-little-pill-chooses-emotionless-ai",
+  "date": "2026-12-03T14:00:18+00:00"
+ },
+ {
+  "id": "b53e5e2303c828e5b435c5198669bd95",
+  "source": "Guardian",
+  "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
+  "summary": "Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email , free app or daily news podcast The Coalition has declared big AI “hasn’t made a convincing case” to change Australian copyright law, with resistance firming to Labor’s looming legislation threatening to shatter hopes of bipartisan cooperation. Guardian…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
+  "date": "2026-12-03T14:00:18+00:00"
+ },
+ {
+  "id": "2722e9d56199cb443526a98de9e73b63",
+  "source": "Wired",
+  "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+  "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+  "date": "2026-12-03T14:00:00+00:00"
+ },
+ {
+  "id": "6808058c36440c561cd3e341b854ce35",
+  "source": "MIT Tech Review",
+  "title": "Rethinking governance for AI at scale",
+  "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+  "date": "2026-12-03T14:00:00+00:00"
+ },
+ {
+  "id": "0c9985ce93b951dea85b513959643899",
+  "source": "MIT Tech Review",
+  "title": "Building for two complementary modes of AI work",
+  "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+  "date": "2026-12-03T14:00:00+00:00"
+ },
+ {
+  "id": "a0f109730caad378b45f24b0b731a0aa",
+  "source": "OpenAI",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/intuit",
+  "date": "2026-12-03T14:00:00+00:00"
+ },
+ {
   "id": "28ebdd79ddd688c7a333bf6da11945c0",
   "source": "NYT",
   "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
