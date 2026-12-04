@@ -1,5 +1,95 @@
 [
  {
+  "id": "f51f7d4b41f8f9b05dedf5fb97800c57",
+  "source": "Guardian",
+  "title": "As Trump fails to regulate AI, states are jumping in to lead the fight",
+  "summary": "Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn’t on the federal agenda Even as some AI safety researchers call unrestricted artificial intelligence development an existential threat to humanity, the posture of the Trump administration has been to fight regulation. In the name of AI development, Donald Trump…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+  "date": "2026-12-04T13:06:12+00:00"
+ },
+ {
+  "id": "d9f64feb8e22b16bb3416befdb0f1441",
+  "source": "BBC",
+  "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+  "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-04T12:39:42+00:00"
+ },
+ {
+  "id": "c75a9e02b7ed845862c8e5e51164831b",
+  "source": "Guardian",
+  "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+  "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO Business live – latest updates OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks. The company has struggled to increase its sales since September and is lagging behind…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+  "date": "2026-12-04T12:01:26+00:00"
+ },
+ {
+  "id": "4015bd1db3bfbeae1acf2fb8d28c8233",
+  "source": "The Verge",
+  "title": "Reframing reality",
+  "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+  "date": "2026-12-04T12:00:00+00:00"
+ },
+ {
+  "id": "6b080447b35a00401b5ef5fcf0e38848",
+  "source": "NYT",
+  "title": "Can A.I. Help You Get a Second Date?",
+  "summary": "“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html",
+  "date": "2026-12-04T11:08:37+00:00"
+ },
+ {
+  "id": "519c5546338d63f7552f1ebb607594d3",
+  "source": "Wired",
+  "title": "AI Kids Toys Are Close to Extinction This Christmas",
+  "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+  "date": "2026-12-04T11:00:00+00:00"
+ },
+ {
+  "id": "5b75a3d4f93034b182b41d2643e0b640",
+  "source": "Wired",
+  "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+  "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+  "date": "2026-12-04T10:30:00+00:00"
+ },
+ {
+  "id": "364f0e5e9f6f48a08167f40d1c1b13d3",
+  "source": "Guardian",
+  "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+  "summary": "Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth The global economy is at growing risk of an AI-related stock market crash and the fallout from the war in the Middle East, the Organisation for Economic Co-operation and Development has warned. Against a febrile backdrop in markets, the Paris-based group of leading industrialised…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+  "date": "2026-12-04T10:00:42+00:00"
+ },
+ {
+  "id": "f4c0202f860a3eb72965c67d1d5ebf1a",
+  "source": "MIT Tech Review",
+  "title": "Here’s how AI is hijacking the drug industry from the inside",
+  "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+  "date": "2026-12-04T10:00:00+00:00"
+ },
+ {
   "id": "bc2c0903628ec2dbb162ddbcb978dd93",
   "source": "Guardian",
   "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
