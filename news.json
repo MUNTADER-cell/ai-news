@@ -1,5 +1,45 @@
 [
  {
+  "id": "1ba4725931acad61669b8ad0bde2f881",
+  "source": "TechCrunch",
+  "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+  "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+  "date": "2026-12-04T18:52:15+00:00"
+ },
+ {
+  "id": "642f81549a56f888544c3c4dba2ce03f",
+  "source": "BBC",
+  "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+  "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-04T18:33:59+00:00"
+ },
+ {
+  "id": "5c1e5e5df31c851e91720211172f33ea",
+  "source": "Guardian",
+  "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+  "summary": "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he read something that stopped him in his tracks. As he made his way from Heathrow to the first in a series of constituency events across the country, the AI minister read a report…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
+  "date": "2026-12-04T18:12:21+00:00"
+ },
+ {
+  "id": "d027d43ba5cf09e96201b5b8f1d81c33",
+  "source": "Guardian",
+  "title": "AI and the power to transform society",
+  "summary": "Phil Godsiff and Cathy Mulligan say solving the Riemann hypothesis and determining what constitutes a just society are fundamentally different endeavours. Plus letters from Lewis M Lewin and Charles Walker Your editorial on artificial intelligence and the Riemann hypothesis ( 27 November ) rightly raises questions about democracy and the concentration of power. Yet the problem may lie less in the…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
+  "date": "2026-12-04T17:30:44+00:00"
+ },
+ {
   "id": "305343e655a786a3e53a17c5275e7b49",
   "source": "Guardian",
   "title": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
@@ -1457,6 +1497,16 @@
   "title_ar": "",
   "summary_ar": "",
   "link": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+  "date": "2026-12-01T16:47:02+00:00"
+ },
+ {
+  "id": "d73a7d0178c0594fa67dff0e6d64e0e8",
+  "source": "NYT",
+  "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
+  "summary": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthropic-crack-code.html",
   "date": "2026-12-01T16:47:02+00:00"
  },
  {
