@@ -1,5 +1,95 @@
 [
  {
+  "id": "305343e655a786a3e53a17c5275e7b49",
+  "source": "Guardian",
+  "title": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
+  "summary": "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdity As marketing strategies go, it’s certainly bold. This week, yet another tech boss decided the best way to sell his product was to make an already anxious global public freak out just a little more. “Do not ignore this. Do not underestimate it,” the CEO of…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
+  "date": "2026-12-04T16:45:03+00:00"
+ },
+ {
+  "id": "36c9e1ec4903dcc8789eb556d43e582c",
+  "source": "OpenAI",
+  "title": "Expanding AI access for California’s public servants",
+  "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/expanding-ai-access-california-government",
+  "date": "2026-12-04T16:00:00+00:00"
+ },
+ {
+  "id": "786fdcb774fa95567d22a299f11b1d28",
+  "source": "Guardian",
+  "title": "Martin Rowson on Trump and AI – cartoon",
+  "summary": "Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/04/martin-rowson-on-trump-and-ai-jensen-huang-nvidia-cartoon",
+  "date": "2026-12-04T15:35:37+00:00"
+ },
+ {
+  "id": "658086a6df547a7abd36f566ec1ade0a",
+  "source": "Guardian",
+  "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+  "summary": "As protests against the technology grow around the globe, here are some of the options for curbing its development Protesters will lead a “march against the machines” in London on Saturday as concerns mount over the impact of powerful AI systems . AI is a contentious political issue and voters are reacting to it, including rising up against the datacentres that are the central nervous systems of…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+  "date": "2026-12-04T14:47:55+00:00"
+ },
+ {
+  "id": "3f46a3b80a646a75b1078a808cce41f2",
+  "source": "Guardian",
+  "title": "King Charles warns ‘little time to lose’ to make AI safe at palace event",
+  "summary": "King unveils 10 voluntary principles of responsible AI use at reception attended by Andy Burnham and tech leaders King Charles has said “we have little time to lose” to make AI safe and called for a sense of “real, responsible urgency” as he encouraged industry leaders to take steps to ensure humans stay in control of the technology. Speaking at a Buckingham Palace event attended by Andy Burnham…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+  "date": "2026-12-04T14:40:51+00:00"
+ },
+ {
+  "id": "5f7f7d835a05555dedd669db6f49a3c7",
+  "source": "Guardian",
+  "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
+  "summary": "From job advertisements to cover letters and interviews with faceless avatars, artificial intelligence is rewriting the world of job-seeking “Open different doors. You may find a ‘you’ there that you never knew was yours,” reads my latest job application rejection letter from yet another recruiter. “Anything can happen,” promises the slightly mangled Mary Poppins quote. As a 36-year-old who once…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+  "date": "2026-12-04T14:00:56+00:00"
+ },
+ {
+  "id": "277f68ff6d6fc13d696497664e8e2302",
+  "source": "The Verge",
+  "title": "DoorDash systems were hacked using ‘automated AI tools’",
+  "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+  "date": "2026-12-04T13:57:34+00:00"
+ },
+ {
+  "id": "4c278484f22f5343758f08a0a93dd0ac",
+  "source": "Guardian",
+  "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
+  "summary": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled Nvidia CEO Jensen Huang for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+  "date": "2026-12-04T13:15:27+00:00"
+ },
+ {
+  "id": "5bd2716a43326c55d15354181ef8d8c8",
+  "source": "MIT Tech Review",
+  "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+  "date": "2026-12-04T13:10:00+00:00"
+ },
+ {
   "id": "f51f7d4b41f8f9b05dedf5fb97800c57",
   "source": "Guardian",
   "title": "As Trump fails to regulate AI, states are jumping in to lead the fight",
@@ -8,6 +98,16 @@
   "summary_ar": "",
   "link": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
   "date": "2026-12-04T13:06:12+00:00"
+ },
+ {
+  "id": "2b8705319b4aadabac312d01e5be5d39",
+  "source": "TechCrunch",
+  "title": "The biggest obstacle to runaway AI is paying for compute",
+  "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+  "date": "2026-12-04T13:00:00+00:00"
  },
  {
   "id": "d9f64feb8e22b16bb3416befdb0f1441",
