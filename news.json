@@ -1,5 +1,65 @@
 [
  {
+  "id": "99be11bca27ba4309874a59447300cb2",
+  "source": "TechCrunch",
+  "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+  "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+  "date": "2026-12-04T00:35:52+00:00"
+ },
+ {
+  "id": "68f01080d7d28fa6ecb3200011ba0fba",
+  "source": "TechCrunch",
+  "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+  "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+  "date": "2026-12-04T00:14:12+00:00"
+ },
+ {
+  "id": "2bbc3ec16c8aae4c0c964f2312c17209",
+  "source": "The Verge",
+  "title": "Silicon Valley, is this your king?",
+  "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+  "date": "2026-12-03T23:15:00+00:00"
+ },
+ {
+  "id": "93f9531a42214eb46cd35b4ea7dae11a",
+  "source": "The Verge",
+  "title": "Rumors of the encryption AI apocalypse keep coming",
+  "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+  "date": "2026-12-03T22:59:14+00:00"
+ },
+ {
+  "id": "2304f4169379b04939aaed9889c5ec4e",
+  "source": "TechCrunch",
+  "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+  "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+  "date": "2026-12-03T22:22:38+00:00"
+ },
+ {
+  "id": "3147e17d5a6cc8278c881b4831755780",
+  "source": "Wired",
+  "title": "Jensen Huang’s Story Keeps Changing",
+  "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+  "date": "2026-12-03T22:13:08+00:00"
+ },
+ {
   "id": "c0b74b3463740e5260312d8b2211c121",
   "source": "BBC",
   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -128,6 +188,16 @@
   "summary_ar": "",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
   "date": "2026-12-03T17:30:05+00:00"
+ },
+ {
+  "id": "2832213402be7a3ee7dbbb25b1a475de",
+  "source": "Google AI",
+  "title": "The latest AI news we announced in November 2026",
+  "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "date": "2026-12-03T17:00:00+00:00"
  },
  {
   "id": "810162d612d77ed3f0f5f76a4a0c909f",
