@@ -1,5 +1,55 @@
 [
  {
+  "id": "00333832e983bb8836a9910c0714a2b7",
+  "source": "TechCrunch",
+  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+  "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "date": "2026-12-05T20:22:40+00:00"
+ },
+ {
+  "id": "e4bb45878045e24af52356a48eaee9bf",
+  "source": "The Verge",
+  "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+  "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "date": "2026-12-05T19:49:32+00:00"
+ },
+ {
+  "id": "af599ed8b6b9fcec599ba6101f61875a",
+  "source": "Guardian",
+  "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+  "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+  "date": "2026-12-05T19:15:21+00:00"
+ },
+ {
+  "id": "3a1adfac57c7ca0c401fa9b3de522b33",
+  "source": "TechCrunch",
+  "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+  "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+  "date": "2026-12-05T18:51:03+00:00"
+ },
+ {
+  "id": "435db3f7d3821f9ad4c506cddb80f062",
+  "source": "TechCrunch",
+  "title": "Jensen Huang does not recall",
+  "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+  "date": "2026-12-05T16:45:11+00:00"
+ },
+ {
   "id": "2f461d6be8ca44aa61497748a1a9a3f3",
   "source": "Guardian",
   "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
@@ -68,6 +118,16 @@
   "summary_ar": "",
   "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-05T09:14:54+00:00"
+ },
+ {
+  "id": "870ba9272c2fa82338d89f21508a1eb9",
+  "source": "OpenAI",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "date": "2026-12-05T09:00:00+00:00"
  },
  {
   "id": "f585d92d8cd76e87eacd5367a2da66c9",
