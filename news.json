@@ -1,5 +1,35 @@
 [
  {
+  "id": "17f3daa48d3c0884f027ea3635e75237",
+  "source": "TechCrunch",
+  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+  "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  "date": "2026-12-05T00:14:47+00:00"
+ },
+ {
+  "id": "dd2258af7ac2a578bd78104f8833f26d",
+  "source": "TechCrunch",
+  "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+  "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+  "date": "2026-12-04T22:07:35+00:00"
+ },
+ {
+  "id": "f46bdc2e5157d9e853b10d8f11693e65",
+  "source": "TechCrunch",
+  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+  "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+  "date": "2026-12-04T21:02:42+00:00"
+ },
+ {
   "id": "1ba4725931acad61669b8ad0bde2f881",
   "source": "TechCrunch",
   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -8,6 +38,16 @@
   "summary_ar": "",
   "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
   "date": "2026-12-04T18:52:15+00:00"
+ },
+ {
+  "id": "1f2266d645acbb6e19793116106437f7",
+  "source": "The Verge",
+  "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+  "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+  "date": "2026-12-04T18:45:03+00:00"
  },
  {
   "id": "642f81549a56f888544c3c4dba2ce03f",
@@ -278,6 +318,16 @@
   "summary_ar": "",
   "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
   "date": "2026-12-04T00:14:12+00:00"
+ },
+ {
+  "id": "cb0c8bb2fd225ceec643113d37d5cc27",
+  "source": "OpenAI",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "date": "2026-12-04T00:00:00+00:00"
  },
  {
   "id": "2bbc3ec16c8aae4c0c964f2312c17209",
