@@ -1,5 +1,35 @@
 [
  {
+  "id": "2f461d6be8ca44aa61497748a1a9a3f3",
+  "source": "Guardian",
+  "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+  "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands of people across the country, unassuming local gatherings are where disparate groups are coming…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+  "date": "2026-12-05T15:20:27+00:00"
+ },
+ {
+  "id": "344eb401412d9b45f8ad35a74262d4f1",
+  "source": "The Verge",
+  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+  "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+  "date": "2026-12-05T15:00:00+00:00"
+ },
+ {
+  "id": "3b1a8e56082c7560e380c1b3042c1073",
+  "source": "Wired",
+  "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+  "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+  "date": "2026-12-05T13:00:00+00:00"
+ },
+ {
   "id": "25c76edfd5638aeee4ae9e01313de182",
   "source": "Guardian",
   "title": "Why has MI6 chief issued warnings about Russian AI cyber-attacks?",
