@@ -1,5 +1,25 @@
 [
  {
+  "id": "bb6b2ee2f4125b102fcd443ed4278c53",
+  "source": "The Verge",
+  "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+  "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+  "date": "2026-12-05T22:46:47+00:00"
+ },
+ {
+  "id": "0479a4d32b065382cc89668e29ae25f5",
+  "source": "BBC",
+  "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+  "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-05T20:56:26+00:00"
+ },
+ {
   "id": "00333832e983bb8836a9910c0714a2b7",
   "source": "TechCrunch",
   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
