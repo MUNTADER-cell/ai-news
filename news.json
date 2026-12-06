@@ -1,5 +1,45 @@
 [
  {
+  "id": "6fdaff1353d8c82995f2ac37866368f2",
+  "source": "TechCrunch",
+  "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+  "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "date": "2026-12-06T16:32:36+00:00"
+ },
+ {
+  "id": "7d474ec9f74d05a826cdb36c9e27811a",
+  "source": "The Verge",
+  "title": "YouTube is demonetizing AI music",
+  "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "date": "2026-12-06T16:21:15+00:00"
+ },
+ {
+  "id": "d1d9d981dc4317b86ad3a8e337178a69",
+  "source": "NYT",
+  "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
+  "summary": "Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+  "date": "2026-12-06T14:47:28+00:00"
+ },
+ {
+  "id": "a38b1955aac93cec9d13b6b73eee3893",
+  "source": "Guardian",
+  "title": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
+  "summary": "Exclusive: Campaigners claim local council erred by failing to carry out environmental impact assessment Plans for a major datacentre near the M1 in Bedfordshire are facing a legal challenge from campaigners who claim it could blow a large hole in Britain’s carbon dioxide budget. Consent for the Houghton Regis datacentre was granted in October and the facility is expected to be used by Amazon,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+  "date": "2026-12-06T13:00:55+00:00"
+ },
+ {
   "id": "943fa67d0e44736fe269cb6e5552a181",
   "source": "Wired",
   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
