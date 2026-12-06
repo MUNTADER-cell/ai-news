@@ -1,5 +1,25 @@
 [
  {
+  "id": "44ec612337f21f3f66f410874dd2acbb",
+  "source": "TechCrunch",
+  "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+  "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+  "date": "2026-12-06T20:29:22+00:00"
+ },
+ {
+  "id": "5021cb99f8d7db1e0ce1ea117b040de7",
+  "source": "The Verge",
+  "title": "Apple could build an App Store for AI agents",
+  "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "date": "2026-12-06T19:11:59+00:00"
+ },
+ {
   "id": "6fdaff1353d8c82995f2ac37866368f2",
   "source": "TechCrunch",
   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
