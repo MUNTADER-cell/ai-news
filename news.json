@@ -1,5 +1,195 @@
 [
  {
+  "id": "ddc4e36718184e3de45406809a768755",
+  "source": "Guardian",
+  "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+  "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+  "date": "2026-12-07T23:36:26+00:00"
+ },
+ {
+  "id": "370113a70837401acbd3dfa548e0c357",
+  "source": "TechCrunch",
+  "title": "Instinct and DoorDash team up for agent-led deliveries",
+  "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+  "date": "2026-12-07T23:21:34+00:00"
+ },
+ {
+  "id": "944581117b90d04e837dc2cee37dc705",
+  "source": "NYT",
+  "title": "How One Man Uses Claude as His Secret Dating Coach",
+  "summary": "How good are large language models at giving dating advice? Kashmir Hill, a New York Times tech reporter, recently spent months following a man who used A.I. in novel ways to help him find love.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html",
+  "date": "2026-12-07T21:32:50+00:00"
+ },
+ {
+  "id": "c6fab0bbe29f155cb7fbda665133be05",
+  "source": "TechCrunch",
+  "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+  "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+  "date": "2026-12-07T21:23:35+00:00"
+ },
+ {
+  "id": "677b73aa45b503d94927cb1bec5ec695",
+  "source": "TechCrunch",
+  "title": "Suno wants to redefine what counts as AI-generated music with new label",
+  "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+  "date": "2026-12-07T20:00:00+00:00"
+ },
+ {
+  "id": "2c0989a30aa978e7e13670b763283322",
+  "source": "MIT Tech Review",
+  "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+  "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+  "date": "2026-12-07T18:28:21+00:00"
+ },
+ {
+  "id": "3fc348dc26e58d665862c760f540d3ca",
+  "source": "The Verge",
+  "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+  "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+  "date": "2026-12-07T18:26:12+00:00"
+ },
+ {
+  "id": "973675289a8db5d20949f71a1ef60511",
+  "source": "Google AI",
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "summary": "Abstract intersecting boxes",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "date": "2026-12-07T18:00:00+00:00"
+ },
+ {
+  "id": "58b258251ef6676ce2ab5bf1333063ef",
+  "source": "Guardian",
+  "title": "Is this what life in wartime looks like? | Brief letters",
+  "summary": "Britain under attack | Hedgehogs in New Zealand | Britain’s terroir | On specs | Table chat The Guardian has reported a huge increase in defence spending , the government is telling us to stock up on food and essentials, and the prime minister is reporting an AI attack on government computers. And now we’re told to have two bank accounts in case one is hacked ( Report, 2 December ). Are we at war…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/07/is-this-what-life-in-wartime-looks-like",
+  "date": "2026-12-07T17:30:18+00:00"
+ },
+ {
+  "id": "eb83a6abd779835fe2379731d4a9e0bf",
+  "source": "TechCrunch",
+  "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+  "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+  "date": "2026-12-07T15:47:33+00:00"
+ },
+ {
+  "id": "e8a96d366924fa9d24a8c5ac244b3e1f",
+  "source": "TechCrunch",
+  "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+  "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+  "date": "2026-12-07T14:09:15+00:00"
+ },
+ {
+  "id": "3260117fa13fea468b37b76c45c90147",
+  "source": "TechCrunch",
+  "title": "Cohere updates its open source transcription model, launches a nano version",
+  "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+  "date": "2026-12-07T14:00:00+00:00"
+ },
+ {
+  "id": "21d93e131a03e5baca9d8063139b2edc",
+  "source": "Guardian",
+  "title": "AI is raising concerns over digital security: tell us how you are responding",
+  "summary": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions , warnings that AI is adding to the threat and fears about future vulnerabilities in encryption . Areas that are at…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
+  "date": "2026-12-07T13:16:42+00:00"
+ },
+ {
+  "id": "ed33ec441b90345bc89949a4406706ae",
+  "source": "MIT Tech Review",
+  "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+  "date": "2026-12-07T13:10:00+00:00"
+ },
+ {
+  "id": "65a1f3ff5d732565d5fd1206d2b0cc1d",
+  "source": "TechCrunch",
+  "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+  "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+  "date": "2026-12-07T13:00:00+00:00"
+ },
+ {
+  "id": "7a6d0ce14ee3231eff8c6ad3eb2ddde6",
+  "source": "The Verge",
+  "title": "Welcome to the age of AI paranoia",
+  "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+  "date": "2026-12-07T12:30:00+00:00"
+ },
+ {
+  "id": "df339cd043c381708f313617428c9254",
+  "source": "MIT Tech Review",
+  "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+  "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+  "date": "2026-12-07T11:21:08+00:00"
+ },
+ {
+  "id": "28fb50f6f4a2b1120ce3e760c00559c6",
+  "source": "Guardian",
+  "title": "A TV channel where I’m the star? Great, as long as it’s not based on my actual life",
+  "summary": "Google is dreaming of TV where ‘the user is the protagonist’, according to a recent patent application. Do I really want to watch myself slobbing around the house in my dressing gown? Do you fancy a 24/7 TV channel starring … you? Well, Google may soon offer it. As reported recently , in a patent application for a “Channel of Video Experiences Tailored to a User”, Google floated an AI tool that…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/07/tv-channel-where-i-am-the-star-google-patent",
+  "date": "2026-12-07T11:00:23+00:00"
+ },
+ {
+  "id": "171816a9d07d33a1cf9c862966d029db",
+  "source": "BBC",
+  "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+  "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-07T10:47:52+00:00"
+ },
+ {
   "id": "97c6ea8a44b159c094461c4afc0f7358",
   "source": "Guardian",
   "title": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
