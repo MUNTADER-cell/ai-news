@@ -1,5 +1,185 @@
 [
  {
+  "id": "04af65399c3380909127229158cc1f89",
+  "source": "TechCrunch",
+  "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+  "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+  "date": "2026-12-08T15:01:22+00:00"
+ },
+ {
+  "id": "5708854671d7ad61b5b786b7626c89d9",
+  "source": "Guardian",
+  "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+  "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot. The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+  "date": "2026-12-08T14:52:05+00:00"
+ },
+ {
+  "id": "467318a43a962fc0f43c62fc39f4d29c",
+  "source": "Guardian",
+  "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+  "summary": "Tech company wants US Congress to pass sweeping laws by July 2027, saying ‘bold action’ needed to protect public AI is “veering off course” and “slipping beyond our control”, Microsoft has said, as it called on the US Congress to quickly pass sweeping AI safety laws by July 2027. The $3.4tn US tech company, which is one of the biggest investors in OpenAI and Anthropic and operates vast…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+  "date": "2026-12-08T14:22:39+00:00"
+ },
+ {
+  "id": "15410d629fa16b1b2bb9dabfe80560c9",
+  "source": "Guardian",
+  "title": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
+  "summary": "Exclusive: Guardian investigation reveals that offenders are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors A former Australian school teacher collected photographs of clothed children from social media apps including Instagram and TikTok and used artificial intelligence bots on Telegram to transform them into explicit images. Christopher…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
+  "date": "2026-12-08T14:00:42+00:00"
+ },
+ {
+  "id": "c447f6af1599ba8a431b865f88179427",
+  "source": "Guardian",
+  "title": "Labor unions representing 200 million workers issue report calling for AI regulation and policymaking",
+  "summary": "AI increases productivity, but its adoption to manage workers harms them and their employers, report says The world’s largest trade union federation representing 200 million workers around the world is calling for vigorous AI regulations and worker protections, arguing that the technology could rapidly become a threat to worker rights. The International Trade Union Confederation (ITUC), whose 349…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
+  "date": "2026-12-08T14:00:41+00:00"
+ },
+ {
+  "id": "2ff78601cf2fbe5cf87e1d034aea786d",
+  "source": "TechCrunch",
+  "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+  "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+  "date": "2026-12-08T14:00:00+00:00"
+ },
+ {
+  "id": "9c383e7e8a7df31f47470aec821dddad",
+  "source": "The Verge",
+  "title": "The Verge’s 2026 in review",
+  "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+  "date": "2026-12-08T13:35:49+00:00"
+ },
+ {
+  "id": "c0c873bd3c9da8ab4a5f90f9551a6a4e",
+  "source": "MIT Tech Review",
+  "title": "The Download: The retro tech revival and AI’s communication problem",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+  "date": "2026-12-08T13:10:00+00:00"
+ },
+ {
+  "id": "109c357946b87787d73b0c5e4bc0589a",
+  "source": "Guardian",
+  "title": "AI’s cryptography breakthroughs present a danger – and an opportunity | Bruce Schneier",
+  "summary": "AI has cracked some of the math that underpins digital security. Cryptographers like me must act quickly It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our messages won’t be intercepted in transit. Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security",
+  "date": "2026-12-08T12:00:39+00:00"
+ },
+ {
+  "id": "a06b1774697ffe6242833e25b736b3f5",
+  "source": "Guardian",
+  "title": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+  "summary": "As people increasingly ask chatbots for relationship advice, LLMs are also becoming the impetus for couples rupturing The breakup text Nik Salah received from a woman he had been casually seeing was straightforward enough, if a little cold. She had been thinking a lot about the relationship, the text said, and while nothing was wrong, her feelings toward Salah had changed. She did not wish to…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
+  "date": "2026-12-08T12:00:38+00:00"
+ },
+ {
+  "id": "4200d939acec96e4f38ba6044ccd0f82",
+  "source": "The Verge",
+  "title": "New York Times sues SpaceX over Grok copyright infringement",
+  "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+  "date": "2026-12-08T11:35:34+00:00"
+ },
+ {
+  "id": "b45cdd042e594a40354e461de68254c3",
+  "source": "Guardian",
+  "title": "OpenAI claims breakthrough on century-old mathematics question",
+  "summary": "The tech company claimed to have disproven the smooth four-dimensional Poincaré conjecture, the latest in a series of advances in theoretical math via AI’s assistance OpenAI claims to have made another breakthrough that mathematicians have been working towards for decades. The latest open question to fall to AI is one of the most well-known in the field of topology: the Poincaré conjecture. In a…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
+  "date": "2026-12-08T11:00:48+00:00"
+ },
+ {
+  "id": "658230268b4f865418a6f083b2c78bf1",
+  "source": "TechCrunch",
+  "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+  "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+  "date": "2026-12-08T11:00:00+00:00"
+ },
+ {
+  "id": "395f5f25f5ab1d60d37d05cb99eadfe3",
+  "source": "NYT",
+  "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+  "summary": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+  "date": "2026-12-08T10:01:57+00:00"
+ },
+ {
+  "id": "48ca9f0251510dc94ba8fa1458f72ac0",
+  "source": "Wired",
+  "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+  "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+  "date": "2026-12-08T08:53:06+00:00"
+ },
+ {
+  "id": "01db3b64185a9b8fa4dad8848daa4d64",
+  "source": "Guardian",
+  "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+  "summary": "The planned National Police Service will oversee counter-terrorism policing and the use of AI to identify suspects A planned national police body with sweeping powers over counter-terrorism and policing algorithms may be shielded from freedom of information (FoI) laws, civil liberties groups have warned. The government has promised the biggest police overhaul in more than six decades , with a…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+  "date": "2026-12-08T07:00:53+00:00"
+ },
+ {
+  "id": "8624909b9927a76598ae8d73448f5e9b",
+  "source": "NYT",
+  "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+  "summary": "The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+  "date": "2026-12-08T06:32:20+00:00"
+ },
+ {
+  "id": "2c296e290319faddc584da6e929f4fa6",
+  "source": "OpenAI",
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/millennium-expands-openai-access",
+  "date": "2026-12-08T05:00:00+00:00"
+ },
+ {
   "id": "ddc4e36718184e3de45406809a768755",
   "source": "Guardian",
   "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
