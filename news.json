@@ -1,5 +1,215 @@
 [
  {
+  "id": "b7caaf002116c375fd95250edcc8a5d8",
+  "source": "The Verge",
+  "title": "The transition to post-quantum cryptography is urgent but confusing",
+  "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+  "date": "2026-12-09T17:34:17+00:00"
+ },
+ {
+  "id": "eca65d8db7c5a3ad6a817cd56848ff16",
+  "source": "Guardian",
+  "title": "Nicola Jennings on artificial intelligence – cartoon",
+  "summary": "Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/09/nicola-jennings-artificial-intelligence-cartoon",
+  "date": "2026-12-09T17:32:04+00:00"
+ },
+ {
+  "id": "fe1651d69b2b5a1a6c77868ceebd434e",
+  "source": "Guardian",
+  "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+  "summary": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among “bad guys” intent on causing hacking…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+  "date": "2026-12-09T17:11:36+00:00"
+ },
+ {
+  "id": "f5ab0709f551307a1976a6c5b72afe8c",
+  "source": "TechCrunch",
+  "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+  "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+  "date": "2026-12-09T17:00:00+00:00"
+ },
+ {
+  "id": "c64f1be962577c7c00055d53c438dfcf",
+  "source": "Google AI",
+  "title": "We’re co-designing an AI research assistant for policymakers.",
+  "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "date": "2026-12-09T17:00:00+00:00"
+ },
+ {
+  "id": "9bb516bc3c05d0a6b568c57ddeedcb4c",
+  "source": "TechCrunch",
+  "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+  "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+  "date": "2026-12-09T16:30:00+00:00"
+ },
+ {
+  "id": "329092bf245ef17d77fb327ef1469c56",
+  "source": "OpenAI",
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "date": "2026-12-09T16:00:00+00:00"
+ },
+ {
+  "id": "c45a641fbceb46f889c318115313be13",
+  "source": "TechCrunch",
+  "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+  "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+  "date": "2026-12-09T15:25:26+00:00"
+ },
+ {
+  "id": "8bffa89bb46d6363f3b15d7211811208",
+  "source": "MIT Tech Review",
+  "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+  "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+  "date": "2026-12-09T14:54:05+00:00"
+ },
+ {
+  "id": "870c5f757e660035d05f3d744e2a2984",
+  "source": "Guardian",
+  "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
+  "summary": "Facility the size of 56 football pitches and called a ‘massacre’ of green belt land by Havering residents is projected to need £14.7bn in capital investment An east London datacentre set to be one of the biggest developments in Europe will be financed using a cryptocurrency firm linked to the US president, Donald Trump. Digital Reef, a UK developer, plans to build a datacentre the size of 56…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
+  "date": "2026-12-09T14:32:40+00:00"
+ },
+ {
+  "id": "c86f3a8b7fdb625295e0bf4af993d04d",
+  "source": "Guardian",
+  "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
+  "summary": "Music streaming company says it is trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring Spotify said on Wednesday it was trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring as the music industry faces new challenges with generative AI raising piracy concerns. The Swedish music streaming ⁠company also proposed ⁠changes in some ​countries that could affect…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
+  "date": "2026-12-09T14:30:17+00:00"
+ },
+ {
+  "id": "1b0c74f53380c1b12e153fb6c4436ea1",
+  "source": "TechCrunch",
+  "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+  "summary": "Google has launched its own breed of cute little AI helpers.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+  "date": "2026-12-09T14:30:00+00:00"
+ },
+ {
+  "id": "6d6b79feb0c6515181c3424f727c7aef",
+  "source": "The Verge",
+  "title": "Google is rolling out its Gemini AI agent for work",
+  "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+  "date": "2026-12-09T14:30:00+00:00"
+ },
+ {
+  "id": "a91e220e52c2a06be080ada719a8e1df",
+  "source": "TechCrunch",
+  "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+  "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+  "date": "2026-12-09T14:00:00+00:00"
+ },
+ {
+  "id": "d59558e8fe604c517def54cb6c9c45f6",
+  "source": "MIT Tech Review",
+  "title": "The Download: AI maps the world, and reverse game theory",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+  "date": "2026-12-09T13:10:00+00:00"
+ },
+ {
+  "id": "dcf932117badb95fdbdf2f6715f7b295",
+  "source": "Wired",
+  "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+  "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+  "date": "2026-12-09T13:00:00+00:00"
+ },
+ {
+  "id": "2c22e0b74ec64acc7ee8bc996842cdd2",
+  "source": "TechCrunch",
+  "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+  "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+  "date": "2026-12-09T12:00:00+00:00"
+ },
+ {
+  "id": "19849e0f9b3d6570719c9006e9afde30",
+  "source": "The Verge",
+  "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+  "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+  "date": "2026-12-09T12:00:00+00:00"
+ },
+ {
+  "id": "c8fb2233c724afe552d884c2c50f2033",
+  "source": "Wired",
+  "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+  "summary": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+  "date": "2026-12-09T11:45:00+00:00"
+ },
+ {
+  "id": "dca7ea7304f2bbad692088b30a38b2fe",
+  "source": "Guardian",
+  "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+  "summary": "Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040 Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres by 2040, newly unearthed analysis by Scotland’s national economic development agency indicates. The analysis of a previously unseen Scottish Enterprise impact evaluation from 2025…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+  "date": "2026-12-09T06:00:05+00:00"
+ },
+ {
+  "id": "f3f686de24c88ab3a39fba5ffd743d4c",
+  "source": "Guardian",
+  "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
+  "summary": "ASA says promotions did not make clear they were advertising and made misleading claims about exam results A series of influencer adverts on TikTok promoting AI study tools for students have been banned for making extravagant promises about dramatic improvements in exam results. The nine ads featured young influencers promoting AI-powered revision tools to GCSE and A-level students. They form…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
+  "date": "2026-12-09T05:00:04+00:00"
+ },
+ {
   "id": "71f560df618a19abd12661b5054e4b96",
   "source": "BBC",
   "title": "Anthropic restricts new Claude AI models over hacking fears",
