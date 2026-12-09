@@ -1,5 +1,365 @@
 [
  {
+  "id": "71f560df618a19abd12661b5054e4b96",
+  "source": "BBC",
+  "title": "Anthropic restricts new Claude AI models over hacking fears",
+  "summary": "On Tuesday, Microsoft President Brad Smith said the world is on \"borrowed time\", as he called for global action to address AI's risks.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-09T01:28:15+00:00"
+ },
+ {
+  "id": "bf03020bc0c0306bfb6a1d57db951cc6",
+  "source": "Guardian",
+  "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+  "summary": "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings Chat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada’s history. Jesse Van Rootselaar, 18, killed her mother and 11-year-old brother in…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+  "date": "2026-12-09T00:37:21+00:00"
+ },
+ {
+  "id": "689db8998ac33aa0a963055f4273fb77",
+  "source": "TechCrunch",
+  "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+  "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+  "date": "2026-12-08T23:54:44+00:00"
+ },
+ {
+  "id": "18bb654a98ba0d06492f14286b8af800",
+  "source": "BBC",
+  "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+  "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-08T23:21:10+00:00"
+ },
+ {
+  "id": "7b2ca1b474ab3757434ff82034c4d48c",
+  "source": "TechCrunch",
+  "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+  "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+  "date": "2026-12-08T23:06:51+00:00"
+ },
+ {
+  "id": "ec23f7c7dba64c58c135a72ba7b893e0",
+  "source": "Guardian",
+  "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+  "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+  "date": "2026-12-08T22:37:46+00:00"
+ },
+ {
+  "id": "da747770fa0941c385a4a24ae4941a6b",
+  "source": "The Verge",
+  "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "date": "2026-12-08T21:31:00+00:00"
+ },
+ {
+  "id": "aede797e7f6b7a880c06ef0afec40d19",
+  "source": "BBC",
+  "title": "Tech Life",
+  "summary": "AI is helping to provide essential government services to the people of Ukraine.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-08T21:00:00+00:00"
+ },
+ {
+  "id": "eb3ce7f47150c99876ee99b9e6f89942",
+  "source": "TechCrunch",
+  "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+  "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+  "date": "2026-12-08T20:32:13+00:00"
+ },
+ {
+  "id": "31b94ffa9ed0b49cb0ff4ae9d6768a52",
+  "source": "TechCrunch",
+  "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+  "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+  "date": "2026-12-08T20:08:46+00:00"
+ },
+ {
+  "id": "c27dcc88452aea5b6402cff0d0029d92",
+  "source": "Guardian",
+  "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+  "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+  "date": "2026-12-08T20:05:39+00:00"
+ },
+ {
+  "id": "42d6fa384fc083f456c70366061472b5",
+  "source": "TechCrunch",
+  "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+  "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+  "date": "2026-12-08T19:45:07+00:00"
+ },
+ {
+  "id": "e172e7165ae2dcb8636d75438f653c4f",
+  "source": "Ars Technica",
+  "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+  "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+  "date": "2026-12-08T19:44:47+00:00"
+ },
+ {
+  "id": "24af69f8e8e7c099f2ccf7416ee3a5f9",
+  "source": "The Verge",
+  "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+  "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+  "date": "2026-12-08T19:40:46+00:00"
+ },
+ {
+  "id": "e0a6fad852f69d0b5a96d743d6f4fcbf",
+  "source": "The Verge",
+  "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+  "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+  "date": "2026-12-08T18:21:20+00:00"
+ },
+ {
+  "id": "e1de1d51401ac99d98cee131a0867313",
+  "source": "Guardian",
+  "title": "The art of being wrong but not forgotten",
+  "summary": "Edward Lucie-Smith | Manchester United | Placenames | Punctuation police | AI | President Trump, not pictured My husband, Anthony, and I knew Edward Lucie-Smith ( Obituary, 6 November ) well at Oxford. But we lost faith in him as an art critic when he advised us to sell our LS Lowry, which Anthony had bought direct from the artist in Salford when interviewing him for the BBC. We had tired of…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/artanddesign/2026/dec/08/the-art-of-being-wrong-but-not-forgotten",
+  "date": "2026-12-08T18:04:31+00:00"
+ },
+ {
+  "id": "45e3257a40c91adf37e70639567db112",
+  "source": "TechCrunch",
+  "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+  "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+  "date": "2026-12-08T18:04:02+00:00"
+ },
+ {
+  "id": "99361050d02438e5f45e1a01374d747c",
+  "source": "TechCrunch",
+  "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+  "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+  "date": "2026-12-08T18:00:00+00:00"
+ },
+ {
+  "id": "d3020ab772104bb220611d651393e676",
+  "source": "The Verge",
+  "title": "Canva’s new AI agent can design across its entire platform",
+  "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+  "date": "2026-12-08T18:00:00+00:00"
+ },
+ {
+  "id": "87fce9454cc611f50a48b9231ef2156a",
+  "source": "OpenAI",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/vulnerability-response-with-ai",
+  "date": "2026-12-08T18:00:00+00:00"
+ },
+ {
+  "id": "7ab31a26089ef04356d9bd56a7d464cf",
+  "source": "Guardian",
+  "title": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
+  "summary": "Former deputy PM warns of dangers of children believing they are talking to a ‘living, breathing thing’ as most chatbots escape social media ban Ministers must urgently legislate to protect children from agentic AI chatbots, Nick Clegg has said, as they are not covered by next year’s under-16 social media ban. The former deputy prime minister cited Meta’s Muse, an AI assistant launched in the UK…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
+  "date": "2026-12-08T17:50:08+00:00"
+ },
+ {
+  "id": "0bbe687ceb3e19de65abe9480078ab9f",
+  "source": "BBC",
+  "title": "World on borrowed time with AI safety, Microsoft warns",
+  "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-08T17:47:05+00:00"
+ },
+ {
+  "id": "4c5c7b49a143cc2899dbd6d4c25e9916",
+  "source": "NYT",
+  "title": "Are A.I. Cameras the Future of Farming?",
+  "summary": "Eli Tan, a technology reporter for The New York Times, visited a farm in Washington State to see how artificial intelligence is being used to lower costs and increase efficiency.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html",
+  "date": "2026-12-08T17:00:44+00:00"
+ },
+ {
+  "id": "5562931aa3de4ebf1a7767a640b49301",
+  "source": "TechCrunch",
+  "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+  "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+  "date": "2026-12-08T17:00:38+00:00"
+ },
+ {
+  "id": "2ad162fcd236ecbff78cfccfdd872f09",
+  "source": "Wired",
+  "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+  "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+  "date": "2026-12-08T17:00:00+00:00"
+ },
+ {
+  "id": "8b89cad0415bd9e309bbb72a761fa38f",
+  "source": "MIT Tech Review",
+  "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+  "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+  "date": "2026-12-08T17:00:00+00:00"
+ },
+ {
+  "id": "29eb873b5f8077e1e3cd012d44bfcc60",
+  "source": "TechCrunch",
+  "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+  "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+  "date": "2026-12-08T17:00:00+00:00"
+ },
+ {
+  "id": "2dbff1fec03ae581c24ccaee6948a310",
+  "source": "The Verge",
+  "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+  "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "date": "2026-12-08T17:00:00+00:00"
+ },
+ {
+  "id": "fc74bcb569ebee290d636908e188a293",
+  "source": "Google AI",
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "date": "2026-12-08T17:00:00+00:00"
+ },
+ {
+  "id": "2baa29c64fd8df1c43899b616851f7f8",
+  "source": "Google AI",
+  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "date": "2026-12-08T17:00:00+00:00"
+ },
+ {
+  "id": "8da375dec411c48cca1dbc9d7bcf7454",
+  "source": "Guardian",
+  "title": "AI companies are fueling fears of catastrophe. The US government is finally responding",
+  "summary": "Warnings over AI cyber-attacks are prompting government action as Jensen Huang faces questions over Nvidia’s China dealings This was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here . Hello, and welcome to TechScape. I’m your host, Blake Montgomery, writing to you while hoping that the sun starts going down later than 4.30 sometime…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/global/2026/dec/08/ai-companies-catastrophe-fears-government-response",
+  "date": "2026-12-08T16:32:15+00:00"
+ },
+ {
+  "id": "6be4a9f92f6af5135ba0f22e3922a9b6",
+  "source": "TechCrunch",
+  "title": "Nori launches an AI agent to help families manage their everyday lives",
+  "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+  "date": "2026-12-08T16:00:00+00:00"
+ },
+ {
+  "id": "c3155450e11f435fda2e0f2c6e52f453",
+  "source": "TechCrunch",
+  "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+  "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+  "date": "2026-12-08T16:00:00+00:00"
+ },
+ {
+  "id": "8554e27c0bc9ce93f080d8406993c8c6",
+  "source": "The Verge",
+  "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+  "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+  "date": "2026-12-08T16:00:00+00:00"
+ },
+ {
+  "id": "0dc3f7c981c51950863941be376e6862",
+  "source": "TechCrunch",
+  "title": "Nvidia keeps finding out about chip diversion from journalists",
+  "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+  "date": "2026-12-08T15:47:40+00:00"
+ },
+ {
+  "id": "815e96b7f36714e8f10ae898029c8dc3",
+  "source": "TechCrunch",
+  "title": "Roblox brings its AI game-creation tool Build to the US",
+  "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+  "date": "2026-12-08T15:41:08+00:00"
+ },
+ {
   "id": "04af65399c3380909127229158cc1f89",
   "source": "TechCrunch",
   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
@@ -148,6 +508,16 @@
   "summary_ar": "",
   "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
   "date": "2026-12-08T08:53:06+00:00"
+ },
+ {
+  "id": "0fa0ab410cdf5f7e650e6d76576dfd8e",
+  "source": "OpenAI",
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "date": "2026-12-08T08:00:00+00:00"
  },
  {
   "id": "01db3b64185a9b8fa4dad8848daa4d64",
