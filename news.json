@@ -1,5 +1,265 @@
 [
  {
+  "id": "02e07167b12f480ff84d95f367105446",
+  "source": "Wired",
+  "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+  "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+  "date": "2026-12-10T08:00:00+00:00"
+ },
+ {
+  "id": "1e1d118ba2b15ae64cecf5946ac6d3c0",
+  "source": "Guardian",
+  "title": "The hotel that wasn’t there: how a terrifying travel nightmare could ruin your holiday",
+  "summary": "You travel to your destination, excited for the days ahead, only to realise the accommodation you booked doesn’t actually exist. What to do next? Holidaymakers describe falling victim to this experience – and experts explain how to avoid it Dina Jugurnauth and her three friends stood outside an abandoned, multi-storey building on a dark street in Bucharest, Romania, feeling stunned. The windows…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/travel/2026/dec/10/hoax-hotel-travel-scam-holiday-travel-scam",
+  "date": "2026-12-10T05:00:19+00:00"
+ },
+ {
+  "id": "4bcaa290330ef2be9ca0711633f3e573",
+  "source": "Guardian",
+  "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+  "summary": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the Associated Press reported Wednesday. An official in an affected state who was not authorized to…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+  "date": "2026-12-10T02:11:31+00:00"
+ },
+ {
+  "id": "7c2b46d40cd565c851157e50af2fd703",
+  "source": "TechCrunch",
+  "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+  "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+  "date": "2026-12-10T02:00:00+00:00"
+ },
+ {
+  "id": "bc569b2f268db1a031e18a92b5e65264",
+  "source": "TechCrunch",
+  "title": "Nvidia just issued a slew of new warnings about problems with its business",
+  "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+  "date": "2026-12-10T00:38:14+00:00"
+ },
+ {
+  "id": "0f99115488d4b6bbca74ff232332c93a",
+  "source": "The Verge",
+  "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+  "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+  "date": "2026-12-09T23:19:04+00:00"
+ },
+ {
+  "id": "6c46f96f745f8f53ec02f01b26c99f30",
+  "source": "Wired",
+  "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+  "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+  "date": "2026-12-09T22:45:59+00:00"
+ },
+ {
+  "id": "d6b4ff08bfc2fb5e2c8586d6dd13a989",
+  "source": "Guardian",
+  "title": "Amazon trials step-climbing robot delivery dog in Texas",
+  "summary": "Company says the new system is ‘collaborative’ as it joins fleet of unmanned warehouse robots and aerial drones It has unnerving red eyes, feet that work as wheels and it won’t let kerbs or tree roots get in the way of you and your parcel. Amazon has begun trials of a new robotic delivery dog that could work alongside human couriers, and unlike existing trundling delivery systems, can also climb…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+  "date": "2026-12-09T22:39:12+00:00"
+ },
+ {
+  "id": "2b63d57366f0d2c6fcb2c66b76d28453",
+  "source": "Google AI",
+  "title": "Try your Google AI Ultra plan in eligible coding agents",
+  "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "date": "2026-12-09T22:30:00+00:00"
+ },
+ {
+  "id": "1b0fb1c74eff1436a38ab66086fbd0b5",
+  "source": "TechCrunch",
+  "title": "Former product chief at X launches trust infrastructure startup called Foil",
+  "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+  "date": "2026-12-09T22:26:39+00:00"
+ },
+ {
+  "id": "417ee2cd32e6a701d0c5a06d009fa2f1",
+  "source": "TechCrunch",
+  "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+  "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+  "date": "2026-12-09T22:19:32+00:00"
+ },
+ {
+  "id": "f9974f0c89966faa60dccdb35a2eb286",
+  "source": "TechCrunch",
+  "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+  "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+  "date": "2026-12-09T21:48:56+00:00"
+ },
+ {
+  "id": "069f415aa1561f5755194aec6dcca5ed",
+  "source": "Guardian",
+  "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+  "summary": "Democratic senator for Massachusetts issues warning against allowing tech companies to regulate themselves Executives who “set loose AI that puts people at risk” should face serious consequences including jail time “if someone gets hurt”, Elizabeth Warren has said. The Democratic senator for Massachusetts – poised to become chair of the Senate banking committee – issued a stark warning against…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+  "date": "2026-12-09T21:20:38+00:00"
+ },
+ {
+  "id": "fb9402ac21b8dfd079d94d4446a8d063",
+  "source": "TechCrunch",
+  "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+  "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+  "date": "2026-12-09T21:17:22+00:00"
+ },
+ {
+  "id": "bb3636459e26729709974f018646c50b",
+  "source": "Wired",
+  "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+  "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+  "date": "2026-12-09T21:00:00+00:00"
+ },
+ {
+  "id": "b2b842cf9725987e656a55a5554abfe6",
+  "source": "TechCrunch",
+  "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+  "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+  "date": "2026-12-09T20:53:13+00:00"
+ },
+ {
+  "id": "99e2f2a56c77b592f2a9dca40224eb7a",
+  "source": "NYT",
+  "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
+  "summary": "Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+  "date": "2026-12-09T20:08:15+00:00"
+ },
+ {
+  "id": "e812542416b37d6c3e19b441a165a137",
+  "source": "TechCrunch",
+  "title": "AI’s Jevons paradox may be losing steam",
+  "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+  "date": "2026-12-09T20:04:30+00:00"
+ },
+ {
+  "id": "6985dfa9a8ccb3a50197303cb2b859cf",
+  "source": "Wired",
+  "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+  "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+  "date": "2026-12-09T19:45:00+00:00"
+ },
+ {
+  "id": "3cfec59f2d6834e92471668179a49f15",
+  "source": "Guardian",
+  "title": "Abuse of women and girls through tech is increasing, UK attorney general says",
+  "summary": "Exclusive: Ellie Reeves promises support for victims targeted by AI and tech devices in England and Wales Women and girls are being increasingly “targeted, controlled and abused” by AI and tech devices, the attorney general has said. Ellie Reeves has promised victims they will be supported by specially trained prosecutors in England and Wales to tackle a “rapidly evolving” landscape of…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
+  "date": "2026-12-09T19:30:06+00:00"
+ },
+ {
+  "id": "bfbcae96ae4c488bb27aad35b1cd588a",
+  "source": "TechCrunch",
+  "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+  "summary": "Anthropic is also releasing a curated page of public artifacts.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+  "date": "2026-12-09T19:00:00+00:00"
+ },
+ {
+  "id": "87ccef82958f036e26ea39c0068a3387",
+  "source": "The Verge",
+  "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+  "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+  "date": "2026-12-09T18:20:18+00:00"
+ },
+ {
+  "id": "c74fcc81ff47d0eaae420719d8a0e501",
+  "source": "Guardian",
+  "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
+  "summary": "Dozens of protesters call on Governor Kathy Hochul to sign broader legislation to block construction of AI datacenters At least 11 people calling on Kathy Hochul, New York’s governor, to sign broader legislation to block the construction of artificial intelligence datacenters were arrested on Wednesday for blocking the entrance to an annual AI summit in New York City. “This is just the first…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
+  "date": "2026-12-09T18:04:35+00:00"
+ },
+ {
+  "id": "0eb598ac6516810c9aaf433c16a12261",
+  "source": "OpenAI",
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "date": "2026-12-09T18:00:00+00:00"
+ },
+ {
+  "id": "b88e36a4de53746b39a3adb9f478bac8",
+  "source": "TechCrunch",
+  "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+  "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+  "date": "2026-12-09T17:50:19+00:00"
+ },
+ {
+  "id": "a9db8aea93b736660cbd14f332d7c2a5",
+  "source": "TechCrunch",
+  "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+  "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+  "date": "2026-12-09T17:47:47+00:00"
+ },
+ {
   "id": "b7caaf002116c375fd95250edcc8a5d8",
   "source": "The Verge",
   "title": "The transition to post-quantum cryptography is urgent but confusing",
@@ -188,6 +448,16 @@
   "summary_ar": "",
   "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
   "date": "2026-12-09T11:45:00+00:00"
+ },
+ {
+  "id": "9194c86a087a3e7cd3eb4113b4d8d974",
+  "source": "OpenAI",
+  "title": "How much water and electricity does AI use?",
+  "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "date": "2026-12-09T09:00:00+00:00"
  },
  {
   "id": "dca7ea7304f2bbad692088b30a38b2fe",
