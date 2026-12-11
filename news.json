@@ -1,5 +1,365 @@
 [
  {
+  "id": "a960f1505cd4a1532925753dbe78192d",
+  "source": "BBC",
+  "title": "Who is Time Person of The Year Dario Amodei?",
+  "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-11T04:44:15+00:00"
+ },
+ {
+  "id": "4d2695f2692d4e8add009ac5e8ce31e4",
+  "source": "TechCrunch",
+  "title": "Nvidia’s stock gives back its Huang bump entirely",
+  "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+  "date": "2026-12-11T00:55:42+00:00"
+ },
+ {
+  "id": "8ac69085b7a7264118df8c53e73bd9f5",
+  "source": "Wired",
+  "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+  "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+  "date": "2026-12-11T00:00:13+00:00"
+ },
+ {
+  "id": "8590bdf8494648646b75a9f872a9d289",
+  "source": "Wired",
+  "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+  "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+  "date": "2026-12-10T23:21:20+00:00"
+ },
+ {
+  "id": "15acf790334b9445c9ade79d0f667838",
+  "source": "The Verge",
+  "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+  "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+  "date": "2026-12-10T21:59:56+00:00"
+ },
+ {
+  "id": "a6a7cf0b69cc48ec8dffa8d74a9fc9b6",
+  "source": "The Verge",
+  "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+  "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+  "date": "2026-12-10T21:28:16+00:00"
+ },
+ {
+  "id": "136128ebb1eeeef6135c63c3f40e7faf",
+  "source": "TechCrunch",
+  "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+  "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+  "date": "2026-12-10T21:20:03+00:00"
+ },
+ {
+  "id": "45455fdaf1b070fb0f60c781712946ed",
+  "source": "TechCrunch",
+  "title": "Google engineer resigns over ‘reckless pace of AI development’",
+  "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+  "date": "2026-12-10T21:14:59+00:00"
+ },
+ {
+  "id": "7c37aa57dfa8a46ce2d7bc721d4927b9",
+  "source": "Wired",
+  "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+  "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+  "date": "2026-12-10T20:31:32+00:00"
+ },
+ {
+  "id": "41d8f16c1ccf4bdefa8bca10ab08022e",
+  "source": "The Verge",
+  "title": "Google’s new Gemini transcription models are built right into the app",
+  "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+  "date": "2026-12-10T19:29:32+00:00"
+ },
+ {
+  "id": "12f6b8a39021de4ae44755722882bec1",
+  "source": "BBC",
+  "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+  "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-10T19:28:58+00:00"
+ },
+ {
+  "id": "46ba075175e6125cf254810a42a586fe",
+  "source": "TechCrunch",
+  "title": "Gemini in Chrome can now automatically apply saved AI skills",
+  "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+  "date": "2026-12-10T18:49:39+00:00"
+ },
+ {
+  "id": "ebd8d2082b51be88fff8e6b7d96f635f",
+  "source": "Wired",
+  "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+  "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+  "date": "2026-12-10T18:38:50+00:00"
+ },
+ {
+  "id": "9bbc1ad5fe74014b9a0250ad47ce01ef",
+  "source": "The Verge",
+  "title": "Cryptography for normies",
+  "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+  "date": "2026-12-10T17:37:01+00:00"
+ },
+ {
+  "id": "af592310f5529f1c4489c7e7f8660d80",
+  "source": "Guardian",
+  "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+  "summary": "The magazine says the Anthropic founder has played a ‘historic’ role in artificial intelligence development Time magazine has named Anthropic CEO and founder Dario Amodei its “Person of the Year”, citing his “historic” role in artificial intelligence development. “For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+  "date": "2026-12-10T17:32:13+00:00"
+ },
+ {
+  "id": "7597da810292625144887c1649299fed",
+  "source": "Google AI",
+  "title": "New updates to SynthID Detector",
+  "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "date": "2026-12-10T17:00:00+00:00"
+ },
+ {
+  "id": "ad78fe325c5d9bcefffef33a6409a237",
+  "source": "Google AI",
+  "title": "Playground is expanding to more countries and languages around the world.",
+  "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "date": "2026-12-10T17:00:00+00:00"
+ },
+ {
+  "id": "991929d0e4da0234a9a5558eebf8f9c1",
+  "source": "Google AI",
+  "title": "Search Live adds new visual responses for your voice conversations.",
+  "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "date": "2026-12-10T17:00:00+00:00"
+ },
+ {
+  "id": "7944811366eb9d698cd8fa7e7d74c79b",
+  "source": "Guardian",
+  "title": "Jimmy Kimmel on Trump’s failure to curb interest rates: ‘The art of the deal strikes again’",
+  "summary": "Late-night host discussed the Federal Reserve, reports of missing Epstein files pages and the existential threat of AI On his late-night show this week, Jimmy Kimmel discussed Donald Trump ’s demands that the Federal Reserve lower interest rates and the threat of AI to humanity. Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/culture/2026/dec/10/jimmy-kimmel-trump-fed-interest-rates",
+  "date": "2026-12-10T16:45:52+00:00"
+ },
+ {
+  "id": "186609de096cc42c4962c786e0114330",
+  "source": "TechCrunch",
+  "title": "Instinct brings its AI agent to Google Messages with RCS support",
+  "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+  "date": "2026-12-10T16:39:55+00:00"
+ },
+ {
+  "id": "f5882b7f78b040b5c2f8f250c7ca0ce6",
+  "source": "BBC",
+  "title": "ChatGPT spots man is having stroke in chat about tech support",
+  "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-10T16:09:02+00:00"
+ },
+ {
+  "id": "59ca0fa6d2518f3c66288e2531aa8b8b",
+  "source": "TechCrunch",
+  "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+  "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+  "date": "2026-12-10T16:00:00+00:00"
+ },
+ {
+  "id": "f6f91cbdda41c2bb98eaf2f81fe030ea",
+  "source": "Google AI",
+  "title": "Our work with the Farm Bureau to support U.S. farmers",
+  "summary": "A barn in a grass field",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+  "date": "2026-12-10T16:00:00+00:00"
+ },
+ {
+  "id": "5a3d13f5cc53b82b3a5d04d55f521f3b",
+  "source": "TechCrunch",
+  "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+  "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+  "date": "2026-12-10T15:20:13+00:00"
+ },
+ {
+  "id": "36a5405c1d28ab64ab3ee9c865192165",
+  "source": "Guardian",
+  "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+  "summary": "Nvidia-backed company’s ‘temporary pause’ at West Virginia site in US adds to fears about AI buildout funds A London-based AI datacentre company has stopped construction work at a key US site, raising fears that an important plank of the global AI buildout is on shaky ground. Nscale, which is backed by the chip firm Nvidia, said it would “temporarily pause” work on a huge datacentre cluster in…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+  "date": "2026-12-10T15:14:45+00:00"
+ },
+ {
+  "id": "9be23c31b15a16907a6ba2284ae6622e",
+  "source": "The Verge",
+  "title": "Meet the man who designed Anthropic’s wild corporate structure",
+  "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+  "date": "2026-12-10T15:00:00+00:00"
+ },
+ {
+  "id": "eb02142806d94e82b9359fa849e7d4b1",
+  "source": "OpenAI",
+  "title": "Investing in San Francisco",
+  "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/investing-in-san-francisco-housing",
+  "date": "2026-12-10T15:00:00+00:00"
+ },
+ {
+  "id": "52ae5c8c9134cc3084c1bc1419fccce3",
+  "source": "TechCrunch",
+  "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+  "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+  "date": "2026-12-10T14:58:02+00:00"
+ },
+ {
+  "id": "e0ee791104421fadd1d9df7bff60b561",
+  "source": "Wired",
+  "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+  "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
+  "date": "2026-12-10T14:00:00+00:00"
+ },
+ {
+  "id": "16abac137976c0a5659171bd3abbc0ed",
+  "source": "The Verge",
+  "title": "I wore Google’s trendy new AI glasses for a week",
+  "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+  "date": "2026-12-10T14:00:00+00:00"
+ },
+ {
+  "id": "849ecc6332303d186f24b31b55c38d71",
+  "source": "OpenAI",
+  "title": "Honoring human rights defenders",
+  "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/honoring-human-rights-defenders",
+  "date": "2026-12-10T14:00:00+00:00"
+ },
+ {
+  "id": "98d7fe7a6fe1223dd0ca7e8987c66226",
+  "source": "MIT Tech Review",
+  "title": "The Download: An AI doomsday forecast and the end of gas stations",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+  "date": "2026-12-10T13:10:00+00:00"
+ },
+ {
+  "id": "6576fabeecb2402c3373da1b22753e7e",
+  "source": "Guardian",
+  "title": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
+  "summary": "Plants are simply not expecting to be laser-blasted, researchers say, one of many reasons the latest tools can sharply cut toxic chemicals and costs for farmers Rutgers University professor Thierry Besançon once traded the lush stone fruit fields of Lorraine in his native France for wheat, sorghum and corn in the US state of North Carolina. For the scientist, who had tended specialty produce such…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
+  "date": "2026-12-10T13:00:28+00:00"
+ },
+ {
+  "id": "ad2b6a1baae9dc31a6cdf208c705c60a",
+  "source": "TechCrunch",
+  "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+  "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+  "date": "2026-12-10T13:00:00+00:00"
+ },
+ {
+  "id": "ba319ed3d5e382efe1cbf504c3b45802",
+  "source": "OpenAI",
+  "title": "Additional privacy information for Australian users",
+  "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/policies/au-privacy-information",
+  "date": "2026-12-10T12:00:00+00:00"
+ },
+ {
+  "id": "0f5a079cb678752b64f50f52504af507",
+  "source": "MIT Tech Review",
+  "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+  "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+  "date": "2026-12-10T10:00:00+00:00"
+ },
+ {
   "id": "02e07167b12f480ff84d95f367105446",
   "source": "Wired",
   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -7,6 +367,16 @@
   "title_ar": "",
   "summary_ar": "",
   "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+  "date": "2026-12-10T08:00:00+00:00"
+ },
+ {
+  "id": "35b2e1ca87c383ee29b4b5850fff763e",
+  "source": "OpenAI",
+  "title": "Reconstructing molecular structures with AI",
+  "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
   "date": "2026-12-10T08:00:00+00:00"
  },
  {
