@@ -1,5 +1,105 @@
 [
  {
+  "id": "bec12e5b9d6791e990e1348d7238f9d8",
+  "source": "Guardian",
+  "title": "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis",
+  "summary": "What if we have a better chance of harnessing the benefits of the technology by taking things a little slower? It’s time to hit the brakes 2026 was the year the AI genie escaped the bottle; when swarms of code went rogue , making bizarre sacrificial pacts to find their way into the world. This weeks chaos of cyber-attacks on retail, banks and even the chief law office suggest it could become a…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/13/australia-ai-race-dangerous-slow-down",
+  "date": "2026-12-12T19:00:44+00:00"
+ },
+ {
+  "id": "63ba25e1d0dde6b7c7b0672150b5df09",
+  "source": "TechCrunch",
+  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+  "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "date": "2026-12-12T18:00:00+00:00"
+ },
+ {
+  "id": "2b52324bc70ff2751eded96823e789ff",
+  "source": "TechCrunch",
+  "title": "OpenAI reportedly sees major revenue slowdown",
+  "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+  "date": "2026-12-12T17:27:55+00:00"
+ },
+ {
+  "id": "45f0df86d499ae6e8c0dbfa1c5decb70",
+  "source": "Guardian",
+  "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+  "summary": "The summit may be taking place at a Trump golf course, but the PM is likely to find it anything but relaxing When the prime minister travels to Miami on Sunday, his three days of winter sun at Donald Trump’s golf resort are likely to be anything but relaxing. Andy Burnham joked this week he was practising his golf swing in preparation for the G20 summit, which begins next week. For that – and for…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+  "date": "2026-12-12T17:00:40+00:00"
+ },
+ {
+  "id": "04b63b366b9b98d86689be37a336d0e6",
+  "source": "Wired",
+  "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+  "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+  "date": "2026-12-12T13:00:00+00:00"
+ },
+ {
+  "id": "02d93170d5c0c2baef67df550cca7579",
+  "source": "Guardian",
+  "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+  "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company’s knowledge about illegal chip smuggling. As with his earlier hearings, Thursday’s closed door session…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+  "date": "2026-12-12T12:00:35+00:00"
+ },
+ {
+  "id": "4630dcd461cea7b4c3a4524e6644479b",
+  "source": "The Verge",
+  "title": "AI fan films have none of their low-budget predecessors’ human charm",
+  "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+  "date": "2026-12-12T12:00:00+00:00"
+ },
+ {
+  "id": "8099e521bda8ff52fc9bafd94a3e1fc8",
+  "source": "Guardian",
+  "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+  "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks. The development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+  "date": "2026-12-12T11:22:22+00:00"
+ },
+ {
+  "id": "0ed9b2282578e056c6e3125700d0d992",
+  "source": "Wired",
+  "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+  "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+  "date": "2026-12-12T10:30:00+00:00"
+ },
+ {
+  "id": "a1b4751d834d02a0ab45d4fee8ce163d",
+  "source": "NYT",
+  "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+  "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+  "date": "2026-12-12T10:00:09+00:00"
+ },
+ {
   "id": "d319b8d2970b0172cc4216ed449154ef",
   "source": "TechCrunch",
   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
