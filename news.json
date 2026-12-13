@@ -1,5 +1,35 @@
 [
  {
+  "id": "c63fce95cf7e7773f7d0fd0baa0320dc",
+  "source": "Guardian",
+  "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
+  "summary": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida properties Anthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of cyber-attacks, as the prime minister heads to the G20 leaders’ summit, hosted across two of the US president’s own properties in Florida. The prime minister touched…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+  "date": "2026-12-13T03:46:04+00:00"
+ },
+ {
+  "id": "a0075ef5747708f05fb66a14d7e6a1a2",
+  "source": "TechCrunch",
+  "title": "Google may have paused its work with data labeling startup Mercor",
+  "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+  "date": "2026-12-12T20:50:56+00:00"
+ },
+ {
+  "id": "0d5232781e70b182d499ca0e2c6187c7",
+  "source": "The Verge",
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "date": "2026-12-12T19:13:02+00:00"
+ },
+ {
   "id": "bec12e5b9d6791e990e1348d7238f9d8",
   "source": "Guardian",
   "title": "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis",
@@ -28,6 +58,16 @@
   "summary_ar": "",
   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
   "date": "2026-12-12T17:27:55+00:00"
+ },
+ {
+  "id": "12e1c9afd6cf6d7864392db5a26abfe3",
+  "source": "The Verge",
+  "title": "OpenAI’s new water and power numbers are missing the big picture",
+  "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+  "date": "2026-12-12T17:24:57+00:00"
  },
  {
   "id": "45f0df86d499ae6e8c0dbfa1c5decb70",
