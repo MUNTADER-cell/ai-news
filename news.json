@@ -1,5 +1,105 @@
 [
  {
+  "id": "bab44d3320631b3292e323fdac37f8c5",
+  "source": "Guardian",
+  "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+  "summary": "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks World leaders urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda. The leaders of G20 middle powers Australia, Canada, Germany and Mexico met with top tech CEOs including OpenAI’s Sam Altman,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+  "date": "2026-12-14T00:49:41+00:00"
+ },
+ {
+  "id": "4c30be39fa34fedc9e77bfbe17991d44",
+  "source": "TechCrunch",
+  "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+  "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+  "date": "2026-12-13T21:51:05+00:00"
+ },
+ {
+  "id": "aed9de7eb9d1fa2b4c5aa25d66f66b89",
+  "source": "TechCrunch",
+  "title": "Claude users’ biggest request is AI safety",
+  "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+  "date": "2026-12-13T19:33:17+00:00"
+ },
+ {
+  "id": "3d37ea04aa8442bc18bb9b31aa600e85",
+  "source": "Guardian",
+  "title": "Jason White on the irresistible lure of AI – cartoon",
+  "summary": "Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/13/jason-white-irresistible-lure-ai-cartoon",
+  "date": "2026-12-13T18:20:47+00:00"
+ },
+ {
+  "id": "d6b717c3590182fe28f0607f8676f645",
+  "source": "Guardian",
+  "title": "How to mitigate the impact of datacentres | Letters",
+  "summary": "Philip Oliver points to some solutions to the problems caused by datacentres, while Elizabeth Grist questions the idea that humanity needs them John Harris recites the familiar objections to datacentres ( As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start, 6 December ). Where are the solutions? In Falun, Sweden, a datacentre is built largely from…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/uk-news/2026/dec/13/how-to-mitigate-the-impact-of-datacentres",
+  "date": "2026-12-13T17:56:30+00:00"
+ },
+ {
+  "id": "5d30da70d85ef732242c55d228f8d167",
+  "source": "TechCrunch",
+  "title": "There’s more to the AI viking slop that’s circulating the internet",
+  "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+  "date": "2026-12-13T16:00:00+00:00"
+ },
+ {
+  "id": "997217f93505a307b2d84c72c6972c2a",
+  "source": "Guardian",
+  "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+  "summary": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25 ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned 8-hr hike stretched into a…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+  "date": "2026-12-13T15:00:07+00:00"
+ },
+ {
+  "id": "c1ddc7f8d26c10defa1d5b3949aa08e2",
+  "source": "TechCrunch",
+  "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+  "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+  "date": "2026-12-13T15:00:00+00:00"
+ },
+ {
+  "id": "bb90b3b3cab13606c7b249b94f021863",
+  "source": "Guardian",
+  "title": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
+  "summary": "Racking up millions of views, the schmaltzy One Day, Little Viking recreates Norse stereotypes in order to celebrate a ‘hypermasculine’ white identity Susan Sontag once wrote that “real art has the capacity to make us nervous.” By that definition, One Day, Little Viking may be the definitive work of our time. The AI-generated music video, in which a Norseman sings to his son about his future as a…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
+  "date": "2026-12-13T13:00:06+00:00"
+ },
+ {
+  "id": "bf0098b8a3f119da1701385b30367e20",
+  "source": "Wired",
+  "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+  "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+  "date": "2026-12-13T11:30:00+00:00"
+ },
+ {
   "id": "c63fce95cf7e7773f7d0fd0baa0320dc",
   "source": "Guardian",
   "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
