@@ -1,5 +1,395 @@
 [
  {
+  "id": "183d500e716d6f922d2664d3b15c1f6a",
+  "source": "Guardian",
+  "title": "Ella Baron on Trump and Xi’s meeting at the G20 summit – cartoon",
+  "summary": "Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/15/ella-baron-donald-trump-xi-jinping-meeting-g20-cartoon",
+  "date": "2026-12-15T18:17:10+00:00"
+ },
+ {
+  "id": "73d0bc42c97ba3d2fa098e2b6970529d",
+  "source": "Guardian",
+  "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+  "summary": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night. Here is the readout from Mao Ning , spokesperson for the Chinese foreign ministry. President Xi noted that historical experience shows that to advance mutually beneficial cooperation…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+  "date": "2026-12-15T18:10:40+00:00"
+ },
+ {
+  "id": "d72046bb1aa3deffe0e79da8eeb501b6",
+  "source": "BBC",
+  "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+  "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-15T18:02:43+00:00"
+ },
+ {
+  "id": "37f7608a38e30f6c84d1763dbdd38dfc",
+  "source": "OpenAI",
+  "title": "The judgement bubble",
+  "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/the-judgement-bubble",
+  "date": "2026-12-15T18:00:00+00:00"
+ },
+ {
+  "id": "d270f1b1fec651bbd0cb805ae1326558",
+  "source": "OpenAI",
+  "title": "Dynamic Weird Machine Programming",
+  "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/dynamic-weird-machine-programming",
+  "date": "2026-12-15T18:00:00+00:00"
+ },
+ {
+  "id": "61961e36516357f2ff3ab07df6dc4b72",
+  "source": "Google AI",
+  "title": "A more helpful creative agent in Google Flow",
+  "summary": "a video showing the flow launch film",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "date": "2026-12-15T18:00:00+00:00"
+ },
+ {
+  "id": "2c8b162219695440e6076213fe0f9c26",
+  "source": "Google AI",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "date": "2026-12-15T17:30:00+00:00"
+ },
+ {
+  "id": "48e839381166faf8f92c85198e19f657",
+  "source": "The Verge",
+  "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+  "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+  "date": "2026-12-15T16:46:04+00:00"
+ },
+ {
+  "id": "2bc4acbba9fee86505fadc0028b59149",
+  "source": "Wired",
+  "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+  "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+  "date": "2026-12-15T16:42:22+00:00"
+ },
+ {
+  "id": "6b76a274f0839c7ac8217c54083131b9",
+  "source": "The Verge",
+  "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+  "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+  "date": "2026-12-15T16:30:00+00:00"
+ },
+ {
+  "id": "568ff9a4a7b2f6b8d203e9d46533c79e",
+  "source": "The Verge",
+  "title": "Public’s new trading platform is built around AI",
+  "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+  "date": "2026-12-15T16:03:16+00:00"
+ },
+ {
+  "id": "79c29c72b25b8cda08e7af6744dc6e50",
+  "source": "Guardian",
+  "title": "Worried about AI? Don’t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
+  "summary": "The billionaire owner of AI firm Anthropic, just named Time’s person of the year, likes to talk through business decisions with his trusty steed. I have some questions for Calypso, too If you’re worried about an imminent cyberpocalypse, don’t be. A very stable genius (no, not that one ) has everything under control. I speak of Anthropic’s CEO, Dario Amodei, whom Time has named its person of the…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
+  "date": "2026-12-15T16:00:52+00:00"
+ },
+ {
+  "id": "b0d129aea9e43cc63f35790aec94e649",
+  "source": "Guardian",
+  "title": "Five tech predictions for 2026: which came true and which fell short?",
+  "summary": "Some predictions proved spot-on, while others fell flat as datacenters faced backlash, AI reshaped workplaces and self-driving cars hit roadblocks This was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here . Today in tech, we’re discussing the five predictions we made in this newsletter a year ago. Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/global/2026/dec/14/2026-tech-predictions-right-wrong",
+  "date": "2026-12-15T15:47:23+00:00"
+ },
+ {
+  "id": "d24043ffd4e31ec174c43b904388cda2",
+  "source": "TechCrunch",
+  "title": "Nvidia reportedly pauses AI chip shipments to China",
+  "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+  "date": "2026-12-15T15:11:14+00:00"
+ },
+ {
+  "id": "4d213521725edc39f4095b01eca8e2b0",
+  "source": "Google AI",
+  "title": "How scientists really use AI, according to new data",
+  "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "date": "2026-12-15T15:00:00+00:00"
+ },
+ {
+  "id": "3477d944ddaacca87f2ba55fd0e404fa",
+  "source": "Guardian",
+  "title": "Australians are crying out for someone to make sense of this chaotic year. It’s not too late for Albanese to reset | Peter Lewis",
+  "summary": "The test of leadership in a time of global crisis is more than simply managing. It’s about telling the nation a story about itself and galvanising the population to pull together As the Australian prime minister joins sovereign leaders at the G20 in Miami this week, the happy snaps will be more forced than usual, with those attending weighed down by the poisoned chalice of incumbency at the end…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/16/australians-are-crying-out-for-someone-to-make-sense-of-this-chaotic-year-albanese-g20-summit2026",
+  "date": "2026-12-15T14:00:03+00:00"
+ },
+ {
+  "id": "e87e1b6259fec239c20c3b5dde26826b",
+  "source": "Guardian",
+  "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
+  "summary": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians end 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
+  "date": "2026-12-15T14:00:03+00:00"
+ },
+ {
+  "id": "63522c0620a1668d9aabbcfc982b73ab",
+  "source": "TechCrunch",
+  "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+  "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+  "date": "2026-12-15T14:00:00+00:00"
+ },
+ {
+  "id": "8e10f9bd78b72381c6af0b9b830a96c5",
+  "source": "Google AI",
+  "title": "3 things we learned from 60 million AI interactions",
+  "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "date": "2026-12-15T14:00:00+00:00"
+ },
+ {
+  "id": "788ca991234a34bfb90ed1ddea8062eb",
+  "source": "BBC",
+  "title": "Dangerous AI incident could be weeks away, warns PM",
+  "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-15T13:21:46+00:00"
+ },
+ {
+  "id": "fb02ff7a79d9583d014a0638cefa68ef",
+  "source": "MIT Tech Review",
+  "title": "The Download: Teaching robots to move and the AI clone economy",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+  "date": "2026-12-15T13:10:00+00:00"
+ },
+ {
+  "id": "dfc65baa609d77912e4435333a3249ad",
+  "source": "Guardian",
+  "title": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
+  "summary": "From prediction markets and LLMs to Spotify and p(doom), probabilistic thinking is everywhere – and I resent it I’m not sure when it happened, but at some point this year, I started to feel like there was simply too much probability going on everywhere. Perhaps it was the Golden Globes, where CBS and Polymarket “unlock[ed] a groundbreaking new frontier” by incorporating prediction market odds…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
+  "date": "2026-12-15T13:00:09+00:00"
+ },
+ {
+  "id": "585fb0f704c31311693de7cc372cce86",
+  "source": "Guardian",
+  "title": "Cyber-attacks are on the rise: how are you adapting?",
+  "summary": "How do you feel about the wave of hacks on firms, countries and individuals? Are you changing your behaviour? The past year has been marked by a wave of hacking around the world: ranging from cyber-attacks on businesses such as Ryanair in Europe and Woolworths in Australia to disruption of national bodies such as the UK power grid and the US space and energy agencies . Individuals are also having…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/15/cyber-attacks-are-on-the-rise-how-are-you-adapting",
+  "date": "2026-12-15T12:55:37+00:00"
+ },
+ {
+  "id": "999a324f9d3cd1f30c107c78cfeca65b",
+  "source": "TechCrunch",
+  "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+  "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+  "date": "2026-12-15T12:41:58+00:00"
+ },
+ {
+  "id": "ae1f1a8773e15232852dde018e4a2a34",
+  "source": "TechCrunch",
+  "title": "Claude now lets you create widgets on iOS and Android",
+  "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+  "date": "2026-12-15T12:24:20+00:00"
+ },
+ {
+  "id": "f8285d078e1198440f609885f4367d02",
+  "source": "TechCrunch",
+  "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+  "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+  "date": "2026-12-15T12:00:00+00:00"
+ },
+ {
+  "id": "8d9ed7ba184d1d24ab5c8b6cc8d988cc",
+  "source": "The Verge",
+  "title": "In 2026, AI entertainment was still too sloppy for its own good",
+  "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+  "date": "2026-12-15T12:00:00+00:00"
+ },
+ {
+  "id": "4b8dbf88f487b6501a4d676c0429b961",
+  "source": "The Verge",
+  "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+  "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+  "date": "2026-12-15T11:30:59+00:00"
+ },
+ {
+  "id": "06b12956c9383a518538ab973dc6c6ba",
+  "source": "Guardian",
+  "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+  "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weapons UK politics live – latest updates Business live – latest updates Demis Hassabis, the Nobel prize-winning co-founder of Google DeepMind, has privately urged Downing Street to increase the use of AI in Britain’s defence. Amid rising concern over the fast-advancing…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+  "date": "2026-12-15T11:11:55+00:00"
+ },
+ {
+  "id": "10cd756e199736d91815c9249471cf6a",
+  "source": "BBC",
+  "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+  "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-15T10:00:20+00:00"
+ },
+ {
+  "id": "69bdc4326a816643bfa8a0c16fb7deff",
+  "source": "Wired",
+  "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+  "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+  "date": "2026-12-15T10:00:00+00:00"
+ },
+ {
+  "id": "b66be4203c409c59367747f89669c88e",
+  "source": "Guardian",
+  "title": "Even AI agents get distracted by video games, study finds",
+  "summary": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It’s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris , Pong or Frogger, sometimes giving up on their main task…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+  "date": "2026-12-15T09:00:16+00:00"
+ },
+ {
+  "id": "3a2d72ea4c3424814fdefad72f6c9c90",
+  "source": "MIT Tech Review",
+  "title": "AI taught robots to think. Now they need to learn to move.",
+  "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+  "date": "2026-12-15T08:24:23+00:00"
+ },
+ {
+  "id": "d059abd9c04996e4783d9832cd16f707",
+  "source": "OpenAI",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "date": "2026-12-15T08:00:00+00:00"
+ },
+ {
+  "id": "0c4ce33a6fe6a803259b73fe46c6fed8",
+  "source": "Guardian",
+  "title": "Burnham plans to embed AI across UK public services and economy",
+  "summary": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded in every part of the UK’s public services and economy, Andy Burnham’s 10-year plan will say, describing the technology as a “foundational” layer for the next…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+  "date": "2026-12-15T07:33:37+00:00"
+ },
+ {
+  "id": "59b3a083abc81ee67fe848b91f272cff",
+  "source": "OpenAI",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/enterprise-ai-in-2027",
+  "date": "2026-12-15T06:00:00+00:00"
+ },
+ {
+  "id": "cbc893a35d08487164ea87f166ca39cc",
+  "source": "Guardian",
+  "title": "Slime mould: what can a brainless blob reveal about intelligence? – podcast",
+  "summary": "They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been shown to navigate mazes, replicate rail networks and even apparently remember and learn. But how are these brainless blobs doing it? To understand the…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast",
+  "date": "2026-12-15T05:00:13+00:00"
+ },
+ {
+  "id": "64baf9e8b6ca9a2757ac1033a20c896a",
+  "source": "TechCrunch",
+  "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+  "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+  "date": "2026-12-15T00:46:47+00:00"
+ },
+ {
+  "id": "cd24a8143497d693e0abc5cb24dc1b5c",
+  "source": "TechCrunch",
+  "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+  "summary": "Perplexity's pivot to enterprise AI is working.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+  "date": "2026-12-14T20:41:52+00:00"
+ },
+ {
   "id": "384a148c8c3442b98262c39d33d9f2ed",
   "source": "OpenAI",
   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -100,6 +490,16 @@
   "date": "2026-12-14T18:00:00+00:00"
  },
  {
+  "id": "6ed95464f4605b4045f54b969f66cbc4",
+  "source": "OpenAI",
+  "title": "Is insurance the answer?",
+  "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/is-insurance-the-answer",
+  "date": "2026-12-14T18:00:00+00:00"
+ },
+ {
   "id": "9cd9a2d51cab79d3f7788ed6d64390c0",
   "source": "The Verge",
   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
@@ -137,6 +537,16 @@
   "title_ar": "",
   "summary_ar": "",
   "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+  "date": "2026-12-14T17:00:00+00:00"
+ },
+ {
+  "id": "a9a887eaf72bf5a24af7552cf293a6ca",
+  "source": "TechCrunch",
+  "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+  "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
   "date": "2026-12-14T17:00:00+00:00"
  },
  {
@@ -207,6 +617,16 @@
   "title_ar": "",
   "summary_ar": "",
   "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+  "date": "2026-12-14T12:00:00+00:00"
+ },
+ {
+  "id": "920a014b607fdee10896a4278b39fbb8",
+  "source": "OpenAI",
+  "title": "Preserving human understanding in the age of superintelligence",
+  "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/preserving-human-understanding",
   "date": "2026-12-14T12:00:00+00:00"
  },
  {
@@ -307,6 +727,26 @@
   "title_ar": "",
   "summary_ar": "",
   "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+  "date": "2026-12-14T00:00:00+00:00"
+ },
+ {
+  "id": "24823641bb5572434b20222d820a9fdd",
+  "source": "OpenAI",
+  "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+  "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "date": "2026-12-14T00:00:00+00:00"
+ },
+ {
+  "id": "cd69c02bcf747a9ec57dec68e052cccd",
+  "source": "OpenAI",
+  "title": "How teams across MIXI build software with Codex",
+  "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/mixi-codex",
   "date": "2026-12-14T00:00:00+00:00"
  },
  {
