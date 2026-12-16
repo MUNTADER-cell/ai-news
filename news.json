@@ -1,5 +1,195 @@
 [
  {
+  "id": "7c1fb93c52067fe32eb978a1ff81b1fb",
+  "source": "BBC",
+  "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+  "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-16T06:21:05+00:00"
+ },
+ {
+  "id": "663b4b121ce5c2d8274851763361aa89",
+  "source": "Guardian",
+  "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+  "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+  "date": "2026-12-16T06:02:47+00:00"
+ },
+ {
+  "id": "871c4d7bd001c912df1fd4d50d58e783",
+  "source": "Guardian",
+  "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+  "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re going to do guardrails,” the US president told…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+  "date": "2026-12-16T05:06:20+00:00"
+ },
+ {
+  "id": "1603f478a42814ab51f73d0a8c88ebdc",
+  "source": "Guardian",
+  "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+  "summary": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and lifestyle email Australian rock band the Temper Trap have criticised prime minister Anthony Albanese after a cover of their song Sweet Disposition was used on footage of his meeting…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+  "date": "2026-12-16T03:54:28+00:00"
+ },
+ {
+  "id": "dde77097629d267965545403ddfe0099",
+  "source": "TechCrunch",
+  "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+  "summary": "Muse app will be available only on iOS in India at launch",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+  "date": "2026-12-16T03:42:00+00:00"
+ },
+ {
+  "id": "2c708b9b30c720ff3f065dc0b08cc0d4",
+  "source": "Guardian",
+  "title": "Did ChatGPT help plan a school shooting? – podcast",
+  "summary": "Jesse van Rootselaar, 18, killed eight people in Tumbler Ridge. She had been speaking to ChatGPT for more than a year. Leyland Cecco and Michael Safi report In February, Leyland Cecco, the Guardian’s senior Canada correspondent, travelled to the small Rocky Mountains town of Tumbler Ridge after a school shooting there. “The police are blocking certain roads off. And so you get this, just like…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
+  "date": "2026-12-16T03:00:26+00:00"
+ },
+ {
+  "id": "8c5b946b8242a9a6df99f9d43ebf1267",
+  "source": "TechCrunch",
+  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+  "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+  "date": "2026-12-15T23:48:41+00:00"
+ },
+ {
+  "id": "b27a0f624996a03df1a700e928d17a4d",
+  "source": "TechCrunch",
+  "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+  "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+  "date": "2026-12-15T23:35:00+00:00"
+ },
+ {
+  "id": "99b6cb1147718960728f6b8abab87d44",
+  "source": "BBC",
+  "title": "Watch: Trying out South Korea's free official AI chatbot",
+  "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-15T23:08:57+00:00"
+ },
+ {
+  "id": "738af882bb5a1db15255e6d442b97d76",
+  "source": "The Verge",
+  "title": "Gemini’s computer use is now free on Mac",
+  "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "date": "2026-12-15T21:45:14+00:00"
+ },
+ {
+  "id": "9970d34cc83903525f6df15f03b1e72f",
+  "source": "Guardian",
+  "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+  "summary": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations Andy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed deep misgivings about the international pact the prime minister hopes to broker at the UK’s G20 summit. Donald Trump formally handed over the presidency of the G20 to the UK on…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+  "date": "2026-12-15T21:42:25+00:00"
+ },
+ {
+  "id": "3d3d08916439f01a8ff82a6f83432334",
+  "source": "TechCrunch",
+  "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+  "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+  "date": "2026-12-15T21:34:10+00:00"
+ },
+ {
+  "id": "dca0137ef91cfcead1a3e42477b4d373",
+  "source": "The Verge",
+  "title": "The New York Times reaches AI licensing deal with Google",
+  "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "date": "2026-12-15T21:09:49+00:00"
+ },
+ {
+  "id": "bdfb3bdd8c8070fcfcdcf1decf2e4768",
+  "source": "BBC",
+  "title": "Tech Life",
+  "summary": "A music streaming platform is banning fully AI-generated content.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-15T21:00:00+00:00"
+ },
+ {
+  "id": "6f43898ed87754e9bff28f9d5e22adf7",
+  "source": "TechCrunch",
+  "title": "A new kind of cyberattack is targeting coding agents",
+  "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+  "date": "2026-12-15T20:49:47+00:00"
+ },
+ {
+  "id": "5850b4885209081287d580119aad5b0a",
+  "source": "TechCrunch",
+  "title": "Will a cuter robot get physical AI into homes faster?",
+  "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+  "date": "2026-12-15T20:28:45+00:00"
+ },
+ {
+  "id": "0a37b3d40bdaf62077ff02b103b9644c",
+  "source": "TechCrunch",
+  "title": "AI agents are running into a busywork problem",
+  "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+  "date": "2026-12-15T19:48:51+00:00"
+ },
+ {
+  "id": "d83494b1d0966ddfc09326f15b86c61d",
+  "source": "The Verge",
+  "title": "AI is getting smarter — and better at hiding what it’s up to",
+  "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "id": "c8b9e62971f147d9d095db9e57d16a20",
+  "source": "The Verge",
+  "title": "Muse AI now has a Windows app",
+  "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+  "date": "2026-12-15T18:46:25+00:00"
+ },
+ {
   "id": "183d500e716d6f922d2664d3b15c1f6a",
   "source": "Guardian",
   "title": "Ella Baron on Trump and Xi’s meeting at the G20 summit – cartoon",
@@ -8,6 +198,16 @@
   "summary_ar": "",
   "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/15/ella-baron-donald-trump-xi-jinping-meeting-g20-cartoon",
   "date": "2026-12-15T18:17:10+00:00"
+ },
+ {
+  "id": "83fb83d1df8140401edaac57b22bdc19",
+  "source": "The Verge",
+  "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+  "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+  "date": "2026-12-15T18:12:17+00:00"
  },
  {
   "id": "73d0bc42c97ba3d2fa098e2b6970529d",
