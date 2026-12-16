@@ -1,5 +1,365 @@
 [
  {
+  "id": "2f8a35045f8633b6649bf65cb01d54e2",
+  "source": "TechCrunch",
+  "title": "The unfolding Jensen Huang scandal: a timeline",
+  "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+  "date": "2026-12-16T20:40:00+00:00"
+ },
+ {
+  "id": "f0c8861f0b63ce061b16be2f06840a0d",
+  "source": "TechCrunch",
+  "title": "Muse arrives on Meta AI glasses in the US",
+  "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+  "date": "2026-12-16T20:38:07+00:00"
+ },
+ {
+  "id": "c9c97c5729174dbace17d5c0e4109714",
+  "source": "NYT",
+  "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+  "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+  "date": "2026-12-16T19:57:02+00:00"
+ },
+ {
+  "id": "e864e91271be7b2d3cbb3dd360f1903b",
+  "source": "TechCrunch",
+  "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+  "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+  "date": "2026-12-16T19:13:34+00:00"
+ },
+ {
+  "id": "9314d86db4926c7ae512c06692ebf41a",
+  "source": "Guardian",
+  "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+  "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting children’s privacy with its products meant for schools. As part of the agreement with the US Federal Trade Commission, the tech company…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+  "date": "2026-12-16T19:09:31+00:00"
+ },
+ {
+  "id": "5ecd336ed6901cfdc4cdd7c739c774f2",
+  "source": "BBC",
+  "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+  "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-16T19:05:16+00:00"
+ },
+ {
+  "id": "81b5125e9458d1e049d12156d752e5e8",
+  "source": "Guardian",
+  "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+  "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company by authors and publishers. Under the project, codenamed Project Vellum, the company allegedly set out…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+  "date": "2026-12-16T18:39:55+00:00"
+ },
+ {
+  "id": "7d5eddc8747b9dc5fb9844d5282e10d0",
+  "source": "Guardian",
+  "title": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
+  "summary": "The US president used the summit in Miami to promote bilateral deals and revel in the spotlight rather than to address urgent challenges When leaders of the countries accounting for about 80% of the world’s GDP and 60% of its population meet , there should be plenty to talk about. Such as the rising tide of war, with the highest number of state-based conflicts since 1945. Or the climate crisis –…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
+  "date": "2026-12-16T18:35:03+00:00"
+ },
+ {
+  "id": "74e06cd9b80d1723715ad42524d55fc8",
+  "source": "The Verge",
+  "title": "You can talk to Muse on Meta’s AI smart glasses now",
+  "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+  "date": "2026-12-16T18:30:00+00:00"
+ },
+ {
+  "id": "392f9472171dace6558a0633f48cec8c",
+  "source": "The Verge",
+  "title": "Google scraps plan to force schools to allow AI summaries to use search",
+  "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+  "date": "2026-12-16T18:20:59+00:00"
+ },
+ {
+  "id": "30425e32d4964bf5ef392ca0d4eda83d",
+  "source": "TechCrunch",
+  "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+  "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+  "date": "2026-12-16T18:00:00+00:00"
+ },
+ {
+  "id": "eb4b54984f3131b68b44084ab4e082ed",
+  "source": "Guardian",
+  "title": "Far-flung myths of sharia law in London | Brief letters",
+  "summary": "Capital campaign | Two Burnhams? | Private v public | Made in China patriotism | Postcode lottery Sadiq Khan’s campaign has much to do to dispel these ridiculous myths about our great capital ( Sadiq Khan launches pro-London campaign to challenge Trump’s disinformation, 9 December ). Last year while travelling in South America, I was asked many times what it was like living in London. Our guide…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/uk-news/2026/dec/16/far-flung-myths-of-sharia-law-in-london",
+  "date": "2026-12-16T17:49:04+00:00"
+ },
+ {
+  "id": "20aa607539038c2b742061eb80031b76",
+  "source": "TechCrunch",
+  "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+  "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+  "date": "2026-12-16T17:39:53+00:00"
+ },
+ {
+  "id": "78b3dd662854af3349eee652e02bb741",
+  "source": "Guardian",
+  "title": "They were laid off in the AI boom. But they’re still betting on tech",
+  "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too upset to write them if she was cut, so she decided to get ahead. A generic 6am email the next morning,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
+  "date": "2026-12-16T17:00:49+00:00"
+ },
+ {
+  "id": "4c381341841461a232c28a1df8c991be",
+  "source": "NYT",
+  "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+  "summary": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+  "date": "2026-12-16T16:58:15+00:00"
+ },
+ {
+  "id": "225cd936412f12506268fecc849affae",
+  "source": "The Verge",
+  "title": "OpenAI thinks AI agents need to get simpler",
+  "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+  "date": "2026-12-16T16:33:19+00:00"
+ },
+ {
+  "id": "cc6d3e1dfc0dcb150be59caccdd5ec8a",
+  "source": "Google AI",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "summary": "Gemini Titanium logo on a metallic blue background",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "date": "2026-12-16T16:00:00+00:00"
+ },
+ {
+  "id": "63e7626a47285e4465e772a323ff9469",
+  "source": "TechCrunch",
+  "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+  "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+  "date": "2026-12-16T15:54:58+00:00"
+ },
+ {
+  "id": "22c18b56137e5426426aeaa374f3d912",
+  "source": "The Verge",
+  "title": "Photoshop and Lightroom will let you disable generative AI",
+  "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+  "date": "2026-12-16T15:45:27+00:00"
+ },
+ {
+  "id": "9733d5e289f9ccc7ab35ee52a6857e6d",
+  "source": "TechCrunch",
+  "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+  "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+  "date": "2026-12-16T15:34:04+00:00"
+ },
+ {
+  "id": "f1b7687962c7cce7680e166b9e2d9d99",
+  "source": "Guardian",
+  "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+  "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+  "date": "2026-12-16T15:25:57+00:00"
+ },
+ {
+  "id": "b5361b9f315a28e16989f5a7057336c3",
+  "source": "NYT",
+  "title": "How Hackers Are Stealing Your Deepest Secrets",
+  "summary": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+  "date": "2026-12-16T14:15:31+00:00"
+ },
+ {
+  "id": "a82216f2f3c17899b81d5efc5d7a8a1f",
+  "source": "MIT Tech Review",
+  "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+  "date": "2026-12-16T14:10:00+00:00"
+ },
+ {
+  "id": "d51e17c7b3392afa15b3e4dcda78c30d",
+  "source": "Guardian",
+  "title": "Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027? | Greg Jericho",
+  "summary": "The past 12 months were prosperous and highly profitable – if you’re a fossil fuel company As we leave 2026 behind us, let us look back at the economic stories of the year. Aside from causing human destruction and tragedy, the Israel and US attack on Iran sent oil prices soaring 60% in less than a month: Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment",
+  "date": "2026-12-16T14:00:42+00:00"
+ },
+ {
+  "id": "e6e5333c2bf5fb57e42ffef9cc60cd48",
+  "source": "TechCrunch",
+  "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+  "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+  "date": "2026-12-16T14:00:00+00:00"
+ },
+ {
+  "id": "2d1e65c598c2fa836cccf23892c4b710",
+  "source": "MIT Tech Review",
+  "title": "Modernizing enterprise infrastructure for AI",
+  "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "date": "2026-12-16T13:30:00+00:00"
+ },
+ {
+  "id": "8a06617f51dcbe0512a1f2dca64dc3c6",
+  "source": "The Verge",
+  "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+  "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+  "date": "2026-12-16T13:13:06+00:00"
+ },
+ {
+  "id": "331df55f125fce4f3338dedbf124b7f2",
+  "source": "MIT Tech Review",
+  "title": "Making data security an advantage in the AI era",
+  "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "date": "2026-12-16T13:00:00+00:00"
+ },
+ {
+  "id": "3ea8d0915c9682820254f96a2604a53d",
+  "source": "The Verge",
+  "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+  "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+  "date": "2026-12-16T13:00:00+00:00"
+ },
+ {
+  "id": "a05e8c4a4ab692790fcf3270565cc394",
+  "source": "The Verge",
+  "title": "AI shopping is glitchy, messy, and maybe great for business",
+  "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+  "date": "2026-12-16T12:00:00+00:00"
+ },
+ {
+  "id": "0e09cfc52269ffe79f7122d8204de0c2",
+  "source": "Wired",
+  "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+  "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+  "date": "2026-12-16T11:45:00+00:00"
+ },
+ {
+  "id": "df449aa4e5c682b1dd09cf70ee0ce72f",
+  "source": "Guardian",
+  "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+  "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases. Previously, users of BSL had to fingerspell these terms, letter by letter. A group of deaf teachers, sign linguists and…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+  "date": "2026-12-16T11:08:31+00:00"
+ },
+ {
+  "id": "b86ddd8dfafbb08e70214178573d7a77",
+  "source": "Guardian",
+  "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+  "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found. The surging growth of datacenters to…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+  "date": "2026-12-16T11:01:36+00:00"
+ },
+ {
+  "id": "66dc571d24e39517a4a4fa0dd8b62b76",
+  "source": "Wired",
+  "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+  "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+  "date": "2026-12-16T11:00:00+00:00"
+ },
+ {
+  "id": "0af74a29057b314fa6540c44de95cf8e",
+  "source": "Guardian",
+  "title": "What can slime mould teach us about intelligence? - video",
+  "summary": "They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been shown to navigate mazes, replicate rail networks and even apparently remember and learn. But how are these brainless blobs doing it? To understand the…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video",
+  "date": "2026-12-16T10:55:46+00:00"
+ },
+ {
+  "id": "de27f570f3e1711cb1950398d445e3b5",
+  "source": "MIT Tech Review",
+  "title": "Introducing AI @ Work",
+  "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+  "date": "2026-12-16T10:00:00+00:00"
+ },
+ {
   "id": "7c1fb93c52067fe32eb978a1ff81b1fb",
   "source": "BBC",
   "title": "'Deepfake' among 100 new AI terms developed for BSL users",
@@ -58,6 +418,26 @@
   "summary_ar": "",
   "link": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
   "date": "2026-12-16T03:00:26+00:00"
+ },
+ {
+  "id": "2698f3451717584773910f2e53b37c3c",
+  "source": "OpenAI",
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "date": "2026-12-16T00:00:00+00:00"
+ },
+ {
+  "id": "991797d075e8dace7fbce5ac39d31d9a",
+  "source": "OpenAI",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "date": "2026-12-16T00:00:00+00:00"
  },
  {
   "id": "8c5b946b8242a9a6df99f9d43ebf1267",
