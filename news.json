@@ -1,5 +1,85 @@
 [
  {
+  "id": "7058b70e45dd7e6d8f8a2ecbaab3ff51",
+  "source": "BBC",
+  "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+  "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-17T03:28:01+00:00"
+ },
+ {
+  "id": "bb86d3d2955f5d1af67c595d129a8873",
+  "source": "TechCrunch",
+  "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+  "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+  "date": "2026-12-17T01:09:22+00:00"
+ },
+ {
+  "id": "ced3bc7080bfe395440d9266a4f57f99",
+  "source": "TechCrunch",
+  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+  "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+  "date": "2026-12-17T00:21:58+00:00"
+ },
+ {
+  "id": "fb242440709c5f4a3a85ad235511ddd4",
+  "source": "BBC",
+  "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+  "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-17T00:18:13+00:00"
+ },
+ {
+  "id": "a607d9f6450bbd21a18580f2b842e8ec",
+  "source": "TechCrunch",
+  "title": "Google launches Titanium, its first dedicated frontier cyber model",
+  "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "date": "2026-12-16T22:01:11+00:00"
+ },
+ {
+  "id": "b4c1e6073fb47cd8e204baca8ac79c27",
+  "source": "BBC",
+  "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+  "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-16T21:15:58+00:00"
+ },
+ {
+  "id": "8af16e2ba82b5375db380e887c410ac4",
+  "source": "TechCrunch",
+  "title": "State AGs say they don’t need new laws to rein in frontier AI",
+  "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+  "date": "2026-12-16T20:48:54+00:00"
+ },
+ {
+  "id": "05f8e66f0f7b78399f12e514791360cd",
+  "source": "Wired",
+  "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+  "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+  "date": "2026-12-16T20:45:00+00:00"
+ },
+ {
   "id": "2f8a35045f8633b6649bf65cb01d54e2",
   "source": "TechCrunch",
   "title": "The unfolding Jensen Huang scandal: a timeline",
