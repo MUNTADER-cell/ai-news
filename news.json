@@ -1,5 +1,215 @@
 [
  {
+  "id": "18966823ae066f6b377bdb9fa755c9fa",
+  "source": "TechCrunch",
+  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+  "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "date": "2026-12-17T19:55:41+00:00"
+ },
+ {
+  "id": "292e3077781ceabda6bb6502e12562ed",
+  "source": "TechCrunch",
+  "title": "Small pipes could be a big business—if Autofac can automate it",
+  "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+  "date": "2026-12-17T19:30:32+00:00"
+ },
+ {
+  "id": "8876cc60731048582b8b6ee5bbcb9a34",
+  "source": "The Verge",
+  "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+  "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+  "date": "2026-12-17T18:53:08+00:00"
+ },
+ {
+  "id": "e637fc8dd58b84981093e8b706711380",
+  "source": "Guardian",
+  "title": "The Guardian view on Andy Burnham’s Britain: a radical challenge to 40 years of neoliberalism | Editorial",
+  "summary": "From capping long-distance rail fares to abolishing the House of Lords, the prime minister gives fresh meaning to ‘take back control’ What does Andy Burnham want for the people of Britain? Readers of his 10-year plan will learn two-thirds of the way through its 200 pages that voters would like a “good job. A place to call home. The freedom to build the life [they] want”. These are the foundations…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-andy-burnhams-britain-a-radical-challenge-to-40-years-of-neoliberalism",
+  "date": "2026-12-17T18:44:54+00:00"
+ },
+ {
+  "id": "1986583a9a7dcd9001af4d6ee0a78b06",
+  "source": "Wired",
+  "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+  "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+  "date": "2026-12-17T18:42:51+00:00"
+ },
+ {
+  "id": "bf4e9cd2fa84ca92520f47ef835f1adf",
+  "source": "TechCrunch",
+  "title": "Mistral takes aim at China’s open AI dominance with two new models",
+  "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "date": "2026-12-17T18:29:37+00:00"
+ },
+ {
+  "id": "9433151009377187b807d2f29e253ec1",
+  "source": "Wired",
+  "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+  "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+  "date": "2026-12-17T18:16:09+00:00"
+ },
+ {
+  "id": "c0926e8e0083197cafdcb76901c88ab1",
+  "source": "The Verge",
+  "title": "You can use Claude to dictate text in other apps and websites now",
+  "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+  "date": "2026-12-17T18:12:25+00:00"
+ },
+ {
+  "id": "d20e4172c58ea0b8aa78165232f11c81",
+  "source": "TechCrunch",
+  "title": "Lovable now lets you vibe-code native iOS and Android apps",
+  "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+  "date": "2026-12-17T18:09:35+00:00"
+ },
+ {
+  "id": "2ba76f2a8398db8af5167612387a5871",
+  "source": "NYT",
+  "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+  "summary": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+  "date": "2026-12-17T18:03:34+00:00"
+ },
+ {
+  "id": "af6887151699efb280b37cc85c601f9b",
+  "source": "TechCrunch",
+  "title": "Meta’s Muse wants to be the voice of your app",
+  "summary": "The same model powering Muse's voice interactions is now available to developers.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+  "date": "2026-12-17T18:00:31+00:00"
+ },
+ {
+  "id": "591d6cee62db66c4fdebf32360bdb229",
+  "source": "TechCrunch",
+  "title": "Claude will now let you trigger tasks and write emails by voice",
+  "summary": "Claude can also now live translate a conversation with another person",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+  "date": "2026-12-17T18:00:08+00:00"
+ },
+ {
+  "id": "a69c944cc2bd63952a7b66e51de8a324",
+  "source": "TechCrunch",
+  "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+  "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+  "date": "2026-12-17T17:42:57+00:00"
+ },
+ {
+  "id": "2d5ecc1218eab50e23f6b5c694af33ba",
+  "source": "Wired",
+  "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+  "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+  "date": "2026-12-17T17:00:00+00:00"
+ },
+ {
+  "id": "fdd464995a7d82d1d16ad4deb323329f",
+  "source": "TechCrunch",
+  "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+  "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+  "date": "2026-12-17T17:00:00+00:00"
+ },
+ {
+  "id": "74d9d3042ad3b61678975577c29298a3",
+  "source": "OpenAI",
+  "title": "Global post-election report",
+  "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/global-post-election-report",
+  "date": "2026-12-17T17:00:00+00:00"
+ },
+ {
+  "id": "659b5fc0276806192416c5ada1dae6ec",
+  "source": "Google AI",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "summary": "EmbeddingGemma for Biomedicine",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "date": "2026-12-17T17:00:00+00:00"
+ },
+ {
+  "id": "68f78e444117ffff27dc4a7f087fe246",
+  "source": "Google AI",
+  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "date": "2026-12-17T17:00:00+00:00"
+ },
+ {
+  "id": "8b92c4103d2525248d77a05e73dc727c",
+  "source": "Guardian",
+  "title": "AI, boy kibble and parasite cleanses: the 20 biggest wellness trends of 2026",
+  "summary": "Suggestions for improving your wellbeing are more plentiful than ever – and some may even be on to something Every year, the wellness industry churns out new products and practices that it claims are finally – finally! – the real secret to being well. Sometimes, these trends are legitimate. Sometimes they’re utter nonsense. Often they’re somewhere in between. These are the wellness trends that…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/wellness/2026/aug/07/biggest-wellness-trends-2026",
+  "date": "2026-12-17T16:59:15+00:00"
+ },
+ {
+  "id": "02d9c210076806b5a1e87dda559a8d5b",
+  "source": "TechCrunch",
+  "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+  "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+  "date": "2026-12-17T15:21:16+00:00"
+ },
+ {
+  "id": "82d1316514c2353469ae4f904428e2d0",
+  "source": "The Verge",
+  "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+  "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+  "date": "2026-12-17T15:00:00+00:00"
+ },
+ {
   "id": "933d36d9eb1c55fcb4c24952b8891cb4",
   "source": "Guardian",
   "title": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote – live",
@@ -27,6 +237,16 @@
   "title_ar": "",
   "summary_ar": "",
   "link": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+  "date": "2026-12-17T14:00:42+00:00"
+ },
+ {
+  "id": "3da978217569178bdf872da87bf6132a",
+  "source": "Guardian",
+  "title": "It’s the end of the world as we know it (and AI don’t feel fine) | Paul Daley",
+  "summary": "Amid the clamour of cyber-attacks and international AI disruption, even the sounds of Test cricket and the siren call of a comfy beach can’t invoke the usual year’s end torpor Ever since the researchers at Anthropic warned a few months back that artificial intelligence could kill all humans within a decade, I’ve probably been somewhat more anxious than usual. And that was before the unprecedented…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
   "date": "2026-12-17T14:00:42+00:00"
  },
  {
