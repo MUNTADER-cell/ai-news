@@ -1,5 +1,105 @@
 [
  {
+  "id": "f7c1dfa7bec7a6aa05f40fb9f6e599e4",
+  "source": "BBC",
+  "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+  "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-18T03:17:44+00:00"
+ },
+ {
+  "id": "9a38f7538f226857cfecdaa26eb1f9c6",
+  "source": "The Verge",
+  "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+  "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+  "date": "2026-12-18T02:01:55+00:00"
+ },
+ {
+  "id": "aa114080021af83de0477b2cba50a02e",
+  "source": "TechCrunch",
+  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+  "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "date": "2026-12-18T01:32:25+00:00"
+ },
+ {
+  "id": "e4e38903430f0763592bbeb5710a3094",
+  "source": "TechCrunch",
+  "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+  "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+  "date": "2026-12-18T01:02:00+00:00"
+ },
+ {
+  "id": "89217499c2446f88b6f400e9256b0f72",
+  "source": "BBC",
+  "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+  "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-18T00:32:48+00:00"
+ },
+ {
+  "id": "0ce5ba104633795d0ac3824f548f1f2c",
+  "source": "TechCrunch",
+  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+  "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+  "date": "2026-12-17T22:16:36+00:00"
+ },
+ {
+  "id": "771c21f4910963f9b801a4ed59d54242",
+  "source": "The Verge",
+  "title": "Congress found a guy they’re madder at than Jensen Huang",
+  "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "date": "2026-12-17T21:56:23+00:00"
+ },
+ {
+  "id": "d88ed2dde01cf7dc90dd4f82c886bc53",
+  "source": "Wired",
+  "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+  "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+  "date": "2026-12-17T21:19:42+00:00"
+ },
+ {
+  "id": "ea513bf8890bcfc83bb6be99e7020809",
+  "source": "TechCrunch",
+  "title": "Mercor acknowledges customers paused projects after security incident",
+  "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "date": "2026-12-17T20:58:38+00:00"
+ },
+ {
+  "id": "f06ee808a040e5774a532027c8eec672",
+  "source": "TechCrunch",
+  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+  "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+  "date": "2026-12-17T20:52:29+00:00"
+ },
+ {
   "id": "18966823ae066f6b377bdb9fa755c9fa",
   "source": "TechCrunch",
   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
