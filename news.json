@@ -1,5 +1,35 @@
 [
  {
+  "id": "e6e7798541f451ee07fa42fc53a7d8d8",
+  "source": "MIT Tech Review",
+  "title": "The shocking methane math of the data center development boom",
+  "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+  "date": "2026-12-18T10:00:00+00:00"
+ },
+ {
+  "id": "beb905291e1dcc20662a533797f2e236",
+  "source": "Guardian",
+  "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+  "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “ racist bias ” in its “flawed” system. The Home Office said 2.5m images from its internal…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+  "date": "2026-12-18T09:00:02+00:00"
+ },
+ {
+  "id": "f21831290235bfbd7c8a4d6b57c38c03",
+  "source": "Guardian",
+  "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+  "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026 looking set to be the worst hacking year on record. After the…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+  "date": "2026-12-18T08:22:11+00:00"
+ },
+ {
   "id": "f7c1dfa7bec7a6aa05f40fb9f6e599e4",
   "source": "BBC",
   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
