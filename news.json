@@ -1,5 +1,105 @@
 [
  {
+  "id": "433dc736f7fea8145785a1d4da670caa",
+  "source": "Wired",
+  "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+  "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+  "date": "2026-12-18T16:00:00+00:00"
+ },
+ {
+  "id": "036af853acab83db6cbdc08bc6db70a7",
+  "source": "TechCrunch",
+  "title": "OpenAI adds live video chat to ChatGPT",
+  "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "date": "2026-12-18T16:00:00+00:00"
+ },
+ {
+  "id": "6b7982fab677820b226635e75c65f89f",
+  "source": "Guardian",
+  "title": "Anthropic paid UK staff £1.2m on average last year",
+  "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+  "date": "2026-12-18T14:57:29+00:00"
+ },
+ {
+  "id": "6c89b75a82ca8bd98f936370722f66d9",
+  "source": "Guardian",
+  "title": "AI pillow talk: goodnight data, goodnight supply chains | Jess Harwood",
+  "summary": "Are we sleepwalking into a catastrophe? See more of Jess Harwood’s cartoons here Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
+  "date": "2026-12-18T14:00:11+00:00"
+ },
+ {
+  "id": "a76f35cf4431a88a4a8e7b52ddf72b1f",
+  "source": "The Verge",
+  "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+  "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+  "date": "2026-12-18T13:00:03+00:00"
+ },
+ {
+  "id": "35e01b90791a901e0066fcdc3144a930",
+  "source": "Guardian",
+  "title": "Doctors fear AI could hurt patients, but they’re still training it",
+  "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has its draw. “I can at least try my best to…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+  "date": "2026-12-18T12:51:48+00:00"
+ },
+ {
+  "id": "86eee2303e84f90fe4e9427bfa1c2a54",
+  "source": "Wired",
+  "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+  "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+  "date": "2026-12-18T12:00:00+00:00"
+ },
+ {
+  "id": "ab18986591a774de7eccbb55432b173e",
+  "source": "NYT",
+  "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+  "summary": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+  "date": "2026-12-18T11:54:01+00:00"
+ },
+ {
+  "id": "bfc8e119ada568d3aa25149b11ecd141",
+  "source": "Wired",
+  "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+  "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+  "date": "2026-12-18T11:00:00+00:00"
+ },
+ {
+  "id": "a605e6a4c660d9385b5eb29e22be6dc2",
+  "source": "Wired",
+  "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+  "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+  "date": "2026-12-18T10:30:00+00:00"
+ },
+ {
   "id": "e6e7798541f451ee07fa42fc53a7d8d8",
   "source": "MIT Tech Review",
   "title": "The shocking methane math of the data center development boom",
@@ -28,6 +128,26 @@
   "summary_ar": "",
   "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
   "date": "2026-12-18T08:22:11+00:00"
+ },
+ {
+  "id": "f001ab0ca8b9d539b81f2ce86de47d32",
+  "source": "OpenAI",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/how-we-built-intelligent-ui",
+  "date": "2026-12-18T08:00:00+00:00"
+ },
+ {
+  "id": "e451cf9264914a20645dfc2f91a8a9c5",
+  "source": "OpenAI",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/introducing-gpt-live-1-2",
+  "date": "2026-12-18T08:00:00+00:00"
  },
  {
   "id": "f7c1dfa7bec7a6aa05f40fb9f6e599e4",
@@ -78,6 +198,16 @@
   "summary_ar": "",
   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-18T00:32:48+00:00"
+ },
+ {
+  "id": "ec98f1bb126a62e894959309298bff08",
+  "source": "OpenAI",
+  "title": "Market beyond your means",
+  "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/market-beyond-your-means",
+  "date": "2026-12-18T00:00:00+00:00"
  },
  {
   "id": "0ce5ba104633795d0ac3824f548f1f2c",
