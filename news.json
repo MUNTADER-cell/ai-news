@@ -1380,6 +1380,16 @@
   "date": "2026-12-15T21:00:00+00:00"
  },
  {
+  "id": "e071b033ddb029b75887663b4f03402d",
+  "source": "BBC",
+  "title": "Tech Life",
+  "summary": "A music streaming platform is banning fully AI-generated content.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_americas?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-15T21:00:00+00:00"
+ },
+ {
   "id": "6f43898ed87754e9bff28f9d5e22adf7",
   "source": "TechCrunch",
   "title": "A new kind of cyberattack is targeting coding agents",
