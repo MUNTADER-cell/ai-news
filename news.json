@@ -1,5 +1,15 @@
 [
  {
+  "id": "f66a0a1a227edc420d79ddbb4ea7b625",
+  "source": "TechCrunch",
+  "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+  "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  "date": "2026-12-18T23:43:27+00:00"
+ },
+ {
   "id": "5ab4ef7b6b1f14ea1b1364cd74f1ecf2",
   "source": "The Verge",
   "title": "ChatGPT’s Skydive voice control is now on Windows",
@@ -307,6 +317,26 @@
   "title_ar": "",
   "summary_ar": "",
   "link": "https://openai.com/index/faster-inference-with-etched",
+  "date": "2026-12-18T00:00:00+00:00"
+ },
+ {
+  "id": "b7d2f28eb24a0ed8174276417c366828",
+  "source": "OpenAI",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "date": "2026-12-18T00:00:00+00:00"
+ },
+ {
+  "id": "6bf880564f5637c818f6af0de5a99d43",
+  "source": "OpenAI",
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/qodo",
   "date": "2026-12-18T00:00:00+00:00"
  },
  {
