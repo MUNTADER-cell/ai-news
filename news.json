@@ -1,5 +1,45 @@
 [
  {
+  "id": "1f49540d581c69088de923e43611dba7",
+  "source": "Guardian",
+  "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+  "summary": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday roast. This sounds like a joke and it is, but only because if I don’t make one I will have a panic…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+  "date": "2026-12-20T22:03:31+00:00"
+ },
+ {
+  "id": "6c602677ac5db2bb8128d4d3e28fb67a",
+  "source": "TechCrunch",
+  "title": "‘Dune’ director says ‘there’s no AI in the film’",
+  "summary": "\"If it replaces human creativity, then there's a problem.\"",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+  "date": "2026-12-20T21:48:42+00:00"
+ },
+ {
+  "id": "938a0448a04e9e2d7117777e08aec365",
+  "source": "TechCrunch",
+  "title": "US Senate passes new chip export controls",
+  "summary": "The House could take up the bill on Monday.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+  "date": "2026-12-20T21:05:06+00:00"
+ },
+ {
+  "id": "adaeaf42616b70d1a0bf1b53f5515d42",
+  "source": "TechCrunch",
+  "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+  "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+  "date": "2026-12-20T17:26:34+00:00"
+ },
+ {
   "id": "1ff1f6219ebb1b8d12b6338a8cbd7125",
   "source": "TechCrunch",
   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
