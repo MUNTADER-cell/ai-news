@@ -1,5 +1,55 @@
 [
  {
+  "id": "1ff1f6219ebb1b8d12b6338a8cbd7125",
+  "source": "TechCrunch",
+  "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+  "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+  "date": "2026-12-20T16:10:00+00:00"
+ },
+ {
+  "id": "8f0a7cbe8cc34a9ae1b6e58c00cf8e8c",
+  "source": "Guardian",
+  "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+  "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but, in the end, nonsense. In cybersecurity, maintainers play an…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+  "date": "2026-12-20T14:00:07+00:00"
+ },
+ {
+  "id": "33deafa9a0943f1c1950b8206babf931",
+  "source": "Guardian",
+  "title": "The people versus the tech bros: reporting on a year of shifting power",
+  "summary": "It has been a whirlwind year to cover the tech industry. But it has also been a reminder that people have more power than they realise Week after week this year, a group of tech billionaires from California have found new reasons to insist that the end of humanity is approaching. It can be hard for people to know whether to believe them, and harder still to pick apart the obscure advances that…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/membership/2026/dec/20/the-people-versus-the-tech-bros-reporting-on-a-year-of-shifting-power",
+  "date": "2026-12-20T13:00:07+00:00"
+ },
+ {
+  "id": "e3c49bf4f5297d4edb1c37b2ec46e6f5",
+  "source": "The Verge",
+  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "date": "2026-12-20T11:59:15+00:00"
+ },
+ {
+  "id": "0b30e2651afa9b687524150ba483cf2c",
+  "source": "Wired",
+  "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+  "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+  "date": "2026-12-20T10:30:00+00:00"
+ },
+ {
   "id": "1b0219cc04487a02b12685953f77b145",
   "source": "Guardian",
   "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
