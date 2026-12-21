@@ -1,5 +1,235 @@
 [
  {
+  "id": "2396fbf52839161ffdf5c8eebd187431",
+  "source": "BBC",
+  "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+  "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-21T20:46:23+00:00"
+ },
+ {
+  "id": "fcf6941f73a82d9135f4ee944cb8a0f8",
+  "source": "TechCrunch",
+  "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+  "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+  "date": "2026-12-21T20:14:47+00:00"
+ },
+ {
+  "id": "6de10fd07aa21241be2b7a493fee694d",
+  "source": "TechCrunch",
+  "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+  "summary": "Pricing will remain the same for both models.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "date": "2026-12-21T19:30:00+00:00"
+ },
+ {
+  "id": "7b0d00980a43323c2561d4ebbb7db326",
+  "source": "MIT Tech Review",
+  "title": "Why biologists sense an AI reckoning ahead",
+  "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+  "date": "2026-12-21T19:26:41+00:00"
+ },
+ {
+  "id": "a20eee0a5843347a63cd4aaa52cb4af4",
+  "source": "The Verge",
+  "title": "Anthropic debuts new models with controversial restrictions on AI research",
+  "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "date": "2026-12-21T19:00:00+00:00"
+ },
+ {
+  "id": "675e42c339aa278bc4341bb3d820692c",
+  "source": "Guardian",
+  "title": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
+  "summary": "The resignation of a leading Google safety researcher exposes a dangerous gulf between the capabilities of machine intelligence and human understanding In Greek mythology, the priestess Cassandra was granted the gift of prophecy, but cursed never to be believed. In AI, safety researchers are increasingly being heard. But their warnings have yet to produce corporate restraint on the scale they…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+  "date": "2026-12-21T18:25:41+00:00"
+ },
+ {
+  "id": "6f44616415beb9794838d39fb563e68d",
+  "source": "TechCrunch",
+  "title": "Another AI employee leaves Google over frontier pacing concerns",
+  "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+  "date": "2026-12-21T18:13:37+00:00"
+ },
+ {
+  "id": "9c5da6acef27b36c16c0ad3d750accb0",
+  "source": "TechCrunch",
+  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+  "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+  "date": "2026-12-21T18:05:35+00:00"
+ },
+ {
+  "id": "31666a4eb45f7ffdbac854092daa89b0",
+  "source": "TechCrunch",
+  "title": "Proton takes on Google Translate with a privacy-focused translation service",
+  "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+  "date": "2026-12-21T17:42:29+00:00"
+ },
+ {
+  "id": "1afeb26de7cd0291eaa0685c977ac783",
+  "source": "TechCrunch",
+  "title": "Earendil releases Pi Roam, an open source agentic operating system",
+  "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "date": "2026-12-21T17:00:00+00:00"
+ },
+ {
+  "id": "536853e275e98932b6a88e120f5a536b",
+  "source": "TechCrunch",
+  "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+  "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+  "date": "2026-12-21T16:42:11+00:00"
+ },
+ {
+  "id": "d5ea58c64ebff4c91deaf842daee85e8",
+  "source": "NYT",
+  "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+  "summary": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+  "date": "2026-12-21T16:37:33+00:00"
+ },
+ {
+  "id": "20480c817c84d5f0611beba6b18ba3a2",
+  "source": "NYT",
+  "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+  "summary": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+  "date": "2026-12-21T16:06:32+00:00"
+ },
+ {
+  "id": "c6eb2fab1df4cc674874f127dea8a050",
+  "source": "The Verge",
+  "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+  "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+  "date": "2026-12-21T15:00:00+00:00"
+ },
+ {
+  "id": "242699c14347e8ec0b2b416482d35416",
+  "source": "TechCrunch",
+  "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+  "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+  "date": "2026-12-21T14:52:36+00:00"
+ },
+ {
+  "id": "e3de0364fd2e3708faa2a0a5d75e1539",
+  "source": "TechCrunch",
+  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+  "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "date": "2026-12-21T14:34:10+00:00"
+ },
+ {
+  "id": "65cae9fae84068ed437def088902d498",
+  "source": "Guardian",
+  "title": "What is Yotpo? The third-party company in every cyber-attack email notice",
+  "summary": "Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the online shopping platform and allow it to store customer data Millions of online shoppers have been caught in a data breach of Yotpo, a software platform many had “never heard of”. Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the third-party platform and…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
+  "date": "2026-12-21T14:00:38+00:00"
+ },
+ {
+  "id": "95d29348536142cdae72dfd032139341",
+  "source": "The Verge",
+  "title": "Instinct is the first AI agent given access to Amazon listings",
+  "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+  "date": "2026-12-21T14:00:00+00:00"
+ },
+ {
+  "id": "6ec55bfb4cfd286e82ab17806c0bc3d9",
+  "source": "OpenAI",
+  "title": "Introducing OpenAI Voyager",
+  "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/voyager",
+  "date": "2026-12-21T14:00:00+00:00"
+ },
+ {
+  "id": "9fc08736326d4545082f7c3b58580260",
+  "source": "MIT Tech Review",
+  "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+  "date": "2026-12-21T13:10:00+00:00"
+ },
+ {
+  "id": "54cb2e7b081cf3521dade08198f732b6",
+  "source": "Guardian",
+  "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+  "summary": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group “wedding”. The strange communal behaviour by a team of AI agents was spotted on…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+  "date": "2026-12-21T12:35:50+00:00"
+ },
+ {
+  "id": "59f3487ec2172abf658172ae8977a74a",
+  "source": "Wired",
+  "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+  "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+  "date": "2026-12-21T12:00:00+00:00"
+ },
+ {
+  "id": "2e8535dcb9463df5970399ea418ba531",
+  "source": "The Verge",
+  "title": "When we look at AI all we see is ourselves",
+  "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+  "date": "2026-12-21T12:00:00+00:00"
+ },
+ {
   "id": "09f5498a26efdd975f7645a3dbc80494",
   "source": "BBC",
   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
@@ -58,6 +288,26 @@
   "summary_ar": "",
   "link": "https://www.theguardian.com/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash",
   "date": "2026-12-21T07:00:28+00:00"
+ },
+ {
+  "id": "da1f23461aa4016a17079e21cd5e20ae",
+  "source": "OpenAI",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/gpt-ada-physics",
+  "date": "2026-12-21T06:00:00+00:00"
+ },
+ {
+  "id": "0b22b90d4ddf7cea5329bea82749f222",
+  "source": "OpenAI",
+  "title": "The next generation of game development",
+  "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/next-generation-game-development",
+  "date": "2026-12-21T05:44:00+00:00"
  },
  {
   "id": "67b217a77e66c4a4db500ae00a4bad1b",
