@@ -1,5 +1,35 @@
 [
  {
+  "id": "67b217a77e66c4a4db500ae00a4bad1b",
+  "source": "The Verge",
+  "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+  "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "date": "2026-12-21T02:03:04+00:00"
+ },
+ {
+  "id": "7e12dc6a3163db92441ceef781734acb",
+  "source": "TechCrunch",
+  "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+  "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+  "date": "2026-12-21T01:00:00+00:00"
+ },
+ {
+  "id": "c3f8b84120d060d04c836dd33f4e0430",
+  "source": "Guardian",
+  "title": "US Senate passes export-control bill amid Nvidia concerns",
+  "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+  "date": "2026-12-21T00:19:42+00:00"
+ },
+ {
   "id": "1f49540d581c69088de923e43611dba7",
   "source": "Guardian",
   "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
