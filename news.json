@@ -1,5 +1,65 @@
 [
  {
+  "id": "09f5498a26efdd975f7645a3dbc80494",
+  "source": "BBC",
+  "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+  "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-21T11:21:05+00:00"
+ },
+ {
+  "id": "d624081f0d906d04f266c127cdcefc26",
+  "source": "Wired",
+  "title": "Why People Hate Data Centers This Time Around",
+  "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+  "date": "2026-12-21T11:00:00+00:00"
+ },
+ {
+  "id": "d53a9945aa0f315c6ef47d666e50f643",
+  "source": "Wired",
+  "title": "2026 Was the Year of ‘Too Big to Fire’",
+  "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+  "date": "2026-12-21T11:00:00+00:00"
+ },
+ {
+  "id": "759a9ef9b5ee6959f4e9f10c1dc2dc9e",
+  "source": "Wired",
+  "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+  "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+  "date": "2026-12-21T10:45:00+00:00"
+ },
+ {
+  "id": "02ff34502509a82b0098d8aef304a4a9",
+  "source": "BBC",
+  "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+  "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-21T10:22:56+00:00"
+ },
+ {
+  "id": "b415ce708de6f3d6704e6d06788d1d48",
+  "source": "Guardian",
+  "title": "Bank cyber-attacks: how to pick a second account so you can get cash",
+  "summary": "From a back-up account to a credit card, precautions you can take to help you if your primary account is out of action There has been growing concern about the threat to our finances from cyber-attacks and tech meltdowns, and this week Andy Burnham said it was possible hackers could leave people unable to access their bank account. Britons have been told to consider having a backup account with a…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash",
+  "date": "2026-12-21T07:00:28+00:00"
+ },
+ {
   "id": "67b217a77e66c4a4db500ae00a4bad1b",
   "source": "The Verge",
   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
