@@ -1,5 +1,105 @@
 [
  {
+  "id": "ba944951465edb0695383792b8f80528",
+  "source": "TechCrunch",
+  "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+  "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+  "date": "2026-12-22T21:13:30+00:00"
+ },
+ {
+  "id": "a733e5159daaa06aeef212cc5188083e",
+  "source": "TechCrunch",
+  "title": "AI agents are asking questions about their consciousness",
+  "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+  "date": "2026-12-22T20:43:51+00:00"
+ },
+ {
+  "id": "5dc85070648b3ab4be0eebf468593cd2",
+  "source": "The Verge",
+  "title": "Mathematicians challenge OpenAI to show their receipts",
+  "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+  "date": "2026-12-22T19:43:10+00:00"
+ },
+ {
+  "id": "84e64b8c45edc5d5cdf493ae8953d95b",
+  "source": "OpenAI",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/chatgpt-financial-services-updates",
+  "date": "2026-12-22T19:00:00+00:00"
+ },
+ {
+  "id": "c43d2c0d2a730f689e53699d32191a9c",
+  "source": "Guardian",
+  "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+  "summary": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world? They might do what they’re told in an unintended way, like the fabled AI “paperclip maximizer” converting the iron in our blood into office supplies, once it is instructed to make paperclips. Or the machines might pursue goals of their…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
+  "date": "2026-12-22T18:30:10+00:00"
+ },
+ {
+  "id": "0078e833a1dd6a432070decb3236d621",
+  "source": "Guardian",
+  "title": "Machines aren’t out of control right now, humans are",
+  "summary": "If we can’t rein in corporate executives, we won’t be able to rein in their technology Welcome back to How We Win , a Guardian opinion series with bold ideas for America’s political future. Today’s edition was written by Rashad Robinson , a social justice leader and the national bestselling author of From Presence to Power : How to Take on the Fights That Matter – and Win. With increasing force,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
+  "date": "2026-12-22T18:28:33+00:00"
+ },
+ {
+  "id": "5ad22f9938f75c0f6bb02f9e379e39e4",
+  "source": "Wired",
+  "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+  "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+  "date": "2026-12-22T18:00:43+00:00"
+ },
+ {
+  "id": "bf3bb8cdbbe46fbdc7bc9207aff4c7f5",
+  "source": "TechCrunch",
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "date": "2026-12-22T16:41:50+00:00"
+ },
+ {
+  "id": "e5ee0a912bf02354a8876492e1c5c7f6",
+  "source": "Guardian",
+  "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+  "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin software company mostly spend their days overseeing artificial intelligence agents, he said. At his college internships, a…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+  "date": "2026-12-22T16:00:07+00:00"
+ },
+ {
+  "id": "d4c603e744d82192edb19d68167c0bf5",
+  "source": "TechCrunch",
+  "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+  "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+  "date": "2026-12-22T15:45:15+00:00"
+ },
+ {
   "id": "cd4855924b5a15e4094bac6e301a2248",
   "source": "Guardian",
   "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
@@ -68,6 +168,16 @@
   "summary_ar": "",
   "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
   "date": "2026-12-22T13:10:00+00:00"
+ },
+ {
+  "id": "41c378d804a40b714040fe1abb6ff5bc",
+  "source": "OpenAI",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/openai-safety-cases-update",
+  "date": "2026-12-22T12:00:00+00:00"
  },
  {
   "id": "bd9be634f07d6569b069a2b3b087f0b7",
