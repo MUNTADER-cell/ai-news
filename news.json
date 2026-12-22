@@ -1,5 +1,75 @@
 [
  {
+  "id": "aa64fea6d04e7990bc52115286072b8c",
+  "source": "Guardian",
+  "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+  "summary": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China’s access to sensitive American technology. It is unclear if President Donald Trump will sign the bill into law, given…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+  "date": "2026-12-22T03:55:45+00:00"
+ },
+ {
+  "id": "96190fcc4791353ea4e9e42dad63d445",
+  "source": "Guardian",
+  "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+  "summary": "US-based AI companies could extract hundreds of millions of pounds in fees from UK businesses without paying tax The widespread use of artificial intelligence could “blow a £110bn hole” in Britain’s public finances by 2036-37, according to a study that illustrates the potential impact of the technology on tax revenues. In a warning to ministers, the Institute for Public Policy Research (IPPR)…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+  "date": "2026-12-22T00:01:48+00:00"
+ },
+ {
+  "id": "8f912b41de91102019aa447499196ee0",
+  "source": "The Verge",
+  "title": "Nvidia scandal propels Congress to crack down on chip exports",
+  "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "date": "2026-12-21T23:05:26+00:00"
+ },
+ {
+  "id": "a261c93eff7864eff1fe76abc364e69a",
+  "source": "Guardian",
+  "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+  "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+  "date": "2026-12-21T21:56:24+00:00"
+ },
+ {
+  "id": "5224544e093a458a5127f2caffa4b906",
+  "source": "TechCrunch",
+  "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+  "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+  "date": "2026-12-21T21:55:48+00:00"
+ },
+ {
+  "id": "4b86ebd7832bd883b58fcc9d1439fb5f",
+  "source": "Wired",
+  "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+  "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+  "date": "2026-12-21T21:52:38+00:00"
+ },
+ {
+  "id": "f6c8b31ce80ce13a4fcce2ae436c3a0b",
+  "source": "TechCrunch",
+  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "date": "2026-12-21T21:35:40+00:00"
+ },
+ {
   "id": "2396fbf52839161ffdf5c8eebd187431",
   "source": "BBC",
   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
@@ -128,6 +198,16 @@
   "summary_ar": "",
   "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
   "date": "2026-12-21T16:06:32+00:00"
+ },
+ {
+  "id": "0309ae106787a50eeabf55a974e82e5b",
+  "source": "Google AI",
+  "title": "70 of our most helpful tips and prompts of 2026",
+  "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "date": "2026-12-21T16:00:00+00:00"
  },
  {
   "id": "c6eb2fab1df4cc674874f127dea8a050",
@@ -338,6 +418,26 @@
   "summary_ar": "",
   "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
   "date": "2026-12-21T00:19:42+00:00"
+ },
+ {
+  "id": "868e80f65a3f59f7e7bbea4d0769c9c4",
+  "source": "OpenAI",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "date": "2026-12-21T00:00:00+00:00"
+ },
+ {
+  "id": "95749477a11e67d7218b1dd08c23d2cf",
+  "source": "OpenAI",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "date": "2026-12-21T00:00:00+00:00"
  },
  {
   "id": "1f49540d581c69088de923e43611dba7",
