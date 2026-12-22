@@ -1,5 +1,155 @@
 [
  {
+  "id": "cd4855924b5a15e4094bac6e301a2248",
+  "source": "Guardian",
+  "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
+  "summary": "Memo acknowledges broad risks posed by AI yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides, the AP reports Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+  "date": "2026-12-22T15:31:33+00:00"
+ },
+ {
+  "id": "924f50242fb98a97fc28e7508669b414",
+  "source": "TechCrunch",
+  "title": "Are we in the middle of the next crypto war?",
+  "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+  "date": "2026-12-22T15:00:00+00:00"
+ },
+ {
+  "id": "0f9f5d18bb45c2e4520218cf89926df9",
+  "source": "Guardian",
+  "title": "AI changed work in 2026 – just not how most predicted",
+  "summary": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week, I’m taking over the newsletter to look back at what 2026 meant for AI’s impact on work – the benefits, the consequences and the uncertainty that remains. Keep an…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+  "date": "2026-12-22T14:33:22+00:00"
+ },
+ {
+  "id": "422480061043602bd680e905a812b172",
+  "source": "Guardian",
+  "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+  "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five siblings living in Rabieh near Beirut, Lebanon, Mathias’s family and friends say they were floored by the actions of the teenager they knew as academic, creative…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+  "date": "2026-12-22T14:00:07+00:00"
+ },
+ {
+  "id": "29473197fd32b5eae9234388e64202dd",
+  "source": "TechCrunch",
+  "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+  "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+  "date": "2026-12-22T13:33:18+00:00"
+ },
+ {
+  "id": "3218bf9a8cc5835272f3139649fcf870",
+  "source": "The Verge",
+  "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+  "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "date": "2026-12-22T13:27:18+00:00"
+ },
+ {
+  "id": "af24c0332846adb2ec7b46a6c17abfed",
+  "source": "MIT Tech Review",
+  "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+  "date": "2026-12-22T13:10:00+00:00"
+ },
+ {
+  "id": "bd9be634f07d6569b069a2b3b087f0b7",
+  "source": "Guardian",
+  "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+  "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row. Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+  "date": "2026-12-22T11:00:03+00:00"
+ },
+ {
+  "id": "feafaac5962c9c82c72ce84aef7812a2",
+  "source": "Guardian",
+  "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+  "summary": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases, and other public sources, their AI models…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+  "date": "2026-12-22T11:00:02+00:00"
+ },
+ {
+  "id": "bf1599867c19e3ae240ccca7af647568",
+  "source": "Guardian",
+  "title": "How I’m gently resisting AI this holiday season | Margaret Sullivan",
+  "summary": "I’m no Luddite. But as the technology encroaches further on our lives, I’m turning to handwritten cards and family recipes In handwritten notes, made-from-scratch recipes and snail-mail packages, I’m finding a way to gently but firmly push back against a culture that has become – at least for my taste – all too impersonal and all too obsessed with artificial intelligence. In fact, all too…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
+  "date": "2026-12-22T11:00:01+00:00"
+ },
+ {
+  "id": "40a41c0885aab75af952461e45151dc4",
+  "source": "Wired",
+  "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+  "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+  "date": "2026-12-22T11:00:00+00:00"
+ },
+ {
+  "id": "05c0827b66cdb4fe8c054ad03d6ef7e3",
+  "source": "The Verge",
+  "title": "Meta Muses can now talk to each other",
+  "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+  "date": "2026-12-22T10:41:22+00:00"
+ },
+ {
+  "id": "bee654405a56064a751e29401fba7c8c",
+  "source": "MIT Tech Review",
+  "title": "AI in science: 5 existential questions, answered",
+  "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+  "date": "2026-12-22T10:00:00+00:00"
+ },
+ {
+  "id": "0158a24e1ac0ae9462aeff28c5b4f856",
+  "source": "Guardian",
+  "title": "our data has been leaked.’ Again? It may as well be plastered on the side of buses at this point | Imogen West-Knights",
+  "summary": "The countless stories about the cybersecurity crisis have finally got to me – and, like everyone else, I’ve realised I’m strapped in for a ride I didn’t want to get on I got an email this week from a Swedish ebook company that I bought an item from eight years ago about a personuppgiftsincident , telling me my data had been leaked. It went straight into the bin. I get so many of these emails now.…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/22/data-leaked-cybersecurity-technology",
+  "date": "2026-12-22T07:00:59+00:00"
+ },
+ {
+  "id": "28c7f23978d12a625268b30a41ab1ef1",
+  "source": "Guardian",
+  "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+  "summary": "Frank Herbert sounded the alarm over the perils of synthetic super-intelligence. We are now fighting for the ability to think for ourselves Frank Herbert’s Dune, with its giant sandworms, space wars and psychotropic drugs, might have been brought into the mainstream via Denis Villeneuve’s remarkable film trilogy, but perhaps its most important idea has been overlooked in the process. The Orange…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+  "date": "2026-12-22T07:00:57+00:00"
+ },
+ {
   "id": "aa64fea6d04e7990bc52115286072b8c",
   "source": "Guardian",
   "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
@@ -18,6 +168,16 @@
   "summary_ar": "",
   "link": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
   "date": "2026-12-22T00:01:48+00:00"
+ },
+ {
+  "id": "b1d8e2fc810ad21f0e559006693c9a7c",
+  "source": "OpenAI",
+  "title": "Opening an OpenAI Office in Canada",
+  "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "date": "2026-12-22T00:00:00+00:00"
  },
  {
   "id": "8f912b41de91102019aa447499196ee0",
