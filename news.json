@@ -1,5 +1,165 @@
 [
  {
+  "id": "0934072a876ac29b0870902925aaabc6",
+  "source": "The Verge",
+  "title": "Claude is refusing to do a ton of math now",
+  "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+  "date": "2026-12-23T15:13:22+00:00"
+ },
+ {
+  "id": "efed8bdf060a6fee581cca2f5baf1863",
+  "source": "Guardian",
+  "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+  "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy. The admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+  "date": "2026-12-23T14:38:20+00:00"
+ },
+ {
+  "id": "11a56e4fa4e48a654ed3413274869cd8",
+  "source": "The Verge",
+  "title": "Friend’s AI pendant is now $999 per month",
+  "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+  "date": "2026-12-23T14:03:21+00:00"
+ },
+ {
+  "id": "1d44d2bbf8c27e9598b912524a72d80e",
+  "source": "MIT Tech Review",
+  "title": "The Download: Science’s existential AI crisis and the right to know",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+  "date": "2026-12-23T13:10:00+00:00"
+ },
+ {
+  "id": "ec1d08f4c72e0db311be36884e116b1f",
+  "source": "Guardian",
+  "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+  "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live – latest updates The pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by hackers. Fidelity said the names, email addresses, dates of birth and postcodes had been obtained…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+  "date": "2026-12-23T12:48:31+00:00"
+ },
+ {
+  "id": "53b0ec34f62ca3b049823406b344f55a",
+  "source": "BBC",
+  "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+  "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-23T12:36:17+00:00"
+ },
+ {
+  "id": "e27b5ad02846536a6d564a9aa912d31f",
+  "source": "The Verge",
+  "title": "Meta is glasslighting me on smart glasses privacy",
+  "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+  "date": "2026-12-23T12:30:00+00:00"
+ },
+ {
+  "id": "80842a345d8b2e7debe8ce594267ef8d",
+  "source": "The Verge",
+  "title": "No human in the loop",
+  "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+  "date": "2026-12-23T12:00:00+00:00"
+ },
+ {
+  "id": "74598437c9933e337c4f1520ac677b04",
+  "source": "The Verge",
+  "title": "This $99 phone has a vibe-codable OS",
+  "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+  "date": "2026-12-23T10:39:56+00:00"
+ },
+ {
+  "id": "08c83fbb60535b482758e756cead5839",
+  "source": "Wired",
+  "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+  "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+  "date": "2026-12-23T10:30:00+00:00"
+ },
+ {
+  "id": "9f2a82586b40124286500cb5675cc0ab",
+  "source": "Guardian",
+  "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+  "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+  "date": "2026-12-23T10:23:24+00:00"
+ },
+ {
+  "id": "a8bdad9bf8d53f28c5be8a1386a7ac3a",
+  "source": "NYT",
+  "title": "Are We Starting to Talk Like Chatbots?",
+  "summary": "We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+  "date": "2026-12-23T10:02:16+00:00"
+ },
+ {
+  "id": "6291771c0cf889def08015daab618ccd",
+  "source": "NYT",
+  "title": "Season’s Greetings! With an Assist From A.I.",
+  "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
+  "date": "2026-12-23T10:01:55+00:00"
+ },
+ {
+  "id": "b4253a6192b9d71b7c24707085121feb",
+  "source": "Guardian",
+  "title": "Christmas turkeys: the 11 worst films released in 2026",
+  "summary": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026 Summed up in a sentence Vanity-project documentary about the Slovenian former model and current first lady. Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
+  "date": "2026-12-23T07:00:25+00:00"
+ },
+ {
+  "id": "27cde86073d5939852a96760583367bd",
+  "source": "Wired",
+  "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+  "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+  "date": "2026-12-23T07:00:00+00:00"
+ },
+ {
+  "id": "1c67a80e5592de8f257fe60132b23358",
+  "source": "Guardian",
+  "title": "2026 in review – did it suck massively? Yes. Were there good bits? Yes! | First Dog on the Moon",
+  "summary": "The year is done! Thank goodness! So what were the most guano-adjacent bits? Sign up here to get an email whenever First Dog cartoons are published Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
+  "date": "2026-12-23T05:44:35+00:00"
+ },
+ {
   "id": "8ced64985cd4f533983c2b881c652a9c",
   "source": "Guardian",
   "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
