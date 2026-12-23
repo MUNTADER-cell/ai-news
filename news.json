@@ -1,5 +1,55 @@
 [
  {
+  "id": "9b376b9b4ba85a320d71fcf43853a8a6",
+  "source": "NYT",
+  "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
+  "summary": "Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
+  "date": "2026-12-23T20:11:55+00:00"
+ },
+ {
+  "id": "e50e1488e889f82b4ebc7b1c8fe6e047",
+  "source": "TechCrunch",
+  "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "date": "2026-12-23T18:51:10+00:00"
+ },
+ {
+  "id": "947aa4f8ff34baf8cb466668600fd2d2",
+  "source": "Guardian",
+  "title": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
+  "summary": "Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
+  "date": "2026-12-23T17:56:11+00:00"
+ },
+ {
+  "id": "e3406e4f99daf1922afe8b7d8a4d4992",
+  "source": "TechCrunch",
+  "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+  "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "date": "2026-12-23T16:43:29+00:00"
+ },
+ {
+  "id": "99ae54d610cdf43ad10c2114b1ee8274",
+  "source": "The Verge",
+  "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+  "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+  "date": "2026-12-23T16:07:21+00:00"
+ },
+ {
   "id": "0934072a876ac29b0870902925aaabc6",
   "source": "The Verge",
   "title": "Claude is refusing to do a ton of math now",
@@ -168,6 +218,16 @@
   "summary_ar": "",
   "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
   "date": "2026-12-23T00:48:56+00:00"
+ },
+ {
+  "id": "b8db9f7af6da9bd5cddd509f7a0cf7fa",
+  "source": "OpenAI",
+  "title": "Animating worlds",
+  "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/animating-worlds",
+  "date": "2026-12-23T00:00:00+00:00"
  },
  {
   "id": "06f560d75ba367a88ed6076390ad10e8",
