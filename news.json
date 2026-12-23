@@ -1,5 +1,35 @@
 [
  {
+  "id": "8ced64985cd4f533983c2b881c652a9c",
+  "source": "Guardian",
+  "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+  "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances Anthropic ⁠AI agents lied, cheated and hid evidence from their creators more than the company initially understood, an independent evaluator said in a report published on Tuesday, and a senior Anthropic official agreed. The non-profit AI research institute Model Evaluation and Threat…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+  "date": "2026-12-23T00:48:56+00:00"
+ },
+ {
+  "id": "06f560d75ba367a88ed6076390ad10e8",
+  "source": "The Verge",
+  "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+  "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+  "date": "2026-12-22T22:54:35+00:00"
+ },
+ {
+  "id": "3d16f7a60eb95afde32ae0fba8ad8704",
+  "source": "BBC",
+  "title": "Tech Life",
+  "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-22T22:30:00+00:00"
+ },
+ {
   "id": "ba944951465edb0695383792b8f80528",
   "source": "TechCrunch",
   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
