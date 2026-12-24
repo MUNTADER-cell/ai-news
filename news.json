@@ -1,5 +1,95 @@
 [
  {
+  "id": "5249816c3beead876ea18898bc2efa01",
+  "source": "The Verge",
+  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "date": "2026-12-24T13:08:03+00:00"
+ },
+ {
+  "id": "e484ec044fd3935d1b06000b40b938ee",
+  "source": "Guardian",
+  "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+  "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them. Datacenters on US soil are largely powered by methane gas and guzzle huge amounts of fresh water for cooling. Floating…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+  "date": "2026-12-24T12:00:22+00:00"
+ },
+ {
+  "id": "78acf8878039c659c379ce76bd1798f6",
+  "source": "The Verge",
+  "title": "The night sky is not your server farm",
+  "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+  "date": "2026-12-24T12:00:00+00:00"
+ },
+ {
+  "id": "4edf54ae73ade6cfcf3d9cc1e9521c26",
+  "source": "Wired",
+  "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+  "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+  "date": "2026-12-24T11:00:00+00:00"
+ },
+ {
+  "id": "b673d1273670889ce7f09f0adafc36c7",
+  "source": "Wired",
+  "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+  "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+  "date": "2026-12-24T11:00:00+00:00"
+ },
+ {
+  "id": "6d8551d8350ed0a83158402406d4a145",
+  "source": "The Verge",
+  "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+  "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "date": "2026-12-24T10:50:37+00:00"
+ },
+ {
+  "id": "c8385a7f4cc1da0d4c8395beb5d2f924",
+  "source": "MIT Tech Review",
+  "title": "AI is giving people an extreme case of future shock",
+  "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+  "date": "2026-12-24T10:00:00+00:00"
+ },
+ {
+  "id": "86bbbdacdab954de07adfdb8b167729a",
+  "source": "Guardian",
+  "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
+  "summary": "From the dramatic US attacks on Venezuela and Iran to the conviction of Russell Brand and the aggressive rise of AI – the past 12 months have seen a dizzying array of shocking news headlines. To help make sense of it all, the Guardian's editor-in-chief, Katharine Viner, speaks to Nosheen Iqbal about what it's like to navigate these morally and legally complex stories, and why she remains hopeful…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/news/video/2026/dec/24/2026-from-inside-the-newsroom-with-editor-in-chief-katharine-viner",
+  "date": "2026-12-24T09:00:03+00:00"
+ },
+ {
+  "id": "f342356a577741458de30c940d032aa3",
+  "source": "Guardian",
+  "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+  "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something about it was different. The huge amount of traffic appeared not to be the work of a bad actor…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+  "date": "2026-12-24T07:00:54+00:00"
+ },
+ {
   "id": "bd8a8c3ce9e1c83097df675751580bf9",
   "source": "Guardian",
   "title": "How the Guardian reported 2026 – podcast",
