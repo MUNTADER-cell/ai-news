@@ -1,5 +1,75 @@
 [
  {
+  "id": "2a67ad0a9cda59d13806e37def4b23aa",
+  "source": "NYT",
+  "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+  "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+  "date": "2026-12-24T19:09:46+00:00"
+ },
+ {
+  "id": "53d53fcf4a7133c8544f570b6924cbf4",
+  "source": "Guardian",
+  "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+  "summary": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the responses. Tests on more than a dozen AI models from OpenAI,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+  "date": "2026-12-24T19:00:31+00:00"
+ },
+ {
+  "id": "3381c3a9ea25295ea10f489eec4e7a6b",
+  "source": "Guardian",
+  "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+  "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+  "date": "2026-12-24T18:55:21+00:00"
+ },
+ {
+  "id": "f5ea195eb5c272d76c890324cd0c445d",
+  "source": "The Verge",
+  "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+  "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "date": "2026-12-24T18:00:00+00:00"
+ },
+ {
+  "id": "87deebd4ffefccef5184d065c46f292f",
+  "source": "Guardian",
+  "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+  "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest ways to use them. Dr Sarah Hughes, the chief executive of the mental health charity Mind, said…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+  "date": "2026-12-24T17:00:28+00:00"
+ },
+ {
+  "id": "92405b384c617493056e6396ed8a973e",
+  "source": "TechCrunch",
+  "title": "Why tech made us feel insane this year",
+  "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+  "date": "2026-12-24T16:01:28+00:00"
+ },
+ {
+  "id": "92a407871bad7b00667524b94136294c",
+  "source": "TechCrunch",
+  "title": "Popular to-do app Things now works with ChatGPT and Claude",
+  "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "date": "2026-12-24T15:00:00+00:00"
+ },
+ {
   "id": "5249816c3beead876ea18898bc2efa01",
   "source": "The Verge",
   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
