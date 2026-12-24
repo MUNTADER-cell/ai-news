@@ -1,5 +1,45 @@
 [
  {
+  "id": "bd8a8c3ce9e1c83097df675751580bf9",
+  "source": "Guardian",
+  "title": "How the Guardian reported 2026 – podcast",
+  "summary": "Editor-in-chief Katharine Viner looks back on the year, from AI to Trump to Burnham, and how the Guardian covered it “I absolutely feel more hopeful at the end of the year than I did at the beginning,” says Katharine Viner . “There are some green shoots all over the place that can show us a new path.” The Guardian’s editor-in-chief talks to Nosheen Iqbal about a year of tumultuous news and…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast",
+  "date": "2026-12-24T03:00:49+00:00"
+ },
+ {
+  "id": "35e655841bd4f09f44eab50d6270fb02",
+  "source": "Guardian",
+  "title": "What is Yotpo and what was accessed? - video",
+  "summary": "Millions of online shoppers have been caught up in a data breach involving Yotpo, a software platform many had 'never heard of'. Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the third-party platform and allow it to store customer data. Matilda Boseley explains, based on original reporting by Luca Ittimani and Stephanie Convery Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/global/video/2026/dec/24/what-is-yotpo-and-what-was-accessed-video",
+  "date": "2026-12-23T23:40:59+00:00"
+ },
+ {
+  "id": "8f7cd7b97bfce6e3e7ce36108cf5de03",
+  "source": "Guardian",
+  "title": "This year I’m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia Trioli",
+  "summary": "The Stepford wife deep within me, the one who controls sorrow by controlling everything, will be administered whatever she needs to sit down and exhale, and I am so looking forward to it My stepchildren call it the Christmas I turned into a Stepford wife. It was the year that circumstance had brought three large family Christmas events to our house, and despite – or maybe because of – my insane…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/24/christmas-events-letting-go-control-virginia-trioli-comment",
+  "date": "2026-12-23T23:34:05+00:00"
+ },
+ {
+  "id": "624ad9a827dbfa1bcd95ca8978d61b54",
+  "source": "TechCrunch",
+  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+  "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "date": "2026-12-23T22:19:38+00:00"
+ },
+ {
   "id": "9b376b9b4ba85a320d71fcf43853a8a6",
   "source": "NYT",
   "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
@@ -18,6 +58,16 @@
   "summary_ar": "",
   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
   "date": "2026-12-23T18:51:10+00:00"
+ },
+ {
+  "id": "800bb5dd8a5e01ae4770d4ea24333273",
+  "source": "TechCrunch",
+  "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+  "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+  "date": "2026-12-23T18:12:10+00:00"
  },
  {
   "id": "947aa4f8ff34baf8cb466668600fd2d2",
@@ -227,6 +277,16 @@
   "title_ar": "",
   "summary_ar": "",
   "link": "https://openai.com/index/animating-worlds",
+  "date": "2026-12-23T00:00:00+00:00"
+ },
+ {
+  "id": "77d701e99377f9e045635b63a408fb49",
+  "source": "OpenAI",
+  "title": "A Sonnet for Another Machine",
+  "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
   "date": "2026-12-23T00:00:00+00:00"
  },
  {
