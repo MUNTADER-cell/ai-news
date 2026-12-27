@@ -1,5 +1,45 @@
 [
  {
+  "id": "9cf3196e7a8fac3b18118b750cf3448d",
+  "source": "TechCrunch",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "date": "2026-12-27T19:32:22+00:00"
+ },
+ {
+  "id": "f25f5346bd8317d2f43d07ae09bf2c6e",
+  "source": "TechCrunch",
+  "title": "Asia-Pacific ends 2026 on high cyber alert",
+  "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+  "date": "2026-12-27T17:00:00+00:00"
+ },
+ {
+  "id": "3221000f7acb4be2f2ded58c7015d9c7",
+  "source": "Guardian",
+  "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+  "summary": "Patrick Cosgrove , Stuart Harrington and Raj Parkash respond to articles on the growing risks of AI and cyber-attacks Your report ( Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown, 18 December ) focuses on the AI laboratories. But if such a disaster comes, it will most likely happen in our water, power and transport systems, many of which are needlessly…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+  "date": "2026-12-27T16:03:10+00:00"
+ },
+ {
+  "id": "da1eac75e79e9c955eadba8724e1b4cf",
+  "source": "Guardian",
+  "title": "AI-generated words and images require human oversight | Letters",
+  "summary": "Don’t be fooled by posters that favour slick style over meaningful substance, warns Rebecca Rothwell Linguists and editors will recognise a parallel between AI-generated takeaway posters ( Signs of the times: how AI tools are taking takeaway posters into the uncanny valley, 17 December ) and what is happening to written language. An AI-generated poster may appear better than something produced by…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
+  "date": "2026-12-27T16:02:01+00:00"
+ },
+ {
   "id": "dbb776d300ae722aaf878a702329fb09",
   "source": "Guardian",
   "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
