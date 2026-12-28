@@ -1,5 +1,55 @@
 [
  {
+  "id": "e5500688571fbb0ca930bb19d2a1f883",
+  "source": "Guardian",
+  "title": "Black Box: The Chatbots | Spirals | Ep 1 – podcast",
+  "summary": "Around the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’ or is leading them to a higher spiritual realm. The Guardian journalist Michael Safi begins investigating a phenomenon labelled ‘AI psychosis’, travelling to the US to meet two people who have been on…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast",
+  "date": "2026-12-28T03:00:08+00:00"
+ },
+ {
+  "id": "b56df45867072d7d50ad93b285cb91cb",
+  "source": "Guardian",
+  "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+  "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not veto it, allowing the measure to become law. “I am not going to sign the Export Controls Modernization Act of 2026 because it is not…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+  "date": "2026-12-28T00:39:46+00:00"
+ },
+ {
+  "id": "42b66c2849ae47b134f8504d503b3125",
+  "source": "BBC",
+  "title": "Indian courts have more than 50 million pending cases - can AI help?",
+  "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-28T00:20:31+00:00"
+ },
+ {
+  "id": "bae2be76ea6cf1053b6f58426f143fc3",
+  "source": "Guardian",
+  "title": "The best of: First Dog on the Moon cartoons 2026 | First Dog on the Moon",
+  "summary": "Manners! Pervert glasses! Technodystopia! Revisit five of the best strips by the Guardian Australia cartoonist Sign up here to get an email whenever First Dog cartoons are published Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/gallery/2026/dec/28/the-best-of-first-dog-on-the-moon-cartoons-2026",
+  "date": "2026-12-27T23:01:03+00:00"
+ },
+ {
+  "id": "f1be339b14042ed98e841c89b105b526",
+  "source": "TechCrunch",
+  "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "date": "2026-12-27T22:15:00+00:00"
+ },
+ {
   "id": "9cf3196e7a8fac3b18118b750cf3448d",
   "source": "TechCrunch",
   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
