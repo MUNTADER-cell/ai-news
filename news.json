@@ -1,5 +1,75 @@
 [
  {
+  "id": "3e7fe3994f51b64b912761d9e956c8be",
+  "source": "The Verge",
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "date": "2026-12-29T11:11:29+00:00"
+ },
+ {
+  "id": "bd06b7ca2d21f99acf400131898ec34c",
+  "source": "Guardian",
+  "title": "‘Probability’ was everywhere in 2026. How do you turn it off? – Stateside with Kai and Carter",
+  "summary": "In 2026, ‘probability’ was everywhere. We didn’t need to watch the Golden Globes to see the winners, because we could just tune into a prediction market’s real-time betting. We could skip World Cup games and instead follow a 'match momentum' graph to see which team had the edge. Even coverage of the US midterms started to sound more like Moneyball than like traditional politics. But Guardian…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/video/2026/dec/29/probability-algorithms-prediction-markets-stateside-podcast",
+  "date": "2026-12-29T11:00:50+00:00"
+ },
+ {
+  "id": "61248a9d0bf3e7ea017d44e30bc67e72",
+  "source": "Wired",
+  "title": "Get Ready for AI in Your Brain",
+  "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+  "date": "2026-12-29T11:00:00+00:00"
+ },
+ {
+  "id": "747c15a3f73ce100a67ac018df70023e",
+  "source": "Guardian",
+  "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+  "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed , the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+  "date": "2026-12-29T10:09:46+00:00"
+ },
+ {
+  "id": "56f022d74e172a943efe4c87cb47efa0",
+  "source": "Wired",
+  "title": "The Worst Hacks of 2026",
+  "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+  "date": "2026-12-29T10:00:00+00:00"
+ },
+ {
+  "id": "a7914a6ef4e9b950b5e13da441da7687",
+  "source": "MIT Tech Review",
+  "title": "Four predictions for cybersecurity in 2027",
+  "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+  "date": "2026-12-29T10:00:00+00:00"
+ },
+ {
+  "id": "c0cd35bff07ec6c0d5639957afc0b49c",
+  "source": "Guardian",
+  "title": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
+  "summary": "Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year he got a prompt on his phone that his wife, Rachel, believes changed their lives for ever. It was from Google, inviting him to try the company’s AI chatbot, Gemini. Today in Focus episodes will resume on Monday 4 January Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast",
+  "date": "2026-12-29T03:00:37+00:00"
+ },
+ {
   "id": "299ab4d00e3592296f1b6b90628bdf83",
   "source": "TechCrunch",
   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
