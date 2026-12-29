@@ -1,5 +1,155 @@
 [
  {
+  "id": "13656dae76b8c753dca072f6df721a8f",
+  "source": "NYT",
+  "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+  "summary": "It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+  "date": "2026-12-29T19:17:00+00:00"
+ },
+ {
+  "id": "f2d7114f5e21609846f04f6828a38b4a",
+  "source": "Guardian",
+  "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+  "summary": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elon Musk , Mark Zuckerberg and Sam Altman , will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence . The incoming House energy and commerce committee chair,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+  "date": "2026-12-29T18:11:47+00:00"
+ },
+ {
+  "id": "e64cc2da63d986197dbbb42d7f211893",
+  "source": "Guardian",
+  "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+  "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a hacker broke into ⁠a testing environment hosting its Gemini models on Christmas Eve and Christmas Day. The hacker ⁠stole copies of code from…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "date": "2026-12-29T17:50:11+00:00"
+ },
+ {
+  "id": "9c51c1f3e35a6eea7b24f042cdc5800c",
+  "source": "Guardian",
+  "title": "Beyond the UK, 1975 was also a landmark year | Brief letters",
+  "summary": "Making history | Manual labour | On occasion | With relish | Annual downers Helen McCarthy is right to highlight 1975 as a watershed year ( The best year, 23 December ), but wrong to focus so narrowly on Britain. That year also saw US power humbled in Vietnam while Portugal’s democratic revolt broadened into a revolutionary social struggle. There are many reasons, both national and international,…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/us-news/2026/dec/29/in-the-wider-world-beyond-the-uk-1975-was-also-a-landmark-year",
+  "date": "2026-12-29T17:23:37+00:00"
+ },
+ {
+  "id": "1ce7ae6b31d32cbf442512dd48a97b88",
+  "source": "Guardian",
+  "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+  "summary": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack. Inflammation damages the heart by destabilising blood vessel walls, stiffening cardiac muscle and disrupting normal blood flow. But it…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+  "date": "2026-12-29T17:00:03+00:00"
+ },
+ {
+  "id": "4297711f18606f4b59cd698ff2e4c1b8",
+  "source": "Guardian",
+  "title": "Big tech backlash, and even more datacenters: predictions for 2027",
+  "summary": "Expect Congress to try to rein in America’s tech barons, more companies to adopt AI, and OpenAI to go public This was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here . Today in tech, we’re talking about what might happen in 2027. *** Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
+  "date": "2026-12-29T16:29:11+00:00"
+ },
+ {
+  "id": "c169023a145aa2a70f4585fd08b4de9e",
+  "source": "TechCrunch",
+  "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+  "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+  "date": "2026-12-29T16:05:00+00:00"
+ },
+ {
+  "id": "763a5727c95f84692f4870a260e50ae4",
+  "source": "TechCrunch",
+  "title": "AI will get cheaper to use, and pricier to build, in 2027",
+  "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+  "date": "2026-12-29T15:45:00+00:00"
+ },
+ {
+  "id": "aa712122c3bdbe2575602675c0bb14e6",
+  "source": "Google AI",
+  "title": "60 of our biggest announcements in 2026",
+  "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+  "date": "2026-12-29T15:00:00+00:00"
+ },
+ {
+  "id": "ba3e490dc11064db64656aa31c9a9e80",
+  "source": "Google AI",
+  "title": "The latest AI news we announced in December 2026",
+  "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+  "date": "2026-12-29T15:00:00+00:00"
+ },
+ {
+  "id": "17b378da9efa3d4ee2a42136ea5fa2b1",
+  "source": "Guardian",
+  "title": "Black Box: The Chatbots | 14 Days | Episode 2",
+  "summary": "Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year, he got a prompt on his phone that his wife, Rachel, believes changed their lives forever. It was from Google, inviting him to try the company’s AI chatbot, Gemini. Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
+  "date": "2026-12-29T14:00:53+00:00"
+ },
+ {
+  "id": "353659255172638cfddbd396e79f3436",
+  "source": "The Verge",
+  "title": "PlayStation has been training AI on your personal data for months",
+  "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "date": "2026-12-29T13:57:14+00:00"
+ },
+ {
+  "id": "a50562928dc321ce0edcaf6ab043b579",
+  "source": "Guardian",
+  "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+  "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed footage that included fake fiery explosions of the attack and of Cubans celebrating in Havana waving flags…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+  "date": "2026-12-29T13:00:54+00:00"
+ },
+ {
+  "id": "c07af37e6d260b69e43ef9aac2cd7be7",
+  "source": "The Verge",
+  "title": "Claude’s office suite is a logical step toward workplace slopification",
+  "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+  "date": "2026-12-29T13:00:00+00:00"
+ },
+ {
+  "id": "697e847d4b68634912a1ee26a3d9dcd2",
+  "source": "The Verge",
+  "title": "A guide to Congress’ big plans for Big Tech",
+  "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+  "date": "2026-12-29T13:00:00+00:00"
+ },
+ {
   "id": "3e7fe3994f51b64b912761d9e956c8be",
   "source": "The Verge",
   "title": "Anthropic removes Claude feature that silently scanned your devices",
