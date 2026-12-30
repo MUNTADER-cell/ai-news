@@ -1,5 +1,135 @@
 [
  {
+  "id": "c3afb15f1601ed79528bcf418d62754f",
+  "source": "Guardian",
+  "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+  "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society. The 29-year-old, who was speaking at a private event last summer, called humans “stupid” and “retards”. “I apologize for language I…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+  "date": "2026-12-30T19:53:28+00:00"
+ },
+ {
+  "id": "2eedc39aae2244e259bb23ffa51fb5f4",
+  "source": "NYT",
+  "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+  "summary": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "date": "2026-12-30T18:35:08+00:00"
+ },
+ {
+  "id": "d466fd1127aedc2f1cdb321c0df6ed81",
+  "source": "Guardian",
+  "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+  "summary": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that eluded humans for more than a century; dramatically changed entire professions; carried out autonomous cyber-attacks that brought digital infrastructure to its…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+  "date": "2026-12-30T16:00:26+00:00"
+ },
+ {
+  "id": "8d2866da8d727e2aeaa1d71dd46d1b55",
+  "source": "Guardian",
+  "title": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
+  "summary": "People’s answers to 14 questions about everything from the NHS to foreign wars were pessimistic – and mostly spot-on. And tolerance of hard times is waning In December 2025, the pollsters More in Common asked the British public to make predictions on 14 issues for the year ahead . They (or is that we?) were right about almost everything. The only wrong prediction was that the UK would enter a…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable",
+  "date": "2026-12-30T16:00:25+00:00"
+ },
+ {
+  "id": "a03ba5a3dcde0eba5ba333de13b0e110",
+  "source": "BBC",
+  "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+  "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-30T15:32:19+00:00"
+ },
+ {
+  "id": "524361ee29081b8a96c8a8e775c13656",
+  "source": "TechCrunch",
+  "title": "How to get the AI pop-ups in your Google Docs to go away",
+  "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+  "date": "2026-12-30T15:27:00+00:00"
+ },
+ {
+  "id": "faf6d908292ab3e389def097edcf9ca6",
+  "source": "The Verge",
+  "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "date": "2026-12-30T14:28:47+00:00"
+ },
+ {
+  "id": "ba919729d034375841eb4d137021c205",
+  "source": "Guardian",
+  "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+  "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded the alarm in response to flagged changes to copyright ahead of a suite of artificial intelligence reforms in the new year. Addressing a group of creatives in mid-December, the…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+  "date": "2026-12-30T14:00:25+00:00"
+ },
+ {
+  "id": "052d4c9b37f272a45e01d52ccc0b4192",
+  "source": "Guardian",
+  "title": "Black Box: The Chatbots | Happy Accident | Episode 3",
+  "summary": "Why are AI chatbots pulling so many people down a rabbit hole? Our answer starts with the world’s first-ever chatbot, the strange effect it had on people and the ‘time bomb’ that exploded when ChatGPT was released four years ago. The result is a strange experiment we are all living through – whether we know it or not. Continue reading...",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/video/2026/dec/30/black-box-the-chatbots-happy-accident-episode-3",
+  "date": "2026-12-30T14:00:23+00:00"
+ },
+ {
+  "id": "2801703e3292f843a1392dca93c467a4",
+  "source": "The Verge",
+  "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+  "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+  "date": "2026-12-30T13:00:00+00:00"
+ },
+ {
+  "id": "dc5fb5194d0a18d10f6d209533ae87de",
+  "source": "Guardian",
+  "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+  "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job board, I signed up to have a robot do my makeup for $50, but was canceled on when a software update caused it to glitch. I passed on another…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+  "date": "2026-12-30T12:00:20+00:00"
+ },
+ {
+  "id": "dc6d9d015b86cbbce53a9c01ce83be98",
+  "source": "The Verge",
+  "title": "The year AI hacked it all",
+  "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+  "date": "2026-12-30T12:00:00+00:00"
+ },
+ {
+  "id": "348edfd73bceaae6c4d1c5946d1baae8",
+  "source": "Guardian",
+  "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+  "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “serious loss of control incident”, one of the world’s leading technologists has said. Mustafa Suleyman, the chief…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+  "date": "2026-12-30T11:46:55+00:00"
+ },
+ {
   "id": "ea7c0c461ea19cc5b9aa5a214fe5633c",
   "source": "The Verge",
   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
