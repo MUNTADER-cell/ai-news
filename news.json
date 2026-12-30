@@ -1,5 +1,75 @@
 [
  {
+  "id": "1113fa956d8089b79ac5d30ed21678d4",
+  "source": "TechCrunch",
+  "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+  "date": "2026-12-30T00:02:26+00:00"
+ },
+ {
+  "id": "4e4637d2358624c13ecebb1470f0871d",
+  "source": "TechCrunch",
+  "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+  "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "date": "2026-12-29T23:23:56+00:00"
+ },
+ {
+  "id": "1b859f3aee46c4770484779d773aebde",
+  "source": "The Verge",
+  "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+  "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+  "date": "2026-12-29T22:44:41+00:00"
+ },
+ {
+  "id": "e9a0f5deaee2af658e0d2b620135c9d9",
+  "source": "NYT",
+  "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+  "summary": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+  "date": "2026-12-29T22:24:29+00:00"
+ },
+ {
+  "id": "e9eb75ecd060bd4fca25282284903c80",
+  "source": "Guardian",
+  "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+  "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by descendants of Jane Austen. Kailum Graves, an artist and writer…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+  "date": "2026-12-29T22:09:49+00:00"
+ },
+ {
+  "id": "2014c80acad64d8b770b400fcd1a9903",
+  "source": "Guardian",
+  "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+  "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly…",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+  "date": "2026-12-29T21:57:03+00:00"
+ },
+ {
+  "id": "cc4d886dbbf7d95af7a2d4a79d58f705",
+  "source": "TechCrunch",
+  "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+  "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+  "title_ar": "",
+  "summary_ar": "",
+  "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+  "date": "2026-12-29T20:15:00+00:00"
+ },
+ {
   "id": "13656dae76b8c753dca072f6df721a8f",
   "source": "NYT",
   "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
